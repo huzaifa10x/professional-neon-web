@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 /* ---------- YouTube facade: no third-party JS until the visitor presses play ---------- */
-export function VideoFacade({ youtubeId, label, title }: { youtubeId: string; label: string; title: string }) {
+export function VideoFacade({ youtubeId, label, title, poster }: { youtubeId: string; label: string; title: string; poster?: string }) {
   const [playing, setPlaying] = useState(false);
 
   if (playing) {
@@ -26,6 +26,17 @@ export function VideoFacade({ youtubeId, label, title }: { youtubeId: string; la
       className="group glow-card absolute inset-0 size-full text-left"
     >
       <span className="sr-only">Play video: </span>
+      {poster && (
+        // The poster artwork already shows the title and a play button.
+        <>
+          <Image src={poster} alt="" fill sizes="(min-width: 1024px) 572px, 92vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
+          <span className="sr-only">
+            {label} – {title}
+          </span>
+        </>
+      )}
+      {!poster && (
+        <>
       <span aria-hidden="true" className="absolute -right-10 -top-10 size-56 rounded-full bg-brand/25 blur-[64px]" />
       <span className="absolute left-5 top-5">
         <span className="block text-[11.5px] font-bold uppercase tracking-[0.14em] text-white/60">{label}</span>
@@ -34,6 +45,8 @@ export function VideoFacade({ youtubeId, label, title }: { youtubeId: string; la
       <span className="absolute left-1/2 top-1/2 grid size-16 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-brand shadow-[0_10px_15px_-3px_rgba(0,0,0,0.25)] transition-transform group-hover:scale-110">
         <Image src="/images/icons/play.svg" alt="" width={24} height={24} className="translate-x-0.5" />
       </span>
+        </>
+      )}
     </button>
   );
 }

@@ -4,7 +4,7 @@ import { about, faqs, projects, reviews, services, whyChoose } from "@/content/h
 import { contact } from "@/lib/site";
 import { CountUp, Expandable, FaqAccordion, ReviewTrack, VideoFacade } from "./Interactive";
 
-function ConsultationCard({ className = "" }: { className?: string }) {
+export function ConsultationCard({ className = "" }: { className?: string }) {
   return (
     <a
       href={contact.phones.landline.href}

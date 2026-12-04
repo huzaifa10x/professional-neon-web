@@ -1,0 +1,99 @@
+"use client";
+
+import Image from "next/image";
+import { useEffect, useRef, useState } from "react";
+
+/** Scroll-snap image carousel: two images per view on larger screens, arrows and page dots. */
+export function PortfolioGallery({ images }: { images: { src: string; alt: string }[] }) {
+  const track = useRef<HTMLUListElement>(null);
+  const [page, setPage] = useState(0);
+  const [pages, setPages] = useState(Math.ceil(images.length / 2));
+
+  useEffect(() => {
+    const el = track.current;
+    if (!el) return;
+    const update = () => {
+      const perView = Math.max(1, Math.round(el.clientWidth / (el.querySelector("li")?.clientWidth || el.clientWidth)));
+      setPages(Math.ceil(images.length / perView));
+      setPage(Math.round(el.scrollLeft / el.clientWidth));
+    };
+    update();
+    el.addEventListener("scroll", update, { passive: true });
+    window.addEventListener("resize", update);
+    return () => {
+      el.removeEventListener("scroll", update);
+      window.removeEventListener("resize", update);
+    };
+  }, [images.length]);
+
+  const goTo = (p: number) => {
+    const el = track.current;
+    if (!el) return;
+    const next = (p + pages) % pages;
+    el.scrollTo({ left: next * el.clientWidth, behavior: "smooth" });
+  };
+
+  return (
+    <div className="relative" aria-roledescription="carousel" aria-label="Project gallery">
+      <ul
+        ref={track}
+        className="flex snap-x snap-mandatory overflow-x-auto scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      >
+        {images.map((img, i) => (
+          <li key={img.src} className="w-full shrink-0 snap-start px-2 md:w-1/2 md:px-3" aria-label={`${i + 1} of ${images.length}`}>
+            <div className="relative aspect-[5/4] overflow-hidden rounded-xl shadow-[0_18px_30px_-18px_rgba(13,23,29,0.55)]">
+              <Image
+                src={img.src}
+                alt={img.alt}
+                fill
+                sizes="(min-width: 1200px) 560px, (min-width: 768px) 46vw, 92vw"
+                loading={i < 2 ? "eager" : "lazy"}
+                className="object-cover"
+              />
+            </div>
+          </li>
+        ))}
+      </ul>
+
+      {pages > 1 && (
+        <>
+          {([-1, 1] as const).map((dir) => (
+            <button
+              key={dir}
+              type="button"
+              onClick={() => goTo(page + dir)}
+              aria-label={dir === -1 ? "Previous images" : "Next images"}
+              className={`absolute top-1/2 grid size-11 -translate-y-1/2 place-items-center rounded-full border-2 border-brand bg-ink text-white shadow-lg transition hover:bg-brand hover:text-ink ${
+                dir === -1 ? "-left-2 md:-left-6" : "-right-2 md:-right-6"
+              }`}
+            >
+              <svg viewBox="0 0 16 16" className={`size-4 ${dir === -1 ? "rotate-180" : ""}`} fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <path d="M6 3l5 5-5 5" />
+              </svg>
+            </button>
+          ))}
+          {pages > 14 ? (
+            <p className="mt-6 text-center font-heading text-[14px] font-bold text-ink-2" aria-live="polite">
+              {page + 1} / {pages}
+            </p>
+          ) : (
+          <div className="mt-6 flex flex-wrap justify-center" role="group" aria-label="Choose images">
+            {Array.from({ length: pages }, (_, p) => (
+              <button
+                key={p}
+                type="button"
+                onClick={() => goTo(p)}
+                aria-label={`Show images ${p + 1} of ${pages}`}
+                aria-current={p === page}
+                className="grid size-6 place-items-center"
+              >
+                <span className={`block rounded-full transition-all ${p === page ? "size-4 bg-brand" : "size-2.5 bg-ink-2/70"}`} />
+              </button>
+            ))}
+          </div>
+          )}
+        </>
+      )}
+    </div>
+  );
+}

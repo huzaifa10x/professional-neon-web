@@ -14,6 +14,8 @@ const nextConfig: NextConfig = {
     qualities: [60, 70, 75, 80],
     deviceSizes: [640, 750, 828, 1080, 1280, 1600, 1920],
     minimumCacheTTL: 60 * 60 * 24 * 30,
+    // Portfolio gallery images are still served by WordPress until `npm run fetch:portfolio` copies them here.
+    remotePatterns: [{ protocol: "https", hostname: "professionalneon.ae", pathname: "/wp-content/uploads/**" }],
   },
   turbopack: {
     rules: {

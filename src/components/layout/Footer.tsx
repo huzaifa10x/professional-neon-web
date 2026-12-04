@@ -24,16 +24,16 @@ export function Footer() {
   return (
     <footer className="relative isolate overflow-hidden bg-ink text-[14px] text-white/70">
       <Image
-        src="/images/bg/skyline-dark.jpg"
+        src="/images/bg/footer-skyline.webp"
         alt=""
         fill
         sizes="100vw"
         quality={60}
-        className="-z-10 object-cover object-bottom opacity-40"
+        className="-z-10 object-cover object-bottom"
       />
       <div className="container-site grid gap-10 pb-10 pt-16 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.75fr_1fr_1fr] lg:gap-12">
         <div>
-          <Link href="/" aria-label="Professional Neon home">
+          <Link href="/">
             <BrandMark />
           </Link>
           <p className="mt-5 max-w-[360px] leading-[24.5px]">{footerAbout}</p>

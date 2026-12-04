@@ -97,13 +97,15 @@ export const heroSlides: { image: string; alt: string; theme: HeroTheme }[] = [
   { image: "/images/hero/slide-09.webp", alt: "LED screens and stage production for corporate events", theme: events },
   { image: "/images/hero/slide-10.webp", alt: "Illuminated building signage in the UAE", theme: signage },
   { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
+  { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding },
+  { image: "/images/hero/slide-13.webp", alt: "Illuminated rooftop building sign at night", theme: signage },
 ];
 
 export const about = {
   eyebrowLead: "About",
   eyebrowBrand: "PROFESSIONAL NEON",
   heading: "Leading Signage Company in Sharjah | Professional Neon",
-  video: { youtubeId: "oruTJYM6i0w", label: "Event Setup", title: "Professional Neon" },
+  video: { youtubeId: "oruTJYM6i0w", label: "Event Setup", title: "Professional Neon", poster: "/images/pages/video-poster.webp" },
 };
 
 export const whyChoose = {
