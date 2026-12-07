@@ -83,10 +83,40 @@ export function SignageSolutions() {
   return (
     <section className="container-site grid items-center gap-12 pb-16 md:pb-24 lg:grid-cols-[572px_1fr] lg:gap-14">
       <div className="relative pb-10">
-        <div className="grid grid-cols-[2fr_1fr] gap-3">
-          <Tile label="LED Signs" icon="/images/icons/tile-led.svg" className="row-span-2 aspect-[377/286]" big />
-          <Tile label="Stands" icon="/images/icons/tile-stands.svg" className="aspect-[183/137]" />
-          <Tile label="3D Letters" icon="/images/icons/tile-3d.svg" className="aspect-[183/137]" />
+        <div className="grid grid-cols-12 gap-3.5">
+          <div className="relative col-span-7 aspect-[4/4.3] overflow-hidden rounded-2xl bg-neutral-100 shadow-sm">
+            <Image
+              src="/images/images/image32324.webp"
+              alt="Retail display kiosk signage in Dubai mall"
+              fill
+              sizes="(max-width: 1024px) 58vw, 28vw"
+              quality={82}
+              className="object-cover transition-transform duration-500 hover:scale-105"
+            />
+          </div>
+
+          <div className="col-span-5 flex flex-col gap-3.5">
+            <div className="relative flex-1 overflow-hidden rounded-2xl bg-neutral-100 shadow-sm">
+              <Image
+                src="/images/images/imager24433.webp"
+                alt="Illuminated exhibition counter signage"
+                fill
+                sizes="(max-width: 1024px) 42vw, 20vw"
+                quality={80}
+                className="object-cover transition-transform duration-500 hover:scale-105"
+              />
+            </div>
+            <div className="relative flex-1 overflow-hidden rounded-2xl bg-neutral-100 shadow-sm">
+              <Image
+                src="/images/images/image2342.webp"
+                alt="Custom commercial display booth"
+                fill
+                sizes="(max-width: 1024px) 42vw, 20vw"
+                quality={80}
+                className="object-cover transition-transform duration-500 hover:scale-105"
+              />
+            </div>
+          </div>
         </div>
         <ConsultationCard className="absolute bottom-0 left-4" />
       </div>
@@ -153,9 +183,8 @@ export function WhyChoose() {
           {whyChoose.stats.map((stat, idx) => (
             <div
               key={stat.label}
-              className={`flex flex-col-reverse gap-2 py-7 ${idx % 2 ? "border-l border-white/10 pl-6 md:pl-8" : ""} ${
-                idx === 2 ? "md:border-l md:border-white/10 md:pl-8" : ""
-              } max-md:[&:nth-child(n+3)]:border-t max-md:[&:nth-child(n+3)]:border-white/10`}
+              className={`flex flex-col-reverse gap-2 py-7 ${idx % 2 ? "border-l border-white/10 pl-6 md:pl-8" : ""} ${idx === 2 ? "md:border-l md:border-white/10 md:pl-8" : ""
+                } max-md:[&:nth-child(n+3)]:border-t max-md:[&:nth-child(n+3)]:border-white/10`}
             >
               <dt className="font-heading text-[11.5px] font-bold uppercase tracking-[0.14em] text-white/55">{stat.label}</dt>
               <dd className="font-heading text-[36px] font-bold leading-none md:text-[46px]">

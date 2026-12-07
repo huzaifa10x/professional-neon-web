@@ -25,7 +25,7 @@ export default function AboutPage() {
       <PageBanner image="/images/pages/about-banner.webp" title="About Us" crumbs={crumbs} />
 
       {/* About the company + downloads */}
-      <section className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_500px] lg:gap-16">
+      <section className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_700px] lg:gap-16">
         <div>
           {/* The live page's h1 is this label, so it stays the h1 here. */}
           <Eyebrow as="h1">About Professional Neon</Eyebrow>
@@ -40,7 +40,7 @@ export default function AboutPage() {
                   href={d.href}
                   target="_blank"
                   rel="noopener"
-                  className="group inline-flex items-center gap-4 py-1 font-heading text-[16px] font-bold tracking-[0.02em] text-gold-ink transition-colors hover:text-ink md:text-[18px]"
+                  className="group inline-flex items-center gap-4 py-1 font-heading text-[16px] font-bold tracking-[0.02em] text-primary transition-colors hover:text-ink md:text-[18px]"
                 >
                   <Image src="/images/icons/pages/doc.webp" alt="" width={24} height={24} className="size-6" />
                   {d.label}
@@ -89,11 +89,11 @@ export default function AboutPage() {
           {page.strengths.map((s) => (
             <li
               key={s.title}
-              className="rounded-2xl bg-surface px-6 py-8 text-center transition-shadow hover:shadow-[0_20px_40px_-24px_rgba(13,23,29,0.35)]"
+              className="rounded-2xl bg-surface px-6 py-3 text-center transition-shadow hover:shadow-[0_20px_40px_-24px_rgba(13,23,29,0.35)]"
             >
               <Image src={s.icon} alt="" width={64} height={64} className="mx-auto size-14 object-contain" />
-              <h3 className="mt-5 font-heading text-[19px] font-bold text-ink-2 md:text-[21px]">{s.title}</h3>
-              <p className="mt-3 text-[14px] leading-[1.65] text-muted">{s.text}</p>
+              <h3 className="mt-3 font-heading text-[19px] font-bold text-ink-2 md:text-[21px]">{s.title}</h3>
+              <p className="mt-3 text-xs leading-[1.65] text-muted">{s.text}</p>
             </li>
           ))}
         </ul>

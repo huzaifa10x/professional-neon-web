@@ -130,7 +130,7 @@ export function HeroSlider() {
         aria-hidden="true"
         className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,8,11,0.96)_0%,rgba(5,8,11,0.9)_30%,rgba(5,8,11,0.45)_58%,rgba(5,8,11,0.05)_80%)] max-lg:bg-[linear-gradient(180deg,rgba(5,8,11,0.55)_0%,rgba(5,8,11,0.88)_55%,rgba(5,8,11,0.95)_100%)]"
       />
-      <GoldFrame />
+      {/* <GoldFrame /> */}
 
       {/* Copy */}
       <div className="mx-auto flex h-full max-w-[1360px] items-center px-5 md:px-10">
@@ -226,24 +226,24 @@ function ArrowButton({ direction, onClick }: { direction: "prev" | "next"; onCli
 }
 
 /** Gold sweeps framing the banner, as in the design. */
-function GoldFrame() {
-  return (
-    <svg
-      aria-hidden="true"
-      className="pointer-events-none absolute inset-0 -z-10 hidden h-full w-full lg:block"
-      viewBox="0 0 1920 621"
-      preserveAspectRatio="none"
-    >
-      <defs>
-        <linearGradient id="hero-gold" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0" stopColor="#fde58a" />
-          <stop offset="0.45" stopColor="#fcc404" />
-          <stop offset="1" stopColor="#8a6400" />
-        </linearGradient>
-      </defs>
-      <path d="M0 0H190C110 30 40 95 0 175Z" fill="url(#hero-gold)" opacity="0.95" />
-      <path d="M0 470C35 545 95 598 170 621H0Z" fill="url(#hero-gold)" opacity="0.9" />
-      <path d="M1700 0H1920V150C1880 75 1800 20 1700 0Z" fill="url(#hero-gold)" opacity="0.9" />
-    </svg>
-  );
-}
+// function GoldFrame() {
+//   return (
+//     <svg
+//       aria-hidden="true"
+//       className="pointer-events-none absolute inset-0 -z-10 hidden h-full w-full lg:block"
+//       viewBox="0 0 1920 621"
+//       preserveAspectRatio="none"
+//     >
+//       <defs>
+//         <linearGradient id="hero-gold" x1="0" y1="0" x2="1" y2="1">
+//           <stop offset="0" stopColor="#fde58a" />
+//           <stop offset="0.45" stopColor="#fcc404" />
+//           <stop offset="1" stopColor="#8a6400" />
+//         </linearGradient>
+//       </defs>
+//       <path d="M0 0H190C110 30 40 95 0 175Z" fill="url(#hero-gold)" opacity="0.95" />
+//       <path d="M0 470C35 545 95 598 170 621H0Z" fill="url(#hero-gold)" opacity="0.9" />
+//       <path d="M1700 0H1920V150C1880 75 1800 20 1700 0Z" fill="url(#hero-gold)" opacity="0.9" />
+//     </svg>
+//   );
+// }
