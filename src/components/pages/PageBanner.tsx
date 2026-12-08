@@ -94,7 +94,7 @@ export function Eyebrow({
   className?: string;
 }) {
   return (
-    <Tag className={`flex items-center gap-3 font-heading text-[13px] font-bold uppercase tracking-[0.06em] text-gold-ink md:text-[15px] ${className}`}>
+    <Tag className={`flex items-center gap-3 font-heading text-[13px] font-bold uppercase tracking-[0.06em] text-primary md:text-[15px] ${className}`}>
       <span className="h-[3px] w-10 shrink-0 bg-brand md:w-[56px]" aria-hidden="true" />
       {children}
     </Tag>
