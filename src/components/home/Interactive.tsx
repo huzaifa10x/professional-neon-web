@@ -160,7 +160,14 @@ export function Expandable({
 }
 
 /* ---------- FAQ accordion: answers are always rendered so search engines can read them ---------- */
-export function FaqAccordion({ items }: { items: { question: string; answer: React.ReactNode }[] }) {
+export function FaqAccordion({
+  items,
+  questionAs: Q = "h3",
+}: {
+  items: { question: string; answer: React.ReactNode }[];
+  /** Heading level of each question; "div" where the live page has no heading there. */
+  questionAs?: "h3" | "div";
+}) {
   const [openIndex, setOpenIndex] = useState<number | null>(0);
 
   return (
@@ -170,7 +177,7 @@ export function FaqAccordion({ items }: { items: { question: string; answer: Rea
         const id = `faq-${idx}`;
         return (
           <div key={item.question}>
-            <h3>
+            <Q>
               <button
                 type="button"
                 id={`${id}-q`}
@@ -190,7 +197,7 @@ export function FaqAccordion({ items }: { items: { question: string; answer: Rea
                   <Image src={open ? "/images/icons/faq-close.svg" : "/images/icons/faq-plus.svg"} alt="" width={16} height={16} />
                 </span>
               </button>
-            </h3>
+            </Q>
             <div
               id={`${id}-a`}
               role="region"

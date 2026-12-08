@@ -1,9 +1,9 @@
 import Image from "next/image";
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { Eyebrow, PageBanner } from "@/components/pages/PageBanner";
 import { PortfolioGallery } from "@/components/pages/PortfolioGallery";
+import { RelatedWork } from "@/components/pages/RelatedWork";
 import { getPortfolioPage, portfolioPages } from "@/content/portfolio";
 import { galleryImageSrc } from "@/lib/portfolio-images";
 import { pageGraph } from "@/lib/schema";
@@ -30,13 +30,6 @@ export async function generateMetadata({ params }: PageProps<"/portfolio/[slug]"
     description: describe(firstParagraph),
   });
 }
-
-/** The three cards the live portfolio pages show under the text. */
-const related = [
-  { title: "PVC Fence", href: "/portfolio/pvc-fence/", image: "/images/pages/card-pvc-fence.webp", icon: "fence" },
-  { title: "Audio Visual", href: "/portfolio/audio-visual/", image: "/images/pages/card-audio-visual.webp", icon: "sound" },
-  { title: "Fencing Hoardings", href: "/portfolio/fenching-hoardings/", image: "/images/pages/card-hoarding.webp", icon: "billboard" },
-];
 
 /** ALL-CAPS headings from WordPress read better in sentence case, as in the design. */
 const isShouting = (s: string) => s === s.toUpperCase();
@@ -97,40 +90,7 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
           </div>
         </section>
 
-        <section className="container-site max-w-[1000px] pb-16 md:pb-24" aria-label="More of our work">
-          <ul className="grid gap-6 sm:grid-cols-3">
-            {related.map((r) => (
-              <li key={r.href}>
-                <Link
-                  href={r.href}
-                  className="group block overflow-hidden rounded-2xl border-2 border-line bg-white p-1.5 transition hover:border-brand"
-                >
-                  <div className="relative aspect-[4/2.2] overflow-hidden rounded-xl">
-                    <Image
-                      src={r.image}
-                      alt=""
-                      fill
-                      sizes="(min-width: 640px) 320px, 92vw"
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                  </div>
-                  <span className="relative -mt-7 ml-2 grid size-14 place-items-center rounded-lg bg-brand shadow-md">
-                    <Image src={`/images/icons/pages/${r.icon}.webp`} alt="" width={36} height={36} className="size-9 object-contain" />
-                  </span>
-                  <span className="block px-2 pb-3 pt-3">
-                    <span className="block font-heading text-[20px] font-bold text-ink md:text-[22px]">{r.title}</span>
-                    <span className="mt-1 inline-flex items-center gap-2 text-[14px] font-bold text-gold-ink">
-                      Read More
-                      <svg viewBox="0 0 16 16" className="size-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                        <path d="M3.3 8h9.4M8.7 4l4 4-4 4" />
-                      </svg>
-                    </span>
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </section>
+        <RelatedWork />
       </div>
     </>
   );

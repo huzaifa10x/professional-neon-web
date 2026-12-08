@@ -1,0 +1,314 @@
+import Image from "next/image";
+import Link from "next/link";
+import { JsonLd } from "@/components/JsonLd";
+import { ConsultationCard, Strip } from "@/components/home/Sections";
+import { FaqAccordion, VideoFacade } from "@/components/home/Interactive";
+import { PageBanner } from "@/components/pages/PageBanner";
+import { PortfolioGallery } from "@/components/pages/PortfolioGallery";
+import { plainText, RichText } from "@/components/pages/RichText";
+import { about } from "@/content/home";
+import { type HeadingTag, type LandingPage, specialties, whyPoints } from "@/content/landing";
+import { SITE_URL } from "@/lib/site";
+import { pageGraph } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
+
+const WP = "https://professionalneon.ae/wp-content/uploads";
+const body = "text-[15px] leading-[1.75] text-muted md:text-[16px]";
+
+export function landingMetadata(page: LandingPage) {
+  return pageMetadata({ path: page.path, title: page.title, description: page.description });
+}
+
+/** Renders a block with the heading level the live page uses for it. */
+function H({ as: Tag, className, children }: { as: HeadingTag; className?: string; children: React.ReactNode }) {
+  return <Tag className={className}>{children}</Tag>;
+}
+
+function Arrow({ className = "size-4" }: { className?: string }) {
+  return (
+    <svg viewBox="0 0 16 16" className={className} fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      <path d="M3.3 8h9.4M8.7 4l4 4-4 4" />
+    </svg>
+  );
+}
+
+function QuoteButtons({ second }: { second: string }) {
+  return (
+    <div className="mt-8 flex flex-wrap gap-3">
+      <Link
+        href="/contact-us/"
+        className="inline-flex h-[50px] items-center gap-2 rounded-lg bg-brand px-6 font-heading text-[15px] font-bold text-ink transition hover:brightness-95"
+      >
+        Get a Free Quote <Arrow />
+      </Link>
+      <Link
+        href="/contact-us/"
+        className="inline-flex h-[50px] items-center gap-2 rounded-lg bg-ink px-6 font-heading text-[15px] font-bold text-brand transition hover:bg-navy"
+      >
+        {second}
+      </Link>
+    </div>
+  );
+}
+
+/** Groups consecutive list items so they render as one <ul>. */
+function groupBlocks(blocks: LandingPage["article"]) {
+  const out: ({ type: "h2" | "h3" | "p"; text: string } | { type: "ul"; items: string[] })[] = [];
+  for (const b of blocks) {
+    const last = out[out.length - 1];
+    if (b.type === "li") {
+      if (last?.type === "ul") last.items.push(b.text);
+      else out.push({ type: "ul", items: [b.text] });
+    } else out.push(b as { type: "h2" | "h3" | "p"; text: string });
+  }
+  return out;
+}
+
+export function ServiceLanding({ page }: { page: LandingPage }) {
+  const crumbs = [
+    { name: "Home", path: "/" },
+    { name: page.crumb, path: page.path },
+  ];
+  const faqNode = page.faqs && {
+    "@type": "FAQPage",
+    "@id": `${SITE_URL}${page.path}#faq`,
+    mainEntity: page.faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
+  };
+  const others = specialties.filter((s) => s.href !== page.path);
+
+  return (
+    <>
+      <JsonLd
+        data={pageGraph({
+          path: page.path,
+          title: page.title,
+          description: page.description,
+          crumbs,
+          extra: faqNode ? [faqNode] : [],
+        })}
+      />
+      <PageBanner image={page.bannerImage} title={page.banner} titleAs={page.bannerAs} crumbs={crumbs} overlay />
+
+      {/* Intro + video */}
+      <section className="relative isolate overflow-hidden">
+        <span aria-hidden="true" className="absolute left-[-180px] top-10 -z-10 hidden size-[360px] rounded-full bg-[#fef6da] lg:block" />
+        <div className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
+          <div>
+            <H as={page.tags.aboutEyebrow} className="eyebrow text-ink-2">
+              About <span className="text-gold-ink">PROFESSIONAL NEON</span>
+            </H>
+            <H as={page.tags.introHeading} className="mt-3 max-w-[540px] font-heading text-[28px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[36px]">
+              {page.introHeading}
+            </H>
+            <p className={`mt-5 max-w-[540px] ${body}`}>
+              Professional Neon Advertising delivers premium signage, hoardings, event setups, and complete indoor &amp; outdoor
+              branding solutions — all crafted with over 17 years of experience.
+            </p>
+            <QuoteButtons second="Let’s Start Your Project" />
+          </div>
+          <div className="relative pb-8">
+            <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
+              <VideoFacade {...about.video} />
+            </div>
+            <ConsultationCard
+              titleAs={page.tags.consult === "h3" ? "h3" : "span"}
+              className="absolute -bottom-1 right-4 sm:right-[-22px]"
+            />
+          </div>
+        </div>
+      </section>
+
+      <Strip />
+
+      {/* Solutions: project carousel, or category cards on the Signage page */}
+      <section className="relative isolate overflow-hidden bg-surface py-16 md:py-24">
+        <div className="container-site">
+          <div className="mx-auto max-w-[820px] text-center">
+            <H as={page.tags.eyebrow} className="eyebrow">
+              {page.solutions.eyebrow}
+            </H>
+            <h2 className="mt-3 font-heading text-[26px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[38px]">
+              {page.solutions.heading}
+            </h2>
+            <p className={`mt-3 ${body}`}>Bring your brand to life with custom-made, high-quality signs for every business need:</p>
+          </div>
+
+          {page.cards ? (
+            <ul className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 lg:grid-cols-4">
+              {page.cards.map((c) => (
+                <li key={c.title}>
+                  <Link href={c.href} className="group relative block aspect-[4/3] overflow-hidden rounded-2xl bg-navy">
+                    <Image
+                      src={c.image}
+                      alt={`${c.title} by Professional Neon`}
+                      fill
+                      sizes="(min-width: 1024px) 285px, (min-width: 768px) 31vw, 46vw"
+                      quality={65}
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                    <span aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,8,11,0)_35%,rgba(5,8,11,0.88)_100%)]" />
+                    <span className="absolute inset-x-0 bottom-0 p-4 md:p-5">
+                      <span className="block font-heading text-[16px] font-bold leading-tight text-white md:text-[20px]">{c.title}</span>
+                      <span className="mt-1 inline-flex items-center gap-1.5 text-[13px] font-bold text-brand">
+                        View Now <Arrow className="size-3.5 transition-transform group-hover:translate-x-1" />
+                      </span>
+                    </span>
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <div className="mx-auto mt-10 max-w-[1180px]">
+              <PortfolioGallery images={page.gallery} />
+            </div>
+          )}
+
+          <p className="mx-auto mt-10 max-w-[820px] text-center font-heading text-[17px] font-semibold text-ink-2 md:text-[20px]">
+            From creative design to professional installation — we handle it all with precision and speed.
+          </p>
+        </div>
+      </section>
+
+      {/* Long-form copy */}
+      {page.article.length > 0 && (
+        <section className="container-site max-w-[1000px] py-16 md:py-24">
+          <div className={`space-y-4 ${body}`}>
+            {groupBlocks(page.article).map((b, i) =>
+              b.type === "h2" ? (
+                <h2 key={i} className="!mt-12 font-heading text-[26px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 first:!mt-0 md:text-[34px]">
+                  {b.text}
+                </h2>
+              ) : b.type === "h3" ? (
+                <h3 key={i} className="!mt-9 font-heading text-[20px] font-bold text-ink-2 md:text-[24px]">
+                  {b.text}
+                </h3>
+              ) : b.type === "ul" ? (
+                <ul key={i} className="list-disc space-y-1 pl-5 marker:text-brand-dark">
+                  {b.items.map((t) => (
+                    <li key={t}>
+                      <RichText text={t} />
+                    </li>
+                  ))}
+                </ul>
+              ) : (
+                <p key={i} className="whitespace-pre-line">
+                  <RichText text={b.text} />
+                </p>
+              ),
+            )}
+          </div>
+
+          {page.faqs && (
+            <div className="mt-12 rounded-2xl bg-ink p-6 text-white md:p-10">
+              <h3 className="font-heading text-[22px] font-bold md:text-[26px]">Frequently Asked Questions</h3>
+              <div className="mt-4">
+                <FaqAccordion
+                  questionAs="div"
+                  items={page.faqs.map((f) => ({ question: f.q, answer: <p>{plainText(f.a)}</p> }))}
+                />
+              </div>
+            </div>
+          )}
+        </section>
+      )}
+
+      {/* Other services */}
+      <section className="bg-surface py-16 md:py-24">
+        <div className="container-site">
+          <div className="mx-auto max-w-[820px] text-center">
+            <H as={page.tags.eyebrow} className="eyebrow">
+              Professional Neon
+            </H>
+            <h2 className="mt-3 font-heading text-[26px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[38px]">
+              {page.specialize}
+            </h2>
+            <p className={`mt-3 ${body}`}>We also specialize in:</p>
+          </div>
+          <ul className={`mt-10 grid grid-cols-2 gap-4 md:gap-6 ${others.length > 4 ? "lg:grid-cols-5" : "md:grid-cols-4"}`}>
+            {others.map((s) => (
+              <li key={s.href}>
+                <Link href={s.href} className="group block overflow-hidden rounded-2xl bg-white shadow-[0_6px_22px_-8px_rgba(13,23,29,0.25)]">
+                  <span className="relative block aspect-[4/3] overflow-hidden">
+                    <Image
+                      src={s.image}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 230px, 46vw"
+                      quality={60}
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </span>
+                  <span className="flex items-center justify-between gap-2 px-4 py-3.5 font-heading text-[14px] font-bold leading-snug text-ink-2 md:text-[15px]">
+                    {s.title}
+                    <Arrow className="size-4 shrink-0 text-gold-ink transition-transform group-hover:translate-x-1" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-10 text-center font-heading text-[17px] font-semibold text-ink-2 md:text-[20px]">
+            One partner for all your visibility and branding needs.
+          </p>
+        </div>
+      </section>
+
+      <Strip />
+
+      {/* Why choose us */}
+      <section className="relative isolate overflow-hidden bg-ink py-16 text-white md:py-24">
+        <Image src="/images/bg/skyline-dark.jpg" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover" />
+        <div className="container-site grid items-center gap-10 lg:grid-cols-[560px_1fr] lg:gap-14">
+          <Image
+            src={`${WP}/2025/10/17-01-Large-1024x501.jpg`}
+            alt="Retail kiosks, exhibition stands and signage projects by Professional Neon"
+            width={1024}
+            height={501}
+            sizes="(min-width: 1024px) 560px, 92vw"
+            quality={65}
+            className="h-auto w-full rounded-2xl"
+          />
+          <div>
+            <H as={page.tags.why} className="font-heading text-[26px] font-bold leading-[1.25] md:text-[34px]">
+              {page.why}
+            </H>
+            <ul className="mt-6 space-y-3">
+              {whyPoints.map((t) => (
+                <li key={t} className="flex items-start gap-3 text-[15px] text-white/80 md:text-[16px]">
+                  <span aria-hidden="true" className="mt-0.5 grid size-5 shrink-0 place-items-center rounded-full bg-brand text-ink">
+                    <svg viewBox="0 0 12 12" className="size-3" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M2.8 6.2 5 8.3l4.2-4.6" />
+                    </svg>
+                  </span>
+                  {t}
+                </li>
+              ))}
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <CtaBand headingAs={page.tags.cta} />
+    </>
+  );
+}
+
+/** Closing call-to-action band shared by the landing pages. */
+export function CtaBand({ headingAs = "h2" }: { headingAs?: HeadingTag }) {
+  return (
+    <>
+      <Strip />
+      <section className="relative isolate overflow-hidden bg-navy py-16 text-center text-white md:py-20">
+        <Image src="/images/bg/pattern-dark.jpg" alt="" fill sizes="100vw" quality={50} className="-z-10 object-cover opacity-70" />
+        <div className="container-site">
+          <H as={headingAs} className="font-heading text-[26px] font-bold leading-[1.25] text-brand md:text-[38px]">
+            🚀 Ready to Make Your Brand Stand Out?
+          </H>
+          <p className="mt-3 text-[15px] text-white/80 md:text-[17px]">Let’s create signage that gets noticed and lasts.</p>
+          <div className="flex justify-center [&>div]:justify-center">
+            <QuoteButtons second="Talk to Our Expert" />
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

@@ -1831,6 +1831,403 @@ export const portfolioPages: PortfolioPage[] = [
         "alt": "Audio Visuals project 19 by Professional Neon"
       }
     ]
+  },
+  {
+    "slug": "fencing",
+    "name": "Fencing",
+    "group": "More",
+    "title": "FENCING - Professional Neon",
+    "heading": "CONSTRUCTION FENCING SUPPLIERS FOR DUBAI",
+    "body": [
+      {
+        "type": "p",
+        "text": "Make the right decision for your next project. Professional Neon provides fencing in a range of heights and constructions to suit properties of every size. Our goal is always to provide the most suitable solution to your needs, delivering a package that meets your occupational health and safety requirements and keeps your property protected."
+      },
+      {
+        "type": "p",
+        "text": "Whether for a residential renovation, commercial or industrial construction, or event crowd control, we can provide a cost-effective solution that suits the requirements of the site. We pride ourselves on being a versatile fencing suppliers company, providing products to meet every need and sit within every budget. Discuss your needs with us today to discover how we could assist you."
+      },
+      {
+        "type": "h3",
+        "text": "THE RESPONSIBLE CHOICE FOR YOUR NEXT BUILD"
+      },
+      {
+        "type": "p",
+        "text": "Choosing Professional Neon as your fencing contractors means choosing expertise, industry experience, and professionalism. We have provided fencing for projects of every scale across Dubai’s diverse building industry, partnering with a range of construction companies to deliver exceptional results regardless of the specifics of the brief."
+      },
+      {
+        "type": "p",
+        "text": "Bringing together a breadth and depth of manufacturing, fabrication and design expertise, we’re able to create custom solutions that perfectly suit your needs. From managing restricted areas to protecting construction sites during downtime, we can develop a bespoke solution for your business that fits within your budget."
+      },
+      {
+        "type": "h3",
+        "text": "SUPPORTING YOU IN MORE WAYS"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon is one of the city’s most talented manufacturers of advertising materials, providing in-house design, fabrication and installation of indoor and outdoor signage, for organisations from small independent businesses to multinational companies. With a client-list encompassing some of the world’s most respected brands including Hilton Inc. and Xerox, we have the talent needed to deliver exceptional results at every level."
+      },
+      {
+        "type": "p",
+        "text": "Start a conversation with our team today and find out why we are one of the most sought-after manufacturers of advertising in the region. Speak to our team directly on +97165 442282, or send us a message through our contact page or via email at info@professionalneon.ae and one of our staff members will be in touch."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching26-rusi7lf3omqaqvbs5y5dgk7eydqbwq1qaadcqkbjq8.jpg",
+        "alt": "Fencing project 1 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Hoarding5-600x380-1-rusi7lf3omqaqvbs5y5dgk7eydqbwq1qaadcqkbjq8.jpg",
+        "alt": "Fencing project 2 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching2-rusi7uthkz35yyy4n27n5hu0w8g01p31nkw7jbxm00.jpg",
+        "alt": "Fencing project 3 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching3-rusi7uthkz35yyy4n27n5hu0w8g01p31nkw7jbxm00.jpg",
+        "alt": "Fencing project 4 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching4-rusi7tvne51vnczhsjt0l02kaukmtzzbbg8q21z068.jpg",
+        "alt": "Fencing project 5 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching5-rusi7tvne51vnczhsjt0l02kaukmtzzbbg8q21z068.jpg",
+        "alt": "Fencing project 6 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching6-rusi7tvne51vnczhsjt0l02kaukmtzzbbg8q21z068.jpg",
+        "alt": "Fencing project 7 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching7-rusi7sxt7b0lbr0uy1ee0ib3pgp9mavkzbl8ks0ecg.jpg",
+        "alt": "Fencing project 8 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching8-rusi7sxt7b0lbr0uy1ee0ib3pgp9mavkzbl8ks0ecg.jpg",
+        "alt": "Fencing project 9 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching9-rusi7rzz0gzb05283izrg0jn42twelrun6xr3i1sio.jpg",
+        "alt": "Fencing project 10 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching10-rusi7rzz0gzb05283izrg0jn42twelrun6xr3i1sio.jpg",
+        "alt": "Fencing project 11 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching11-rusi7rzz0gzb05283izrg0jn42twelrun6xr3i1sio.jpg",
+        "alt": "Fencing project 12 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching12-rusi7r24tmy0oj3l90l4vis6ioyj6wo4b2a9m836ow.jpg",
+        "alt": "Fencing project 13 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching13-rusi7r24tmy0oj3l90l4vis6ioyj6wo4b2a9m836ow.jpg",
+        "alt": "Fencing project 14 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching14-rusi7q4amswqcx4yei6ib10pxb35z7kdyxms4y4kv4.jpg",
+        "alt": "Fencing project 15 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching15-rusi7q4amswqcx4yei6ib10pxb35z7kdyxms4y4kv4.jpg",
+        "alt": "Fencing project 16 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching16-rusi7p6gfyvg1b6bjzrvqj99bx7srignmszano5z1c.jpg",
+        "alt": "Fencing project 17 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching17-rusi7p6gfyvg1b6bjzrvqj99bx7srignmszano5z1c.jpg",
+        "alt": "Fencing project 18 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching18-rusi7p6gfyvg1b6bjzrvqj99bx7srignmszano5z1c.jpg",
+        "alt": "Fencing project 19 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching19-1-rusi7o8m94u5pp7ophd961hsqjcfjtcxaobt6e7d7k.jpg",
+        "alt": "Fencing project 20 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching20-rusi7o8m94u5pp7ophd961hsqjcfjtcxaobt6e7d7k.jpg",
+        "alt": "Fencing project 21 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching21-rusi7nas2asve391uyymljqc55h2c496yjobp48rds.jpg",
+        "alt": "Fencing project 22 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching22-rusi7nas2asve391uyymljqc55h2c496yjobp48rds.jpg",
+        "alt": "Fencing project 23 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching23-rusi7mcxvgrl2haf0gk011yvjrlp4f5gmf0u7ua5k0.jpg",
+        "alt": "Fencing project 24 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching24-rusi7mcxvgrl2haf0gk011yvjrlp4f5gmf0u7ua5k0.jpg",
+        "alt": "Fencing project 25 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Fenching25-rusi7lf3omqaqvbs5y5dgk7eydqbwq1qaadcqkbjq8.jpg",
+        "alt": "Fencing project 26 by Professional Neon"
+      }
+    ]
+  },
+  {
+    "slug": "vehicle-branding",
+    "name": "Vehicle Branding",
+    "group": "Signage",
+    "title": "VEHICLE BRANDING - Professional Neon",
+    "heading": "PROFESSIONAL NEON IS MORE THAN JUST A PRODUCTION COMPANY",
+    "body": [
+      {
+        "type": "p",
+        "text": "We’re your partner in the successful show process. We are here with you to develop concepts, create content, provide site plans, renderings, coordinate with the venue, create custom scenery, or even customize our stock sets. We are a full— service event production and design firm. We have a large inventory of sound, lighting, LED, and video equipment, a scenic warehouse and fabrication shop, all driven by a talented staff that creates solutions and possibilities to excite our diverse clientele and surpass expectations. By exceeding expectations we bring better value to you and your attendees. As partners we listen to your needs, design an atmosphere and technology to fulfill these requirements, build upon your message, and deliver your vision."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding14-rusi8ujcsog285i8uhngs8tjgvjy670ughonrugnfk.jpg",
+        "alt": "Vehicle Branding project 1 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding14-1-rusi8ujcsog285i8uhngs8tjgvjy670ughonrugnfk.jpg",
+        "alt": "Vehicle Branding project 2 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Traffic-Parking2-1-rusi906dxons5ta1xk3877eb16s5gdn8h9lkni8ae8.jpg",
+        "alt": "Vehicle Branding project 3 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding1-rusi8z8jqumhu7bf31olmpmufsws8oji54y3689okg.jpg",
+        "alt": "Vehicle Branding project 4 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding2-rusi8z8jqumhu7bf31olmpmufsws8oji54y3689okg.jpg",
+        "alt": "Vehicle Branding project 5 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding3-rusi8yapk0l7ilcs8j9z27vduf1f0zfrt0aloyb2qo.jpg",
+        "alt": "Vehicle Branding project 6 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding4-rusi8yapk0l7ilcs8j9z27vduf1f0zfrt0aloyb2qo.jpg",
+        "alt": "Vehicle Branding project 7 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding5-rusi8yapk0l7ilcs8j9z27vduf1f0zfrt0aloyb2qo.jpg",
+        "alt": "Vehicle Branding project 8 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding6-rusi8xcvd6jx6ze5e0vchq3x9161tac1gvn47ocgww.jpg",
+        "alt": "Vehicle Branding project 9 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding7-rusi8xcvd6jx6ze5e0vchq3x9161tac1gvn47ocgww.jpg",
+        "alt": "Vehicle Branding project 10 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding8-rusi8wf16cimvdfijigpx8cgnnaoll8b4qzmqedv34.jpg",
+        "alt": "Vehicle Branding project 11 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding9-rusi8wf16cimvdfijigpx8cgnnaoll8b4qzmqedv34.jpg",
+        "alt": "Vehicle Branding project 12 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding11-rusi8wf16cimvdfijigpx8cgnnaoll8b4qzmqedv34.jpg",
+        "alt": "Vehicle Branding project 13 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding11-1-rusi8vh6zihcjrgvp023cql029fbdw4ksmc594f99c.jpg",
+        "alt": "Vehicle Branding project 14 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding12-1-rusi8vh6zihcjrgvp023cql029fbdw4ksmc594f99c.jpg",
+        "alt": "Vehicle Branding project 15 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding13-1-rusi8vh6zihcjrgvp023cql029fbdw4ksmc594f99c.jpg",
+        "alt": "Vehicle Branding project 16 by Professional Neon"
+      }
+    ]
+  },
+  {
+    "slug": "exhibtion-stands-dubai",
+    "name": "Exhibition Stands",
+    "group": "Events",
+    "title": "EXHIBTION STANDS - Professional Neon",
+    "heading": "EXHIBITION STAND BUILDERS FOR DUBAI",
+    "body": [
+      {
+        "type": "p",
+        "text": "Better position your business in the market with our design and fabrication services. Professional Neon is a sought-after manufacturer of exhibition booths for exhibitions in Dubai or anywhere else in the rest of UAE or across Middle East. We help companies across a diverse range of industries increase their return-on-investment when participating in trade fairs, ensuring that they have the materials necessary to capture the attention of their audience and open doors for their business."
+      },
+      {
+        "type": "p",
+        "text": "We understand that appearing at a trade show can be of significant benefit to any organisation, and want to help businesses of every size capitalise on this opportunity. At Professional Neon, we pride ourselves on our ability to develop a solution for projects of every description and businesses on every budget. Discuss your requirements with our team and discover how we could assist you."
+      },
+      {
+        "type": "h3",
+        "text": "HELPING YOU ACHIEVE YOUR BUSINESS GOALS"
+      },
+      {
+        "type": "p",
+        "text": "Dubai is the leading events hub of the Middle East and a regional commercial centre. Trade fairs in our city offer numerous opportunities to network with potential business partners, build supply chains with some of the region’s best manufacturers, and directly connect with potential clients and customers. To ensure that you’re making the most of your participation in these events, it’s important you work with exhibition stand fabricators who understand how best to position your business in a crowded market."
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon is a full-service firm providing end-to-end solutions for your exhibition booth needs. Start a conversation with our experienced contractors today and collaborate with on a relevant and on-brand design for your business."
+      },
+      {
+        "type": "h3",
+        "text": "DELIVERING EXCEPTIONAL RESULTS FOR PROJECTS OF EVERY SCALE"
+      },
+      {
+        "type": "p",
+        "text": "Make the right choice for your organisation and raise your profile with help from an experienced signage and promotional material company. Contact us today at our office on +97165 442282, or send us a message via our contact page or through email at info@localhost and we’ll get back to you as soon as possible."
+      }
+    ],
+    "gallery": [
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Ex-Std10-600x380-1-rusiamgdpevk5mxeh9a3hsovv2swpm2lda1oentvog.jpg",
+        "alt": "Exhibition Stands project 1 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Ex-Std11-rusiamgdpevk5mxeh9a3hsovv2swpm2lda1oentvog.jpg",
+        "alt": "Exhibition Stands project 2 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/1EE-rusibenjefy5txsfwlgwklkpomxx4j6jh5m8syo2hs.jpg",
+        "alt": "Exhibition Stands project 3 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/2EE-rusibenjefy5txsfwlgwklkpomxx4j6jh5m8syo2hs.jpg",
+        "alt": "Exhibition Stands project 4 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/3D-Mouckup7-1-1-rusibenjefy5txsfwlgwklkpomxx4j6jh5m8syo2hs.jpg",
+        "alt": "Exhibition Stands project 5 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/3EE-rusibdpp7lwvibtt232a03t9392jwu2t50yrbopgo0.jpg",
+        "alt": "Exhibition Stands project 6 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/4EE-rusibdpp7lwvibtt232a03t9392jwu2t50yrbopgo0.jpg",
+        "alt": "Exhibition Stands project 7 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/5EE-rusibcrv0rvl6pv67knnfm1shv76p4z2swb9uequu8.jpg",
+        "alt": "Exhibition Stands project 8 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/6EE-rusibcrv0rvl6pv67knnfm1shv76p4z2swb9uequu8.jpg",
+        "alt": "Exhibition Stands project 9 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/7EE-rusibcrv0rvl6pv67knnfm1shv76p4z2swb9uequu8.jpg",
+        "alt": "Exhibition Stands project 10 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/8EE-rusibbu0txuav3wjd290v4abwhbthfvcgrnsd4s90g.jpg",
+        "alt": "Exhibition Stands project 11 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/9EE-rusibbu0txuav3wjd290v4abwhbthfvcgrnsd4s90g.jpg",
+        "alt": "Exhibition Stands project 12 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/10EE-scaled-rusib82o2lp5ko1zz0mil58hixucmngf491ug0xtpc.jpg",
+        "alt": "Exhibition Stands project 13 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/11EE-rusib82o2lp5ko1zz0mil58hixucmngf491ug0xtpc.jpg",
+        "alt": "Exhibition Stands project 14 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/12EE-rusib74tvrnv923d4i7w0nh0xjyzeycos4ecyqz7vk.jpg",
+        "alt": "Exhibition Stands project 15 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/13EE-rusib74tvrnv923d4i7w0nh0xjyzeycos4ecyqz7vk.jpg",
+        "alt": "Exhibition Stands project 16 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/14EE-rusib66zoxmkxg4q9zt9g5pkc63m798yfzqvhh0m1s.jpg",
+        "alt": "Exhibition Stands project 17 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/15EE-rusib66zoxmkxg4q9zt9g5pkc63m798yfzqvhh0m1s.jpg",
+        "alt": "Exhibition Stands project 18 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/16EE-rusib595i3lalu63fhemvny3qs88zk583v3e072080.jpg",
+        "alt": "Exhibition Stands project 19 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/17EE-rusib595i3lalu63fhemvny3qs88zk583v3e072080.jpg",
+        "alt": "Exhibition Stands project 20 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/18EE-scaled-rusib1hsqrg5bebk1fs4low9d8qs4rqarchg337kww.jpg",
+        "alt": "Exhibition Stands project 21 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/19EE-scaled-rc6noycc96a3x1wdnnsjasahm9qag0c7i5la6wewm8.jpg",
+        "alt": "Exhibition Stands project 22 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/20EE-scaled-rusiavurlr8fdqjqydcd6qbhsxikul3wqkkj7ffxy8.jpg",
+        "alt": "Exhibition Stands project 23 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/21EE-rusiauwxex7524l43uxqm8k17jn7mw06efx1q5hc4g.jpg",
+        "alt": "Exhibition Stands project 24 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/22EE-rusiatz3835uqimh9cj41qskm5ruf6wg2b9k8viqao.jpg",
+        "alt": "Exhibition Stands project 25 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/23EE-scaled-rusiaq7qgr0pg2rxvawlrrqq8madkehipsnmbroazk.jpg",
+        "alt": "Exhibition Stands project 26 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/24EE-rusiap9w9wzf4gtb0shz79z9n8f0cpdsdo04uhpp5s.jpg",
+        "alt": "Exhibition Stands project 27 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/25EE-rusiap9w9wzf4gtb0shz79z9n8f0cpdsdo04uhpp5s.jpg",
+        "alt": "Exhibition Stands project 28 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Ex-Std1-rusiaoc232y4suuo6a3cms7t1ujn50a21jcnd7r3c0.jpg",
+        "alt": "Exhibition Stands project 29 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Ex-Std2-rusiaoc232y4suuo6a3cms7t1ujn50a21jcnd7r3c0.jpg",
+        "alt": "Exhibition Stands project 30 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Ex-Std6-rusiane7w8wuh8w1broq2agcggo9xb6bpep5vxshi8.jpg",
+        "alt": "Exhibition Stands project 31 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Ex-Std7-rusiane7w8wuh8w1broq2agcggo9xb6bpep5vxshi8.jpg",
+        "alt": "Exhibition Stands project 32 by Professional Neon"
+      },
+      {
+        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Ex-Std8-rusiamgdpevk5mxeh9a3hsovv2swpm2lda1oentvog.jpg",
+        "alt": "Exhibition Stands project 33 by Professional Neon"
+      }
+    ]
   }
 ];
 

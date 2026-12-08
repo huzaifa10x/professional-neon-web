@@ -5,7 +5,14 @@ import { HeroFeatureIcon } from "@/components/icons";
 import { contact } from "@/lib/site";
 import { CountUp, Expandable, FaqAccordion, ReviewTrack, VideoFacade } from "./Interactive";
 
-export function ConsultationCard({ className = "" }: { className?: string }) {
+export function ConsultationCard({
+  className = "",
+  titleAs: Title = "span",
+}: {
+  className?: string;
+  /** Some live pages mark "Get Consultation" up as an h3; it keeps that level here. */
+  titleAs?: "span" | "h3";
+}) {
   return (
     <a
       href={contact.phones.landline.href}
@@ -15,7 +22,7 @@ export function ConsultationCard({ className = "" }: { className?: string }) {
         <Image src="/images/icons/consult-phone.svg" alt="" width={18} height={18} />
       </span>
       <span>
-        <span className="block text-[14px] font-semibold leading-[17.5px] text-ink-2">Get Consultation</span>
+        <Title className="block text-[14px] font-semibold leading-[17.5px] text-ink-2">Get Consultation</Title>
         <span className="block text-[12.5px] font-semibold text-gold-ink">{contact.phones.landline.consult}</span>
       </span>
     </a>

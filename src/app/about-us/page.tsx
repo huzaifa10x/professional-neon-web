@@ -40,7 +40,7 @@ export default function AboutPage() {
                   href={d.href}
                   target="_blank"
                   rel="noopener"
-                  className="group inline-flex items-center gap-4 py-1 font-heading text-[16px] font-bold tracking-[0.02em] text-primary transition-colors hover:text-ink md:text-[18px]"
+                  className="group inline-flex items-center gap-4 py-1 font-heading text-[16px] font-bold tracking-[0.02em] text-gold-ink transition-colors hover:text-ink md:text-[18px]"
                 >
                   <Image src="/images/icons/pages/doc.webp" alt="" width={24} height={24} className="size-6" />
                   {d.label}

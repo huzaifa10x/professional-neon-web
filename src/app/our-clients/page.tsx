@@ -1,65 +1,106 @@
+import Image from "next/image";
+import { JsonLd } from "@/components/JsonLd";
+import { PageBanner } from "@/components/pages/PageBanner";
+import { pageGraph } from "@/lib/schema";
+import { pageMetadata } from "@/lib/seo";
 
-import { PageBanner } from '@/components/pages/PageBanner';
-import fs from 'fs';
-import path from 'path';
-import Image from 'next/image';
+const path = "/our-clients/";
+const title = "Our Clients - Professional Neon";
+const description =
+  "Brands that trust Professional Neon for signage, hoardings, exhibition stands and event production in Dubai, Sharjah and across the UAE.";
 
-export default function Page() {
-    const crumbs = [
-        { name: "Home", path: "/" },
-        { name: "Our Clients", path: "/our-clients/" },
-    ];
+export const metadata = pageMetadata({ path, title, description });
 
-    const clientsDirectory = path.join(
-        process.cwd(),
-        'public',
-        'images',
-        'our-clients'
-    );
+const crumbs = [
+  { name: "Home", path: "/" },
+  { name: "Our Clients", path },
+];
 
-    const clientImages = fs
-        .readdirSync(clientsDirectory)
-        .filter((file) => /\.(png|jpe?g|svg|webp)$/i.test(file));
+/** Client logos in public/images/our-clients, in the same order as the live page. */
+const logos = [
+  "1Client-Logos-2_jpg_21.jpg",
+  "2Client-Logos-2_jpg_22.jpg",
+  "3Client-Logos-2_jpg_28.jpg",
+  "4Client-Logos-2_jpg_29.jpg",
+  "5Client-Logos-2_jpg_30.jpg",
+  "6Client-Logos-2_jpg_31.jpg",
+  "7Client-Logos-2_jpg_32.jpg",
+  "8Client-Logos-2_jpg_03.jpg",
+  "9Client-Logos-2_jpg_05.jpg",
+  "22Client-Logos-2_jpg_09.jpg",
+  "22Client-Logos-2_jpg_11.jpg",
+  "23Client-Logos-2_jpg_18.jpg",
+  "43Client-Logos-2_jpg_19.jpg",
+  "99Client-Logos-2_jpg_07.jpg",
+  "Client-Logos-2_jpg_03.jpg",
+  "Client-Logos-2_jpg_05.jpg",
+  "Client-Logos-2_jpg_07.jpg",
+  "Client-Logos-2_jpg_09.jpg",
+  "Client-Logos-2_jpg_11.jpg",
+  "Client-Logos-2_jpg_17.jpg",
+  "Client-Logos-2_jpg_18.jpg",
+  "Client-Logos-2_jpg_19.jpg",
+  "Client-Logos-2_jpg_20.jpg",
+  "Client-Logos-2_jpg_21.jpg",
+  "Client-Logos-2_jpg_22.jpg",
+  "Client-Logos-2_jpg_28.jpg",
+  "Client-Logos-2_jpg_29.jpg",
+  "Client-Logos-2_jpg_30.jpg",
+  "Client-Logos-2_jpg_31.jpg",
+  "Client-Logos-2_jpg_32.jpg",
+  "Client-Logos-2_jpg_38.jpg",
+  "Client-Logos-2_jpg_39.jpg",
+  "Client-Logos-2_jpg_40.jpg",
+  "Client-Logos-2_jpg_41.jpg",
+  "Client-Logos-2_jpg_42.jpg",
+  "Client-Logos-43_jpg_03.jpg",
+  "Client-Logos-43_jpg_05.jpg",
+  "Client-Logos-43_jpg_07.jpg",
+  "Client-Logos-43_jpg_09.jpg",
+  "Client-Logos-43_jpg_11.jpg",
+  "Client-Logos-43_jpg_18.jpg",
+  "Client-Logos-43_jpg_19.jpg",
+  "Client-Logos-43_jpg_20.jpg",
+  "Client-Logos-43_jpg_21.jpg",
+  "Client-Logos-43_jpg_22.jpg",
+  "Client-Logos-43_jpg_28.jpg",
+  "Client-Logos-43_jpg_29.jpg",
+  "Client-Logos-43_jpg_30.jpg",
+  "Client-Logos-43_jpg_31.jpg",
+  "Client-Logos-43_jpg_32.jpg",
+  "Client-Logos-43_jpg_38.jpg",
+  "Client-Logos-43_jpg_39.jpg",
+  "Client-Logos-43_jpg_40.jpg",
+  "Client-Logos-43_jpg_41.jpg",
+  "Client-Logos-43_jpg_42.jpg",
+];
 
-    return (
-        <>
-            <PageBanner
-                image="/images/pages/about-banner.webp"
-                title="Our Clients"
-                crumbs={crumbs}
-            />
+export default function OurClientsPage() {
+  return (
+    <>
+      <JsonLd data={pageGraph({ path, title, description, crumbs })} />
+      {/* The live page has no h1, so the banner title is the h1 here. */}
+      <PageBanner image="/images/pages/about-banner.webp" title="Our Clients" titleAs="h1" crumbs={crumbs} />
 
-            <section className="py-20 lg:py-28 bg-slate-50/50">
-                <div className="container-site mx-auto px-4 max-w-7xl">
-                    {/* Optional Section Header */}
-                    <div className="text-center max-w-2xl mx-auto mb-12 lg:mb-16">
-                        <p className="text-sm font-semibold uppercase tracking-widest text-primary mb-2">
-                            Trusted Partners
-                        </p>
-                        <h2 className="text-3xl lg:text-4xl font-bold tracking-tight text-slate-900">
-                            Powering industry-leading teams
-                        </h2>
-                    </div>
-
-                    {/* Logo Grid */}
-                    <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4 lg:gap-6">
-                        {clientImages.map((image, index) => (
-                            <div
-                                key={image}
-                                className="group relative flex items-center justify-center p-6 lg:p-8 bg-white/80 backdrop-blur-sm border border-slate-200/60 rounded-2xl shadow-xs hover:shadow-xl hover:shadow-slate-200/50 hover:-translate-y-1 hover:border-slate-300/80 transition-all duration-300 ease-out min-h-[120px]"
-                            >
-                                <Image
-                                    src={`/images/our-clients/${image}`}
-                                    alt={`Client ${index + 1}`}
-                                    width={160}
-                                    height={80}
-                                    className="max-h-19 w-auto max-w-[140px] object-contain grayscale opacity-60 group-hover:grayscale-0 group-hover:opacity-100 group-hover:scale-105 transition-all duration-300 ease-out"
-                                />
-                            </div>
-                        ))}
-                    </div>
-                </div>
-            </section>
-        </>
-    );
+      <section className="bg-surface py-16 md:py-24" aria-label="Client logos">
+        <ul className="container-site grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 lg:gap-6">
+          {logos.map((file, i) => (
+            <li
+              key={file}
+              className="group flex min-h-[120px] items-center justify-center rounded-2xl border border-line bg-white p-5 transition duration-300 hover:-translate-y-1 hover:border-brand/60 hover:shadow-[0_20px_40px_-24px_rgba(13,23,29,0.35)] lg:p-6"
+            >
+              <Image
+                src={`/images/our-clients/${file}`}
+                alt={`Professional Neon client logo ${i + 1}`}
+                width={293}
+                height={181}
+                sizes="(min-width: 1024px) 190px, (min-width: 640px) 28vw, 42vw"
+                className="h-auto w-full max-w-[180px] object-contain transition duration-300 group-hover:scale-105"
+              />
+            </li>
+          ))}
+        </ul>
+      </section>
+    </>
+  );
 }

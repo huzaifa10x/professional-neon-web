@@ -9,6 +9,7 @@ export function PageBanner({
   eyebrow,
   crumbs,
   titleAs: Title = "h2",
+  overlay = false,
 }: {
   image: string;
   title: string;
@@ -16,6 +17,8 @@ export function PageBanner({
   crumbs: Crumb[];
   /** Heading level of the title. Matches the live page, where the banner title is not always the h1. */
   titleAs?: "h1" | "h2";
+  /** Darken the left side on desktop too, for photos that are not made as banners. */
+  overlay?: boolean;
 }) {
   return (
     <>
@@ -33,7 +36,9 @@ export function PageBanner({
         />
         <div
           aria-hidden="true"
-          className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,8,11,0.92)_0%,rgba(5,8,11,0.78)_55%,rgba(5,8,11,0.35)_100%)] md:hidden"
+          className={`absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,8,11,0.92)_0%,rgba(5,8,11,0.78)_55%,rgba(5,8,11,0.35)_100%)] ${
+            overlay ? "md:bg-[linear-gradient(90deg,rgba(5,8,11,0.9)_0%,rgba(5,8,11,0.75)_45%,rgba(5,8,11,0.2)_100%)]" : "md:hidden"
+          }`}
         />
         <div className="container-site flex min-h-[230px] flex-col justify-center py-12 md:min-h-[clamp(280px,19.8vw,380px)]">
           {eyebrow ? (
@@ -94,7 +99,7 @@ export function Eyebrow({
   className?: string;
 }) {
   return (
-    <Tag className={`flex items-center gap-3 font-heading text-[13px] font-bold uppercase tracking-[0.06em] text-primary md:text-[15px] ${className}`}>
+    <Tag className={`flex items-center gap-3 font-heading text-[13px] font-bold uppercase tracking-[0.06em] text-gold-ink md:text-[15px] ${className}`}>
       <span className="h-[3px] w-10 shrink-0 bg-brand md:w-[56px]" aria-hidden="true" />
       {children}
     </Tag>
