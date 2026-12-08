@@ -85,7 +85,9 @@ const hoarding: HeroTheme = {
 };
 
 /** Banner backgrounds are the same images as the live homepage slider, in the same order. */
-export const heroSlides: { image: string; alt: string; theme: HeroTheme }[] = [
+export const heroSlides: { image: string; alt: string; theme: HeroTheme; framed?: boolean }[] = [
+  // Figma hero: the gold frame and dark side are part of the artwork.
+  { image: "/images/hero/slide-00.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, framed: true },
   { image: "/images/hero/slide-01.webp", alt: "Exhibition stand and event production by Professional Neon", theme: events },
   { image: "/images/hero/slide-02.webp", alt: "Directional and wayfinding signage installed in Sharjah", theme: signage },
   { image: "/images/hero/slide-03.webp", alt: "Custom exhibition stands built by Professional Neon", theme: exhibition },
@@ -105,8 +107,47 @@ export const about = {
   eyebrowLead: "About",
   eyebrowBrand: "PROFESSIONAL NEON",
   heading: "Leading Signage Company in Sharjah | Professional Neon",
-  video: { youtubeId: "oruTJYM6i0w", label: "Event Setup", title: "Professional Neon", poster: "/images/pages/video-poster.webp" },
+  video: { youtubeId: "oruTJYM6i0w", label: "Event Setup", title: "Professional Neon", poster: "/images/home/video-event-setup.webp" },
 };
+
+/** "Our Services" cards under the hero (Figma home frame). */
+export const homeServices = [
+  {
+    title: "Event Production",
+    text: "Premium quality event merchandise to make your brand unforgettable.",
+    image: "/images/home/services/event-production.webp",
+    icon: "stage",
+    href: "/portfolio/event-backdrop/",
+  },
+  {
+    title: "Exhibition Stands",
+    text: "Eye-catching exhibition stands designed to attract and engage.",
+    image: "/images/home/services/exhibition-stands.webp",
+    icon: "screen",
+    href: "/exhibition-stands-dubai/",
+  },
+  {
+    title: "Signage",
+    text: "Creative signage solutions to make your message stand out.",
+    image: "/images/home/services/signage.webp",
+    icon: "sign",
+    href: "/signage/",
+  },
+  {
+    title: "Hoarding",
+    text: "High-impact hoarding branding for maximum visibility.",
+    image: "/images/home/services/hoarding.webp",
+    icon: "fence",
+    href: "/portfolio/fenching-hoardings/",
+  },
+  {
+    title: "Branding",
+    text: "Premium quality event merchandise to make your brand unforgettable.",
+    image: "/images/home/services/branding.webp",
+    icon: "print",
+    href: "/contact-us/",
+  },
+] as const;
 
 export const whyChoose = {
   heading: ["Why Choose Professional Neon", "as Your Sharjah Signage Partner"],
@@ -197,22 +238,25 @@ export const projects = [
 ];
 
 /** Google reviews as shown on the live homepage. */
-export const reviews = [
-  {
-    name: "Mina geoerge wahba",
-    text: "excllent customer services\nI would like to take an opportunity to reintroduce our company professional neon  involved event organizing and manufacturing business for the past 18 years.\nexhibition booths, stands, event management, outdoor campaign, mall kiosks, interior decoration, signage, stage, backdrop with all types of printing Indoor & outdoor  and LED screens (as a rental).",
-  },
+export const reviews: { name: string; text: string; when?: string }[] = [
   {
     name: "nat cann",
+    when: "1 year ago",
     text: "I recently partnered with Professional Neon Advertising in Sharjah, UAE, for branding and signage work, and the experience was excellent from start to finish. Their team was highly professional, responsive, and committed to delivering exactly what my business needed.\n\nThe design solutions they provided were creative, practical, and perfectly aligned with my brand goals. Every detail was handled with care, the turnaround time was quick, and the finished work exceeded my expectations in both quality and presentation.\n\nWhat truly impressed me was their ability to combine creativity with functionality. The materials they produced not only looked great but also added real value by improving my business’s visibility and impact. Their pricing was also very reasonable considering the quality and professionalism delivered.\n\nOverall, doing business with Professional Neon Advertising was smooth and rewarding. I would confidently recommend them to any company or entrepreneur in the UAE looking for dependable, innovative, and high-quality advertising and branding services.",
   },
   {
     name: "Joyce Appiah",
+    when: "1 year ago",
     text: "Professional Neon is the most complete and excellent company in the UAE. My first encounter with them was great and overwhelming; their professionalism and customer service were top-notch. Good representation for their name and work.",
   },
   {
     name: "Shanaz Packeer",
+    when: "2 years ago",
     text: "Mina and the whole team are extremely helpful for events set up and go the extra mile. It was a pleasant customer experience working with them.",
+  },
+  {
+    name: "Mina geoerge wahba",
+    text: "excllent customer services\nI would like to take an opportunity to reintroduce our company professional neon  involved event organizing and manufacturing business for the past 18 years.\nexhibition booths, stands, event management, outdoor campaign, mall kiosks, interior decoration, signage, stage, backdrop with all types of printing Indoor & outdoor  and LED screens (as a rental).",
   },
   { name: "Hozaifah farrukh", text: "nice place" },
   { name: "Mike Traut", text: "Excellent service" },
@@ -221,4 +265,4 @@ export const reviews = [
 ];
 
 export const footerAbout =
-  "Professional Neon Advertising has been serving clients since 2007, bringing over 17 years of expertise in the industry. We specialize in Signage, Hoarding & Fencing, Events, Exhibition Booths, A/V Equipment, Outdoor & Indoor Advertising and Construction.";
+  "Professional Neon Advertising has been serving clients since 2006, bringing over 17 years of expertise in the industry. We specialize in Signage, Hoarding & Fencing, Events, Exhibition Booths, A/V Equipment, Outdoor & Indoor Advertising and Construction.";

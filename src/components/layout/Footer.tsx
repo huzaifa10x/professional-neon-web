@@ -82,7 +82,7 @@ export function Footer() {
             </li>
           </ul>
           <ul className="mt-5 flex gap-2">
-            {socials.map((s) => (
+            {socials.filter((s) => s.icon === "facebook" || s.icon === "instagram").map((s) => (
               <li key={s.name}>
                 <a
                   href={s.href}

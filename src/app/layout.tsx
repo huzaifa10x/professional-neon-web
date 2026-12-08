@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Archivo, Manrope } from "next/font/google";
-import { TopBar, ServiceBar } from "@/components/layout/Bars";
+import { TopBar } from "@/components/layout/Bars";
 import { Header } from "@/components/layout/Header";
 import { Footer, WhatsAppButton } from "@/components/layout/Footer";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
@@ -50,7 +50,6 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </a>
         <TopBar />
         <Header />
-        <ServiceBar />
         <main id="content">{children}</main>
         <Footer />
         <WhatsAppButton />

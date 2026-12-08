@@ -3,10 +3,12 @@ import { HeroSlider } from "@/components/home/HeroSlider";
 import {
   AboutSection,
   FaqSection,
+  OurServices,
   ProjectsSection,
   ReviewsSection,
   ServiceCards,
   SignageSolutions,
+  Strip,
   WhyChoose,
 } from "@/components/home/Sections";
 import { JsonLd } from "@/components/JsonLd";
@@ -82,14 +84,21 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={graph} />
+      <Strip />
       <HeroSlider />
+      <Strip className="h-4 md:h-[30px]" />
+      <OurServices />
       <AboutSection />
       <SignageSolutions />
+      <Strip />
       <WhyChoose />
+      <Strip />
       <ServiceCards />
+      <Strip />
       <FaqSection />
       <ProjectsSection />
       <ReviewsSection />
+      <Strip />
     </>
   );
 }

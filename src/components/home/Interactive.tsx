@@ -27,11 +27,17 @@ export function VideoFacade({ youtubeId, label, title, poster }: { youtubeId: st
     >
       <span className="sr-only">Play video: </span>
       {poster && (
-        // The poster artwork already shows the title and a play button.
+        // The poster artwork already shows the title; badge and play button sit on top.
         <>
           <Image src={poster} alt="" fill sizes="(min-width: 1024px) 572px, 92vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.02]" />
           <span className="sr-only">
             {label} – {title}
+          </span>
+          <Image src="/images/home/pn-badge.webp" alt="" width={52} height={52} className="absolute right-3 top-3 size-10 rounded-full md:size-[52px]" />
+          <span className="absolute left-1/2 top-1/2 grid size-14 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-ink/80 text-white shadow-lg ring-1 ring-white/20 transition-transform group-hover:scale-110 md:size-16">
+            <svg viewBox="0 0 24 24" className="size-6 translate-x-0.5" fill="currentColor" aria-hidden="true">
+              <path d="M8 5.5v13l10.5-6.5z" />
+            </svg>
           </span>
         </>
       )}

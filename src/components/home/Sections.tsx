@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { about, faqs, projects, reviews, services, whyChoose } from "@/content/home";
+import { about, faqs, homeServices, projects, reviews, services, whyChoose } from "@/content/home";
+import { HeroFeatureIcon } from "@/components/icons";
 import { contact } from "@/lib/site";
 import { CountUp, Expandable, FaqAccordion, ReviewTrack, VideoFacade } from "./Interactive";
 
@@ -23,9 +24,76 @@ export function ConsultationCard({ className = "" }: { className?: string }) {
 
 const bodyText = "text-[14.5px] leading-[24.6px] text-muted";
 
+/** Pale yellow band the Figma design puts between sections. */
+export function Strip({ className = "h-2.5 md:h-[15px]" }: { className?: string }) {
+  return <div aria-hidden="true" className={`bg-[#fde58a] ${className}`} />;
+}
+
+/** Soft yellow circles at the page edges (desktop only). */
+function Blob({ className }: { className: string }) {
+  return <span aria-hidden="true" className={`pointer-events-none absolute -z-10 hidden rounded-full bg-[#fef6da] lg:block ${className}`} />;
+}
+
+export function OurServices() {
+  return (
+    <section className="relative isolate overflow-hidden py-16 md:pb-24 md:pt-[120px]" aria-labelledby="our-services">
+      <Blob className="right-[-115px] top-[80px] size-[238px]" />
+      <div className="mx-auto max-w-[1540px] px-5 md:px-10">
+        <p className="flex items-center justify-center gap-4 font-heading text-[15px] font-bold uppercase tracking-[0.3em] text-ink-2/80 md:gap-6 md:text-[22px]">
+          <span className="h-0.5 w-14 bg-brand md:w-[159px]" aria-hidden="true" />
+          Our Services
+          <span className="h-0.5 w-14 bg-brand md:w-[159px]" aria-hidden="true" />
+        </p>
+        <h2 id="our-services" className="mt-4 text-center font-heading text-[32px] font-bold leading-[1.15] tracking-[-0.01em] text-ink md:text-[56px]">
+          Complete Solutions <span className="text-brand">for your Brand</span>
+        </h2>
+        <p className="mx-auto mt-3 max-w-[1185px] text-center font-heading text-[16px] font-semibold leading-snug text-muted md:text-[24px]">
+          From concept to creation, we bring your vision to life with innovative and impactful solutions.
+        </p>
+
+        <ul className="mt-12 grid grid-cols-1 gap-8 sm:grid-cols-2 md:mt-14 lg:grid-cols-5 lg:gap-[clamp(20px,2.9vw,56px)]">
+          {homeServices.map((s) => (
+            <li key={s.title} className="mx-auto w-full max-w-[300px] lg:max-w-[255px]">
+              <Link
+                href={s.href}
+                className="group flex h-full flex-col overflow-hidden rounded-[22px] bg-white pb-6 text-center shadow-[0_6px_22px_-6px_rgba(13,23,29,0.28)] transition-shadow hover:shadow-[0_14px_30px_-10px_rgba(13,23,29,0.4)]"
+              >
+                <span className="relative block aspect-[255/190] overflow-hidden rounded-[22px]">
+                  <Image
+                    src={s.image}
+                    alt=""
+                    fill
+                    sizes="(min-width: 1024px) 255px, (min-width: 640px) 45vw, 300px"
+                    quality={70}
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </span>
+                <span className="relative z-10 mx-auto -mt-6 grid size-12 place-items-center rounded-full bg-brand text-ink shadow-[0_4px_10px_rgba(0,0,0,0.15)]">
+                  <HeroFeatureIcon name={s.icon} className="size-6" />
+                </span>
+                <h3 className="mt-2 font-heading text-[21px] font-bold leading-tight text-ink md:text-[22px]">{s.title}</h3>
+                <p className="mx-auto mt-2 max-w-[200px] text-[12.5px] font-semibold leading-[1.6] text-ink-2">{s.text}</p>
+                <span className="mx-auto mt-auto inline-flex items-center gap-1.5 border-b-2 border-brand pb-1 pt-4 font-heading text-[15px] font-bold text-ink">
+                  Learn More
+                  <svg viewBox="0 0 16 16" className="size-4 text-brand transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M3.3 8h9.4M8.7 4l4 4-4 4" />
+                  </svg>
+                  <span className="sr-only">about {s.title}</span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  );
+}
+
 export function AboutSection() {
   return (
-    <section className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
+    <section className="relative isolate">
+      <Blob className="left-[-214px] top-[-40px] size-[428px]" />
+      <div className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
       <div>
         <p className="eyebrow text-ink-2">
           {about.eyebrowLead} <span className="text-gold-ink">{about.eyebrowBrand}</span>
@@ -54,61 +122,46 @@ export function AboutSection() {
       </div>
 
       <div className="relative pb-8">
-        <div className="relative aspect-[572/357] overflow-hidden rounded-xl">
+        <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
           <VideoFacade {...about.video} />
         </div>
-        <ConsultationCard className="absolute -bottom-1 right-4 sm:right-[-12px]" />
+        <ConsultationCard className="absolute -bottom-1 right-4 sm:right-[-22px]" />
+      </div>
       </div>
     </section>
   );
 }
 
-function Tile({ label, icon, className = "", big = false }: { label: string; icon: string; className?: string; big?: boolean }) {
-  return (
-    <div className={`glow-card relative overflow-hidden rounded-xl ${className}`}>
-      <span aria-hidden="true" className="absolute -bottom-16 -left-10 size-56 rounded-full bg-brand/25 blur-[64px]" />
-      <Image
-        src={icon}
-        alt=""
-        width={96}
-        height={96}
-        className={`absolute ${big ? "right-6 top-6 size-16 sm:size-24" : "right-3 top-3 size-10 sm:right-6 sm:top-6 sm:size-24"}`}
-      />
-      <p className="absolute bottom-3 left-3 font-display text-[14px] font-semibold text-white sm:bottom-5 sm:left-5 sm:text-[18px]">{label}</p>
-    </div>
-  );
-}
-
 export function SignageSolutions() {
   return (
-    <section className="container-site grid items-center gap-12 pb-16 md:pb-24 lg:grid-cols-[572px_1fr] lg:gap-14">
+    <section className="container-site grid items-center gap-12 pb-16 md:pb-28 lg:grid-cols-[584px_1fr] lg:gap-14">
       <div className="relative pb-10">
-        <div className="grid grid-cols-[2fr_1fr] gap-3">
-          <Tile label="LED Signs" icon="/images/icons/tile-led.svg" className="row-span-2 aspect-[377/286]" big />
-          <Tile label="Stands" icon="/images/icons/tile-stands.svg" className="aspect-[183/137]" />
-          <Tile label="3D Letters" icon="/images/icons/tile-3d.svg" className="aspect-[183/137]" />
-        </div>
-        <ConsultationCard className="absolute bottom-0 left-4" />
+        <Image
+          src="/images/home/signage-kiosks.webp"
+          alt="Illuminated retail kiosks and mall displays fabricated by Professional Neon"
+          width={1200}
+          height={602}
+          sizes="(min-width: 1024px) 584px, 92vw"
+          quality={70}
+          className="h-auto w-full"
+        />
+        <ConsultationCard className="absolute bottom-0 left-2" />
       </div>
 
       <div>
-        <h2 className="heading-2 !text-[28px] md:!text-[32px]">Our Signage Solutions</h2>
-        <div className={`mt-5 space-y-4 ${bodyText}`}>
-          <p>
-            As one of the{" "}
-            <Link href="/signage-company-in-dubai/" className="prose-link">
-              top signage suppliers Dubai
-            </Link>
-            , we have an extensive array of signage and branding services for businesses with various needs. Every project is
-            produced by using only the latest machinery, such as CNC routers, laser cutters, large format printers, and water-jet
-            machines. Our services guarantee accurate fabrication and long-lasting quality.
-          </p>
-          <p>
-            Our signage company Sharjah conveniently located in Emirates Industrial City has earned its reputation for local
-            enterprises and international firms. Our presence across Sharjah and Dubai enables us to provide efficient service. We
-            can offer dependable support for our clients throughout the UAE.
-          </p>
-        </div>
+        <h2 className="heading-2 !text-[28px] md:!text-[38px]">Our Signage Solutions</h2>
+        <p className={`mt-5 ${bodyText}`}>
+          As one of the{" "}
+          <Link href="/signage-company-in-dubai/" className="prose-link">
+            top signage suppliers Dubai
+          </Link>
+          , we have an extensive array of signage and branding services for businesses with various needs. Every project is produced
+          by using only the latest machinery, such as CNC routers, laser cutters, large format printers, and water-jet machines. Our
+          services guarantee accurate fabrication and long-lasting quality. Our signage company Sharjah conveniently located in
+          Emirates Industrial City has earned its reputation for local enterprises and international firms. Our presence across
+          Sharjah and Dubai enables us to provide efficient service. We can offer dependable support for our clients throughout the
+          UAE.
+        </p>
       </div>
     </section>
   );
@@ -116,7 +169,7 @@ export function SignageSolutions() {
 
 export function WhyChoose() {
   return (
-    <section className="relative isolate overflow-hidden bg-ink py-16 text-white md:py-24">
+    <section className="relative isolate overflow-hidden bg-ink pb-4 pt-16 text-white md:pt-[72px]">
       <Image src="/images/bg/skyline-dark.jpg" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover" />
       <div className="container-site">
         <h2 className="max-w-[620px] font-heading text-[28px] font-bold leading-[1.25] tracking-[-0.01em] md:text-[38px]">
@@ -151,12 +204,7 @@ export function WhyChoose() {
 
         <dl className="mt-8 grid grid-cols-2 border-t border-white/10 md:grid-cols-4">
           {whyChoose.stats.map((stat, idx) => (
-            <div
-              key={stat.label}
-              className={`flex flex-col-reverse gap-2 py-7 ${idx % 2 ? "border-l border-white/10 pl-6 md:pl-8" : ""} ${
-                idx === 2 ? "md:border-l md:border-white/10 md:pl-8" : ""
-              } max-md:[&:nth-child(n+3)]:border-t max-md:[&:nth-child(n+3)]:border-white/10`}
-            >
+            <div key={stat.label} className={`flex flex-col-reverse gap-2 py-7 ${idx % 2 ? "pl-6 md:pl-0" : ""}`}>
               <dt className="font-heading text-[11.5px] font-bold uppercase tracking-[0.14em] text-white/55">{stat.label}</dt>
               <dd className="font-heading text-[36px] font-bold leading-none md:text-[46px]">
                 <CountUp value={stat.value} />
@@ -172,7 +220,8 @@ export function WhyChoose() {
 
 export function ServiceCards() {
   return (
-    <section className="bg-surface py-16 md:py-24" aria-label="Our services">
+    <section className="relative isolate overflow-hidden py-16 md:py-[120px]" aria-label="Signage and branding services">
+      <Blob className="right-[-170px] top-[80px] size-[340px]" />
       <div className="container-site grid gap-6 md:grid-cols-3">
         {services.map((service) => (
           <article key={service.id} id={service.id} className="flex flex-col rounded-xl border border-line bg-white p-7">
@@ -250,7 +299,9 @@ export function FaqSection() {
 
 export function ProjectsSection() {
   return (
-    <section className="container-site py-16 md:py-24">
+    <section className="relative isolate">
+      <Blob className="left-[-119px] top-[170px] size-[238px]" />
+      <div className="container-site py-16 md:py-24">
       <p className="eyebrow">Our Projects</p>
       <h2 className="heading-2 mt-2">Project We Have Done</h2>
       <ul className="mt-8 grid gap-6 md:grid-cols-3">
@@ -278,6 +329,7 @@ export function ProjectsSection() {
           </li>
         ))}
       </ul>
+      </div>
     </section>
   );
 }
@@ -300,7 +352,10 @@ export function ReviewsSection() {
                     <span className="grid size-10 shrink-0 place-items-center rounded-full bg-navy font-display text-[15px] font-bold uppercase text-brand">
                       {review.name.charAt(0)}
                     </span>
-                    <figcaption className="min-w-0 flex-1 truncate text-[15px] font-semibold text-ink-2">{review.name}</figcaption>
+                    <figcaption className="min-w-0 flex-1">
+                      <span className="block truncate text-[15px] font-semibold text-ink-2">{review.name}</span>
+                      {review.when && <span className="block text-[12.5px] text-muted">{review.when}</span>}
+                    </figcaption>
                     <span className="rounded-full border border-line px-2 text-[12px] font-bold leading-[22px] text-muted">Google</span>
                   </div>
                   <div className="mt-4 flex gap-0.5" role="img" aria-label="5 out of 5 stars">

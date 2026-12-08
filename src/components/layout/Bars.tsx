@@ -1,6 +1,4 @@
-import Image from "next/image";
-import Link from "next/link";
-import { contact, serviceLinks } from "@/lib/site";
+import { contact } from "@/lib/site";
 import { PhoneIcon } from "@/components/icons";
 
 export function TopBar() {
@@ -18,27 +16,5 @@ export function TopBar() {
         </div>
       </div>
     </div>
-  );
-}
-
-export function ServiceBar() {
-  return (
-    <nav aria-label="Services" className="border-b border-line bg-white">
-      <ul className="container-site flex h-[63px] items-center gap-2 overflow-x-auto [scrollbar-width:none]">
-        {serviceLinks.map((s) => (
-          <li key={s.label} className="shrink-0">
-            <Link
-              href={s.href}
-              className="flex items-center gap-2 rounded-full border border-line bg-white py-[5px] pl-1.5 pr-4 text-[13px] font-semibold text-ink-2 transition-colors hover:border-brand hover:bg-brand/10"
-            >
-              <span className="grid size-7 place-items-center rounded-full bg-surface">
-                <Image src={s.icon} alt="" width={16} height={16} />
-              </span>
-              {s.label}
-            </Link>
-          </li>
-        ))}
-      </ul>
-    </nav>
   );
 }

@@ -87,6 +87,7 @@ export function HeroSlider() {
   }, [paused, goTo]);
 
   const slide = heroSlides[textIndex].theme;
+  const framed = Boolean(heroSlides[bgIndex].framed);
   let i = 0; // stagger index for .reveal items
 
   return (
@@ -118,22 +119,25 @@ export function HeroSlider() {
                 preload={idx === 0}
                 loading={idx === 0 ? "eager" : "lazy"}
                 fetchPriority={idx === 0 ? "high" : "low"}
-                className="object-cover object-[70%_center] lg:object-right"
+                className={`object-cover object-[70%_center] ${s.framed ? "lg:object-center" : "lg:object-right"}`}
               />
             </div>
           ) : null,
         )}
       </div>
 
-      {/* Dark fade so the copy stays readable over any banner */}
+      {/* Dark fade so the copy stays readable over any banner. The Figma banner
+          (framed) already has a dark side and gold frame, so on desktop it shows as is. */}
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,8,11,0.96)_0%,rgba(5,8,11,0.9)_30%,rgba(5,8,11,0.45)_58%,rgba(5,8,11,0.05)_80%)] max-lg:bg-[linear-gradient(180deg,rgba(5,8,11,0.55)_0%,rgba(5,8,11,0.88)_55%,rgba(5,8,11,0.95)_100%)]"
+        className={`absolute inset-0 -z-10 transition-opacity duration-700 bg-[linear-gradient(90deg,rgba(5,8,11,0.96)_0%,rgba(5,8,11,0.9)_30%,rgba(5,8,11,0.45)_58%,rgba(5,8,11,0.05)_80%)] max-lg:bg-[linear-gradient(180deg,rgba(5,8,11,0.55)_0%,rgba(5,8,11,0.88)_55%,rgba(5,8,11,0.95)_100%)] ${
+          framed ? "lg:opacity-75 min-[1760px]:opacity-0" : ""
+        }`}
       />
-      <GoldFrame />
+      <GoldFrame hidden={framed} />
 
       {/* Copy */}
-      <div className="mx-auto flex h-full max-w-[1360px] items-center px-5 md:px-10">
+      <div className="flex h-full items-center px-5 md:px-10 lg:pl-[10.2vw] lg:pr-10">
         <div key={textIndex} className="hero-copy max-w-[780px]" data-state={copyState}>
           <p className="reveal flex items-center gap-3 text-[13px] font-semibold uppercase tracking-[0.12em] md:text-[15px]" style={{ "--i": i++ } as React.CSSProperties}>
             <span className="h-px w-[35px] bg-brand" aria-hidden="true" />
@@ -181,7 +185,7 @@ export function HeroSlider() {
       </div>
 
       {/* Controls */}
-      <div className="absolute inset-x-0 bottom-6 mx-auto flex max-w-[1360px] items-center justify-between gap-4 px-5 md:px-10">
+      <div className="absolute inset-x-0 bottom-5 flex items-center justify-between gap-4 px-5 md:px-10 lg:pl-[10.2vw] lg:pr-[4vw]">
         <div className="flex flex-wrap items-center" role="tablist" aria-label="Choose slide">
           {heroSlides.map((s, idx) => (
             <button
@@ -226,11 +230,11 @@ function ArrowButton({ direction, onClick }: { direction: "prev" | "next"; onCli
 }
 
 /** Gold sweeps framing the banner, as in the design. */
-function GoldFrame() {
+function GoldFrame({ hidden }: { hidden: boolean }) {
   return (
     <svg
       aria-hidden="true"
-      className="pointer-events-none absolute inset-0 -z-10 hidden h-full w-full lg:block"
+      className={`pointer-events-none absolute inset-0 -z-10 hidden h-full w-full transition-opacity duration-700 lg:block ${hidden ? "opacity-0" : ""}`}
       viewBox="0 0 1920 621"
       preserveAspectRatio="none"
     >
