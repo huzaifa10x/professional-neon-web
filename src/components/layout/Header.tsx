@@ -183,7 +183,7 @@ export function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-40 border-b border-transparent bg-white/95 backdrop-blur-md transition-shadow ${
+      className={`sticky top-0 z-40 border-b border-transparent bg-white backdrop-blur-md transition-shadow ${
         scrolled ? "shadow-[0_10px_30px_-20px_rgba(13,23,29,0.45)]" : ""
       }`}
     >
