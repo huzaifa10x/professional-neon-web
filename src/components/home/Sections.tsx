@@ -86,7 +86,7 @@ export function OurServices() {
                     fill
                     sizes="(min-width: 1024px) 245px, (min-width: 640px) 45vw, 280px"
                     quality={75}
-                    className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    className="object-fill transition-transform duration-500 group-hover:scale-105"
                   />
                 </span>
 
