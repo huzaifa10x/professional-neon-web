@@ -3,11 +3,92 @@
 import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { contact, mainNav, type NavItem } from "@/lib/site";
+import { contact, mainNav, type NavGroup, type NavItem } from "@/lib/site";
 import { ChevronDown, MenuIcon, PhoneIcon } from "@/components/icons";
 
 const linkCls =
   "rounded-full px-3.5 py-2 text-[14px] font-semibold leading-[21px] text-ink-2 transition-colors hover:text-brand-dark";
+
+function MenuThumb({ src, show, className }: { src: string; show: boolean; className: string }) {
+  return (
+    <span className={`relative block shrink-0 overflow-hidden rounded-md bg-surface ${className}`}>
+      {show && <Image src={src} alt="" fill sizes="96px" quality={60} className="object-cover" />}
+    </span>
+  );
+}
+
+/** A Portfolios column: the group title (an h3, as on the live site) and its services, each with a picture. */
+function MegaGroup({ group, show, twoCols = false }: { group: NavGroup; show: boolean; twoCols?: boolean }) {
+  const title = (
+    <>
+      <MenuThumb src={group.image} show={show} className="h-11 w-14" />
+      <span>{group.label}</span>
+    </>
+  );
+  const titleCls = "flex items-center gap-3 font-heading text-[15px] font-bold text-ink";
+  return (
+    <div>
+      <h3>
+        {group.href ? (
+          <Link href={group.href} prefetch={false} className={`${titleCls} rounded-lg transition-colors hover:text-brand-dark`}>
+            {title}
+          </Link>
+        ) : (
+          <span className={titleCls}>{title}</span>
+        )}
+      </h3>
+      {group.links.length > 0 && (
+        <ul className={`mt-3 grid gap-x-5 gap-y-1 border-t border-line pt-3 ${twoCols ? "grid-cols-2" : ""}`}>
+          {group.links.map((link) => (
+            <li key={link.href}>
+              <Link
+                href={link.href}
+                prefetch={false}
+                className="flex items-center gap-3 rounded-lg p-1.5 text-[13.5px] font-medium leading-tight text-ink-2 transition-colors hover:bg-surface hover:text-brand-dark"
+              >
+                <MenuThumb src={link.image} show={show} className="h-9 w-12" />
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
+    </div>
+  );
+}
+
+function MegaMenu({ item }: { item: Extract<NavItem, { groups: NavGroup[] }> }) {
+  // Thumbnails load the first time the menu opens, not with every page.
+  const [show, setShow] = useState(false);
+  const arm = () => setShow(true);
+  const [signage, events, ...rest] = item.groups;
+  return (
+    <li className="group" onPointerEnter={arm} onFocus={arm}>
+      <button type="button" className={`${linkCls} inline-flex items-center gap-1`} aria-haspopup="true">
+        {item.label}
+        <ChevronDown className="size-4 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
+      </button>
+      {/* Spans the header; the top padding bridges the gap between the button and the panel. */}
+      <div className="invisible absolute inset-x-0 top-[calc(100%-18px)] z-50 pt-[18px] opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+        <div className="border-y border-line bg-white shadow-[0_24px_48px_-24px_rgba(13,23,29,0.35)]">
+          <div className="container-site grid grid-cols-12 gap-8 py-7">
+            <div className="col-span-6">
+              <MegaGroup group={signage} show={show} twoCols />
+            </div>
+            <div className="col-span-3 border-l border-line pl-8">
+              <MegaGroup group={events} show={show} />
+            </div>
+            <div className="col-span-3 space-y-5 border-l border-line pl-8">
+              {rest.map((group) => (
+                <MegaGroup key={group.label} group={group} show={show} />
+              ))}
+            </div>
+          </div>
+        </div>
+      </div>
+    </li>
+  );
+}
 
 function DesktopItem({ item }: { item: NavItem }) {
   if ("href" in item) {
@@ -20,68 +101,30 @@ function DesktopItem({ item }: { item: NavItem }) {
     );
   }
 
-  const isMega = "groups" in item;
+  if ("groups" in item) return <MegaMenu item={item} />;
+
   return (
     <li className="group relative">
       <button type="button" className={`${linkCls} inline-flex items-center gap-1`} aria-haspopup="true">
         {item.label}
         <ChevronDown className="size-4 transition-transform group-hover:rotate-180 group-focus-within:rotate-180" />
       </button>
-      <div
-        className={`invisible absolute top-full z-50 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 ${
-          isMega ? "left-1/2 -translate-x-1/2" : "left-0"
-        }`}
-      >
+      <div className="invisible absolute left-0 top-full z-50 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
         <div className="rounded-xl border border-line bg-white p-5 shadow-[0_24px_48px_-24px_rgba(13,23,29,0.35)]">
-          {isMega ? (
-            <div className="grid w-[640px] grid-cols-3 gap-6">
-              {/* First two groups get a column each; the short ones share the third. */}
-              {[item.groups.slice(0, 1), item.groups.slice(1, 2), item.groups.slice(2)].map((column, ci) => (
-                <div key={ci} className="space-y-5">
-                  {column.map((group) => (
-                    <div key={group.label}>
-                      {/* Column titles are h3s, as in the live site's menu. */}
-                      <h3 className="eyebrow mb-2">
-                        {group.href ? (
-                          <Link href={group.href} prefetch={false} className="hover:underline">
-                            {group.label}
-                          </Link>
-                        ) : (
-                          group.label
-                        )}
-                      </h3>
-                      {group.links.length > 0 && (
-                        <ul className="space-y-1">
-                          {group.links.map((link) => (
-                            <li key={link.href}>
-                              <Link href={link.href} prefetch={false} className="block py-1 text-[13.5px] text-ink-2 hover:text-brand-dark">
-                                {link.label}
-                              </Link>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </div>
-                  ))}
-                </div>
-              ))}
-            </div>
-          ) : (
-            <ul className="w-52 space-y-1">
-              {item.links.map((link) => (
-                <li key={link.href}>
-                  <a
-                    href={link.href}
-                    target="_blank"
-                    rel="noopener"
-                    className="block py-1 text-[13.5px] text-ink-2 hover:text-brand-dark"
-                  >
-                    {link.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          )}
+          <ul className="w-52 space-y-1">
+            {item.links.map((link) => (
+              <li key={link.href}>
+                <a
+                  href={link.href}
+                  target="_blank"
+                  rel="noopener"
+                  className="block py-1 text-[13.5px] text-ink-2 hover:text-brand-dark"
+                >
+                  {link.label}
+                </a>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </li>
