@@ -21,13 +21,16 @@ export const socials = [
 ] as const;
 
 export type NavLink = { label: string; href: string };
-export type NavGroup = { label: string; href?: string; links: NavLink[] };
+/** Portfolios mega-menu entries carry a thumbnail: a local image, or one of the live site's gallery thumbnails. */
+export type NavGroupLink = NavLink & { image: string };
+export type NavGroup = { label: string; href?: string; image: string; links: NavGroupLink[] };
 export type NavItem =
   | { label: string; href: string }
   | { label: string; groups: NavGroup[] }
   | { label: string; links: (NavLink & { external?: boolean })[] };
 
 const WP_UPLOADS = `${SITE_URL}/wp-content/uploads/2022/11`;
+const THUMBS = `${SITE_URL}/wp-content/uploads/elementor/thumbs`;
 
 /** Main navigation, mirroring the live site's menu and URLs. */
 export const mainNav: NavItem[] = [
@@ -39,32 +42,34 @@ export const mainNav: NavItem[] = [
       {
         label: "Signage",
         href: "/signage/",
+        image: "/images/home/services/signage.webp",
         links: [
-          { label: "3D Letters", href: "/portfolio/3d-letters/" },
-          { label: "Acrylic Signs", href: "/portfolio/acrylic-sign/" },
-          { label: "External Signage", href: "/portfolio/external-signage/" },
-          { label: "Building & Directory Signs", href: "/portfolio/building-directory-sign/" },
-          { label: "Construction Signs", href: "/portfolio/construction-sign/" },
-          { label: "Directional Signs", href: "/portfolio/directional-sign/" },
-          { label: "EMG & Caution Signs", href: "/portfolio/emg-caution-signs/" },
-          { label: "Traffic & Car Parking Sign", href: "/portfolio/traffic-car-parking-signs/" },
-          { label: "Restaurant Sign", href: "/portfolio/restaurant-sign/" },
-          { label: "Reception Sign", href: "/portfolio/reception-sign/" },
-          { label: "Metal Sign", href: "/portfolio/metal-signs/" },
+          { label: "3D Letters", href: "/portfolio/3d-letters/", image: `${THUMBS}/3D-Letters1-rusialijiku9u0yrmqvgxaxf9oxjhwyv15e6xdv9uo.jpg` },
+          { label: "Acrylic Signs", href: "/portfolio/acrylic-sign/", image: `${THUMBS}/Acrylic-Sign1-rusi8tliluerwjjlzz8u7r22vhokyhx44d16aki1ls.jpg` },
+          { label: "External Signage", href: "/portfolio/external-signage/", image: `${THUMBS}/lightbox-signage-rushw10ll0w9vm4mpg5n9za7soqq6t4n11d94zgyao.jpeg` },
+          { label: "Building & Directory Signs", href: "/portfolio/building-directory-sign/", image: `${THUMBS}/Building-Dirctory1-rusia0u3c81yqlsszhxoeg5a77rgskormb1idapxnk.jpg` },
+          { label: "Construction Signs", href: "/portfolio/construction-sign/", image: `${THUMBS}/Construction-Sign1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg` },
+          { label: "Directional Signs", href: "/portfolio/directional-sign/", image: `${THUMBS}/Directional-Sign1-rusi9nocojjy82bx4c8wfjgtvtkbst8iwhwpnf9g2o.jpg` },
+          { label: "EMG & Caution Signs", href: "/portfolio/emg-caution-signs/", image: `${THUMBS}/Emg-Caution16-rusi94vkvuu7rv38644d1o7m044ziv5w5wv01w1bj4.jpg` },
+          { label: "Traffic & Car Parking Sign", href: "/portfolio/traffic-car-parking-signs/", image: `${THUMBS}/traffic-sign-rusi5vdr5kddgltw87bzvzuzqy83sp7g1rbb2avj4w.jpeg` },
+          { label: "Restaurant Sign", href: "/portfolio/restaurant-sign/", image: `${THUMBS}/Restuarant-Sign13-600x380-3-1-rusi7vrbrt4gakwrhkm9pzlhhmbd9e6rzpjp0lw7ts.jpg` },
+          { label: "Reception Sign", href: "/portfolio/reception-sign/", image: `${THUMBS}/Reception-Sign11-rusi88x2fhmgt4dncqb1ow9xt0ii95n0piohqhcpeo.jpg` },
+          { label: "Metal Sign", href: "/portfolio/metal-signs/", image: `${THUMBS}/Metal-Sign14-rusi8cof6trm3k86qrxjyvbs6jzz3y1y21afnl74ps.jpg` },
         ],
       },
       {
         label: "Events",
+        image: "/images/home/services/event-production.webp",
         links: [
-          { label: "3D Mockup", href: "/portfolio/3d-mockup/" },
-          { label: "Event Backdrop", href: "/portfolio/event-backdrop/" },
-          { label: "Exhibition Stands", href: "/exhibition-stands-dubai/" },
+          { label: "3D Mockup", href: "/portfolio/3d-mockup/", image: `${THUMBS}/3D-Mouckup1-1-rusibiew5s3b4dmzan3eukmk26fdzblgto86q2ihsw.jpg` },
+          { label: "Event Backdrop", href: "/portfolio/event-backdrop/", image: `${THUMBS}/Event-Backdrop1-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg` },
+          { label: "Exhibition Stands", href: "/exhibition-stands-dubai/", image: "/images/home/services/exhibition-stands.webp" },
         ],
       },
       // On the live site these three column titles are h3s, like "Signage" and "Events".
-      { label: "Fencing Hoardings", href: "/portfolio/fenching-hoardings/", links: [{ label: "PVC Fence", href: "/portfolio/pvc-fence/" }] },
-      { label: "Audio Visuals", href: "/portfolio/audio-visual/", links: [] },
-      { label: "Video", href: "/portfolios/video/", links: [] },
+      { label: "Fencing Hoardings", href: "/portfolio/fenching-hoardings/", image: "/images/pages/card-hoarding.webp", links: [{ label: "PVC Fence", href: "/portfolio/pvc-fence/", image: "/images/pages/card-pvc-fence.webp" }] },
+      { label: "Audio Visuals", href: "/portfolio/audio-visual/", image: "/images/pages/card-audio-visual.webp", links: [] },
+      { label: "Video", href: "/portfolios/video/", image: "/images/pages/video-poster.webp", links: [] },
     ],
   },
   { label: "Products", href: "/products/" },
