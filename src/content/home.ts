@@ -29,9 +29,9 @@ export type HeroIcon =
   | "brush";
 
 const exhibition: HeroTheme = {
-  eyebrow: "Premium Exhibition Solutions",
-  title: ["Leading Exhibition Stand", "Contractor in UAE"],
-  tagline: ["Creative Designs", "Precision Craftsmanship", "Unforgettable Experiences"],
+  eyebrow: "DESIGNED TO MAKE YOUR BRAND STAND OUT",
+  title: ["Custom Exhibition Stands", "Across the UAE"],
+  tagline: ["Creative 3D Designs", "In-House Fabrication", "Complete Installation"],
   features: [
     { label: "Custom Stands", icon: "stand" },
     { label: "Modular Stands", icon: "modular" },
@@ -39,13 +39,13 @@ const exhibition: HeroTheme = {
     { label: "Fabrication", icon: "hammer" },
     { label: "Installation", icon: "wrench" },
   ],
-  cta: { label: "Get a Free Quote", href: "/contact-us/" },
+  cta: { label: "Get Your Stand Designed", href: "/contact-us/" },
 };
 
 const signage: HeroTheme = {
-  eyebrow: "Signage Company in Sharjah",
-  title: ["Leading Signage Company", "In UAE"],
-  tagline: ["LED Signs", "3D Acrylic & Stainless Steel Letters", "Outdoor Hoardings"],
+  eyebrow: "CUSTOM SIGNAGE & BRANDING SOLUTIONS",
+  title: ["Leading Signage Company", "in Sharjah"],
+  tagline: ["Custom Designs", "Precision Manufacturing", "Lasting Impact"],
   features: [
     { label: "LED Signs", icon: "led" },
     { label: "3D Letters", icon: "letters" },
@@ -56,10 +56,38 @@ const signage: HeroTheme = {
   cta: { label: "Get a Free Quote", href: "/contact-us/" },
 };
 
+const fencing: HeroTheme = {
+  eyebrow: "BUILT FOR SAFETY AND DURABILITY",
+  title: ["Reliable Fencing Solutions", "in the UAE"],
+  tagline: ["Durable Materials", "Secure Boundaries", "Professional Installation"],
+  features: [
+    { label: "Hoardings", icon: "fence" },
+    { label: "PVC Fence", icon: "fence" },
+    { label: "Large Format Print", icon: "print" },
+    { label: "Fabrication", icon: "hammer" },
+    { label: "Installation", icon: "wrench" },
+  ],
+  cta: { label: "Request a Fencing Quote", href: "/contact-us/" },
+};
+
+const hoarding: HeroTheme = {
+  eyebrow: "TURN YOUR SITE INTO A BRAND STATEMENT",
+  title: ["High-Impact Hoarding Solutions", "in Dubai"],
+  tagline: ["Custom Branding", "Quality Fabrication", "Maximum Visibility"],
+  features: [
+    { label: "Hoardings", icon: "fence" },
+    { label: "PVC Fence", icon: "fence" },
+    { label: "Large Format Print", icon: "print" },
+    { label: "Fabrication", icon: "hammer" },
+    { label: "Installation", icon: "wrench" },
+  ],
+  cta: { label: "Get a Hoarding Quote", href: "/contact-us/" },
+};
+
 const events: HeroTheme = {
-  eyebrow: "Event Production",
-  title: ["Event Production", ""],
-  tagline: ["Stages & Backdrops", "LED Screens", "AV Production"],
+  eyebrow: "FROM CONCEPT TO EXECUTION",
+  title: ["End-to-End Event Production", "in the UAE"],
+  tagline: ["Creative Concepts", "Stage & AV Solutions", "Seamless Execution"],
   features: [
     { label: "Stages", icon: "stage" },
     { label: "Backdrops", icon: "print" },
@@ -67,43 +95,15 @@ const events: HeroTheme = {
     { label: "Audio Visuals", icon: "speaker" },
     { label: "3D Designs", icon: "cube" },
   ],
-  cta: { label: "Get a Free Quote", href: "/contact-us/" },
-};
-
-const hoarding: HeroTheme = {
-  eyebrow: "Hoarding & Fencing",
-  title: ["Fencing &", "Hoarding Solutions"],
-  tagline: ["Protect Your Site", "Promote Your Brand", "Large Format Printing"],
-  features: [
-    { label: "Hoardings", icon: "fence" },
-    { label: "PVC Fence", icon: "fence" },
-    { label: "Large Format Print", icon: "print" },
-    { label: "Fabrication", icon: "hammer" },
-    { label: "Installation", icon: "wrench" },
-  ],
-  cta: { label: "Get a Free Quote", href: "/contact-us/" },
-};
-
-const branding: HeroTheme = {
-  eyebrow: "Branding",
-  title: ["Branding Solutions"],
-  tagline: ["Protect Your Site", "Promote Your Brand", "Large Format Printing"],
-  features: [
-    { label: "Hoardings", icon: "fence" },
-    { label: "PVC Fence", icon: "fence" },
-    { label: "Large Format Print", icon: "print" },
-    { label: "Fabrication", icon: "hammer" },
-    { label: "Installation", icon: "wrench" },
-  ],
-  cta: { label: "Get a Free Quote", href: "/contact-us/" },
+  cta: { label: "Let's Plan Your Event", href: "/contact-us/" },
 };
 
 /** Banner backgrounds are the same images as the live homepage slider, in the same order. */
 export const heroSlides: { image: string; alt: string; theme: HeroTheme; framed?: boolean }[] = [
   { image: "/images/hero/slide-00.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, framed: true },
   { image: "/images/hero/slide-13.webp", alt: "Illuminated rooftop building sign at night", theme: signage },
-  { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: hoarding },
-  { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: branding },
+  { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: fencing },
+  { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding },
   { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
 ];
 
