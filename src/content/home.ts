@@ -44,7 +44,7 @@ const exhibition: HeroTheme = {
 
 const signage: HeroTheme = {
   eyebrow: "CUSTOM SIGNAGE & BRANDING SOLUTIONS",
-  title: ["Leading Signage Company", "in Sharjah"],
+  title: ["Leading Signage Company", "in UAE"],
   tagline: ["Custom Designs", "Precision Manufacturing", "Lasting Impact"],
   features: [
     { label: "LED Signs", icon: "led" },
@@ -72,7 +72,7 @@ const fencing: HeroTheme = {
 
 const hoarding: HeroTheme = {
   eyebrow: "TURN YOUR SITE INTO A BRAND STATEMENT",
-  title: ["High-Impact Hoarding Solutions", "in Dubai"],
+  title: ["High-Impact Hoarding Solutions", "in the UAE"],
   tagline: ["Custom Branding", "Quality Fabrication", "Maximum Visibility"],
   features: [
     { label: "Hoardings", icon: "fence" },
