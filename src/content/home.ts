@@ -6,7 +6,7 @@
 
 export type HeroTheme = {
   eyebrow: string;
-  title: [string, string];
+  title: any;
   tagline: string[];
   features: { label: string; icon: HeroIcon }[];
   cta: { label: string; href: string };
