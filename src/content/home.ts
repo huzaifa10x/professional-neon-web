@@ -44,7 +44,7 @@ const exhibition: HeroTheme = {
 
 const signage: HeroTheme = {
   eyebrow: "Signage Company in Sharjah",
-  title: ["Leading Signage Company", "in Sharjah & Dubai"],
+  title: ["Leading Signage Company", "In UAE"],
   tagline: ["LED Signs", "3D Acrylic & Stainless Steel Letters", "Outdoor Hoardings"],
   features: [
     { label: "LED Signs", icon: "led" },
@@ -58,7 +58,7 @@ const signage: HeroTheme = {
 
 const events: HeroTheme = {
   eyebrow: "Event Production",
-  title: ["Event Production &", "Audiovisual Solutions"],
+  title: ["Event Production", ""],
   tagline: ["Stages & Backdrops", "LED Screens", "AV Production"],
   features: [
     { label: "Stages", icon: "stage" },
@@ -72,7 +72,21 @@ const events: HeroTheme = {
 
 const hoarding: HeroTheme = {
   eyebrow: "Hoarding & Fencing",
-  title: ["Printed Hoarding", "& Site Fencing"],
+  title: ["Fencing &", "Hoarding Solutions"],
+  tagline: ["Protect Your Site", "Promote Your Brand", "Large Format Printing"],
+  features: [
+    { label: "Hoardings", icon: "fence" },
+    { label: "PVC Fence", icon: "fence" },
+    { label: "Large Format Print", icon: "print" },
+    { label: "Fabrication", icon: "hammer" },
+    { label: "Installation", icon: "wrench" },
+  ],
+  cta: { label: "Get a Free Quote", href: "/contact-us/" },
+};
+
+const branding: HeroTheme = {
+  eyebrow: "Branding",
+  title: ["Branding Solutions"],
   tagline: ["Protect Your Site", "Promote Your Brand", "Large Format Printing"],
   features: [
     { label: "Hoardings", icon: "fence" },
@@ -88,19 +102,19 @@ const hoarding: HeroTheme = {
 export const heroSlides: { image: string; alt: string; theme: HeroTheme; framed?: boolean }[] = [
   // Figma hero: the gold frame and dark side are part of the artwork.
   { image: "/images/hero/slide-00.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, framed: true },
-  { image: "/images/hero/slide-01.webp", alt: "Exhibition stand and event production by Professional Neon", theme: events },
-  { image: "/images/hero/slide-02.webp", alt: "Directional and wayfinding signage installed in Sharjah", theme: signage },
-  { image: "/images/hero/slide-03.webp", alt: "Custom exhibition stands built by Professional Neon", theme: exhibition },
-  { image: "/images/hero/slide-04.webp", alt: "Outdoor 3D letter signage in the UAE", theme: signage },
-  { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: hoarding },
-  { image: "/images/hero/slide-06.webp", alt: "Exhibition booths designed and fabricated in Dubai", theme: exhibition },
-  { image: "/images/hero/slide-07.webp", alt: "Government and reception signage made in Sharjah", theme: signage },
-  { image: "/images/hero/slide-08.webp", alt: "Modular exhibition stand and reception signage", theme: exhibition },
-  { image: "/images/hero/slide-09.webp", alt: "LED screens and stage production for corporate events", theme: events },
-  { image: "/images/hero/slide-10.webp", alt: "Illuminated building signage in the UAE", theme: signage },
-  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
-  { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding },
   { image: "/images/hero/slide-13.webp", alt: "Illuminated rooftop building sign at night", theme: signage },
+  { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: hoarding },
+  { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: branding },
+  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
+  // { image: "/images/hero/slide-01.webp", alt: "Exhibition stand and event production by Professional Neon", theme: events },
+  // { image: "/images/hero/slide-02.webp", alt: "Directional and wayfinding signage installed in Sharjah", theme: signage },
+  // { image: "/images/hero/slide-03.webp", alt: "Custom exhibition stands built by Professional Neon", theme: exhibition },
+  // { image: "/images/hero/slide-04.webp", alt: "Outdoor 3D letter signage in the UAE", theme: signage },
+  // { image: "/images/hero/slide-06.webp", alt: "Exhibition booths designed and fabricated in Dubai", theme: exhibition },
+  // { image: "/images/hero/slide-07.webp", alt: "Government and reception signage made in Sharjah", theme: signage },
+  // { image: "/images/hero/slide-08.webp", alt: "Modular exhibition stand and reception signage", theme: exhibition },
+  // { image: "/images/hero/slide-09.webp", alt: "LED screens and stage production for corporate events", theme: events },
+  // { image: "/images/hero/slide-10.webp", alt: "Illuminated building signage in the UAE", theme: signage },
 ];
 
 export const about = {
@@ -113,7 +127,7 @@ export const about = {
 /** "Our Services" cards under the hero (Figma home frame). */
 export const homeServices = [
   {
-    title: "Event Production",
+    title: "Fence Solutions",
     text: "Premium quality event merchandise to make your brand unforgettable.",
     image: "/images/home/services/event-production.webp",
     icon: "stage",
@@ -125,13 +139,6 @@ export const homeServices = [
     image: "/images/home/services/exhibition-stands.webp",
     icon: "screen",
     href: "/exhibition-stands-dubai/",
-  },
-  {
-    title: "Signage",
-    text: "Creative signage solutions to make your message stand out.",
-    image: "/images/home/services/signage.webp",
-    icon: "sign",
-    href: "/signage/",
   },
   {
     title: "Hoarding",
@@ -146,6 +153,13 @@ export const homeServices = [
     image: "/images/home/services/branding.webp",
     icon: "print",
     href: "/contact-us/",
+  },
+  {
+    title: "Signage",
+    text: "Creative signage solutions to make your message stand out.",
+    image: "/images/home/services/signage.webp",
+    icon: "sign",
+    href: "/signage/",
   },
 ] as const;
 
