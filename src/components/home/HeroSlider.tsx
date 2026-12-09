@@ -130,9 +130,8 @@ export function HeroSlider() {
           (framed) already has a dark side and gold frame, so on desktop it shows as is. */}
       <div
         aria-hidden="true"
-        className={`absolute inset-0 -z-10 transition-opacity duration-700 bg-[linear-gradient(90deg,rgba(5,8,11,0.96)_0%,rgba(5,8,11,0.9)_30%,rgba(5,8,11,0.45)_58%,rgba(5,8,11,0.05)_80%)] max-lg:bg-[linear-gradient(180deg,rgba(5,8,11,0.55)_0%,rgba(5,8,11,0.88)_55%,rgba(5,8,11,0.95)_100%)] ${
-          framed ? "lg:opacity-75 min-[1760px]:opacity-0" : ""
-        }`}
+        className={`absolute inset-0 -z-10 transition-opacity duration-700 bg-[linear-gradient(90deg,rgba(5,8,11,0.96)_0%,rgba(5,8,11,0.9)_30%,rgba(5,8,11,0.45)_58%,rgba(5,8,11,0.05)_80%)] max-lg:bg-[linear-gradient(180deg,rgba(5,8,11,0.55)_0%,rgba(5,8,11,0.88)_55%,rgba(5,8,11,0.95)_100%)] ${framed ? "lg:opacity-75 min-[1760px]:opacity-0" : ""
+          }`}
       />
 
       {/* Copy */}
@@ -150,7 +149,7 @@ export function HeroSlider() {
               {slide.title[1]}
             </span>
           </p>
-          <p className="reveal mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-[14px] font-bold text-white/85 md:text-[17px]" style={{ "--i": i++ } as React.CSSProperties}>
+          <p className="reveal mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-bold text-white/85" style={{ "--i": i++ } as React.CSSProperties}>
             {slide.tagline.map((t, idx) => (
               <Fragment key={t}>
                 {idx > 0 && <span className="size-2 rounded-full bg-brand" aria-hidden="true" />}
@@ -158,26 +157,40 @@ export function HeroSlider() {
               </Fragment>
             ))}
           </p>
-          <ul className="mt-8 hidden items-stretch sm:flex">
+          <ul className="mt-8 hidden items-center sm:flex">
             {slide.features.map((f, idx) => (
               <li
                 key={f.label}
-                className="reveal flex w-[112px] flex-col items-center gap-2 border-brand text-center xl:w-[150px] [&:not(:first-child)]:border-l-2"
+                className="reveal flex min-w-[116px] flex-col items-center gap-2.5 border-brand px-4 text-center xl:min-w-[144px] xl:px-6 [&:not(:first-child)]:border-l"
                 style={{ "--i": i + idx * 0.6 } as React.CSSProperties}
               >
-                <HeroFeatureIcon name={f.icon} className="size-10 text-white" />
-                <span className="text-[13px] leading-tight text-white/90 xl:text-[14px]">{f.label}</span>
+                <HeroFeatureIcon
+                  name={f.icon}
+                  className="size-8 text-white/95 transition-transform duration-300 hover:-translate-y-0.5 xl:size-9"
+                />
+                <span className="text-xs font-medium tracking-wide text-white/85 xl:text-[13px]">
+                  {f.label}
+                </span>
               </li>
             ))}
           </ul>
           <Link
             href={slide.cta.href}
-            className="reveal mt-9 inline-flex h-[54px] items-center gap-6 rounded-full border-[3px] border-brand pl-6 pr-5 font-heading text-[19px] font-bold text-brand transition-colors hover:bg-brand hover:text-ink md:h-[59px] md:text-[23px]"
+            className="reveal group mt-9 inline-flex h-12 items-center gap-3 rounded-full border border-brand/80 px-6 font-heading text-base font-medium tracking-wide text-brand transition-all duration-300 hover:border-brand hover:bg-brand hover:text-ink md:h-13 md:px-7 md:text-lg"
             style={{ "--i": i + 4 } as React.CSSProperties}
           >
-            {slide.cta.label}
-            <svg viewBox="0 0 27 27" className="size-[27px]" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-              <path d="M5.6 13.5h15.8M14.6 6.8l6.8 6.7-6.8 6.8" />
+            <span>{slide.cta.label}</span>
+            <svg
+              viewBox="0 0 24 24"
+              className="size-5 transition-transform duration-300 group-hover:translate-x-1"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.75"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M5 12h14M13 6l6 6-6 6" />
             </svg>
           </Link>
         </div>
@@ -197,9 +210,8 @@ export function HeroSlider() {
               className="group grid h-6 min-w-6 place-items-center"
             >
               <span
-                className={`block h-1 rounded-full transition-all duration-500 ${
-                  idx === bgIndex ? "w-8 bg-brand" : "w-3 bg-white/40 group-hover:bg-white/70"
-                }`}
+                className={`block h-1 rounded-full transition-all duration-500 ${idx === bgIndex ? "w-8 bg-brand" : "w-3 bg-white/40 group-hover:bg-white/70"
+                  }`}
               />
             </button>
           ))}

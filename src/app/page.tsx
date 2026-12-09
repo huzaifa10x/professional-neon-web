@@ -84,9 +84,9 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={graph} />
-      <Strip />
+      <Strip className="h-2" />
       <HeroSlider />
-      <Strip className="h-4 md:h-[30px]" />
+      <Strip className="h-2" />
       <OurServices />
       <AboutSection />
       <SignageSolutions />

@@ -53,7 +53,7 @@ export function PageBanner({
           <Breadcrumbs crumbs={crumbs} />
         </div>
       </section>
-      <div aria-hidden="true" className="h-2.5 bg-[#fde58a] md:h-[13px]" />
+      <div aria-hidden="true" className="h-2 bg-[#fde58a] md:h-[13px]" />
     </>
   );
 }

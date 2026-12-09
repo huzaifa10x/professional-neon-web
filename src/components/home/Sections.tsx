@@ -32,13 +32,13 @@ export function ConsultationCard({
 const bodyText = "text-[14.5px] leading-[24.6px] text-muted";
 
 /** Pale yellow band the Figma design puts between sections. */
-export function Strip({ className = "h-2.5 md:h-[15px]" }: { className?: string }) {
+export function Strip({ className = "h-2" }: { className?: string }) {
   return <div aria-hidden="true" className={`bg-[#fde58a] ${className}`} />;
 }
 
 /** Soft yellow circles at the page edges (desktop only). */
 function Blob({ className }: { className: string }) {
-  return <span aria-hidden="true" className={`pointer-events-none absolute -z-10 hidden rounded-full bg-[#fef6da] lg:block ${className}`} />;
+  return <span aria-hidden="true" className={`pointer-events-none absolute -z-10 hidden rounded-full bg-[#fef6da5d] lg:block ${className}`} />;
 }
 
 export function OurServices() {
