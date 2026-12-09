@@ -100,21 +100,11 @@ const branding: HeroTheme = {
 
 /** Banner backgrounds are the same images as the live homepage slider, in the same order. */
 export const heroSlides: { image: string; alt: string; theme: HeroTheme; framed?: boolean }[] = [
-  // Figma hero: the gold frame and dark side are part of the artwork.
   { image: "/images/hero/slide-00.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, framed: true },
   { image: "/images/hero/slide-13.webp", alt: "Illuminated rooftop building sign at night", theme: signage },
   { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: hoarding },
   { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: branding },
   { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
-  // { image: "/images/hero/slide-01.webp", alt: "Exhibition stand and event production by Professional Neon", theme: events },
-  // { image: "/images/hero/slide-02.webp", alt: "Directional and wayfinding signage installed in Sharjah", theme: signage },
-  // { image: "/images/hero/slide-03.webp", alt: "Custom exhibition stands built by Professional Neon", theme: exhibition },
-  // { image: "/images/hero/slide-04.webp", alt: "Outdoor 3D letter signage in the UAE", theme: signage },
-  // { image: "/images/hero/slide-06.webp", alt: "Exhibition booths designed and fabricated in Dubai", theme: exhibition },
-  // { image: "/images/hero/slide-07.webp", alt: "Government and reception signage made in Sharjah", theme: signage },
-  // { image: "/images/hero/slide-08.webp", alt: "Modular exhibition stand and reception signage", theme: exhibition },
-  // { image: "/images/hero/slide-09.webp", alt: "LED screens and stage production for corporate events", theme: events },
-  // { image: "/images/hero/slide-10.webp", alt: "Illuminated building signage in the UAE", theme: signage },
 ];
 
 export const about = {
@@ -127,36 +117,36 @@ export const about = {
 /** "Our Services" cards under the hero (Figma home frame). */
 export const homeServices = [
   {
-    title: "Fence Solutions",
-    text: "Premium quality event merchandise to make your brand unforgettable.",
+    title: "Fencing Solutions",
+    text: "Durable fencing solutions designed for security, privacy and site protection.",
     image: "/images/home/services/Fencing.webp",
     icon: "stage",
-    href: "/portfolio//pvc-fence/",
+    href: "/pvc-fencing-dubai/",
   },
   {
     title: "Exhibition Stands",
-    text: "Eye-catching exhibition stands designed to attract and engage.",
+    text: "Custom-designed exhibition stands that attract attention and elevate your brand.",
     image: "/images/home/services/exhibition-stands.webp",
     icon: "screen",
     href: "/exhibition-stands-dubai/",
   },
   {
-    title: "Hoarding",
-    text: "High-impact hoarding branding for maximum visibility.",
+    title: "Hoarding & Branding Solutions",
+    text: "High-impact Branding solutions combining site protection with powerful brand visibility.",
     image: "/images/home/services/hoarding.webp",
     icon: "fence",
     href: "/portfolio/fenching-hoardings/",
   },
   {
-    title: "Branding",
-    text: "Premium quality event merchandise to make your brand unforgettable.",
-    image: "/images/home/services/branding.webp",
+    title: "Event Production",
+    text: "End-to-end event production delivering engaging experiences and seamless execution.",
+    image: "/images/home/services/event-production.webp",
     icon: "print",
-    href: "/contact-us/",
+    href: "/portfolio/event-backdrop/",
   },
   {
-    title: "Signage",
-    text: "Creative signage solutions to make your message stand out.",
+    title: "Signage Solutions",
+    text: "Custom signage designed to enhance brand visibility and create lasting impressions.",
     image: "/images/home/services/signage.webp",
     icon: "sign",
     href: "/signage/",
