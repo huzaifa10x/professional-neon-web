@@ -66,12 +66,12 @@ export function OurServices() {
                 className="group flex h-full flex-col overflow-hidden rounded-[22px] bg-white pb-6 text-center shadow-[0_6px_22px_-6px_rgba(13,23,29,0.28)] transition-shadow hover:shadow-[0_14px_30px_-10px_rgba(13,23,29,0.4)]"
               >
                 <span className="relative block aspect-[255/190] overflow-hidden rounded-[22px]">
-                  <Image
+                  <img
                     src={s.image}
                     alt=""
-                    fill
+                    // fill
                     sizes="(min-width: 1024px) 255px, (min-width: 640px) 45vw, 300px"
-                    quality={70}
+                    // quality={70}
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </span>
