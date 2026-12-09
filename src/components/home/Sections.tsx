@@ -68,7 +68,7 @@ export function OurServices() {
                 <span className="relative block aspect-[255/190] overflow-hidden rounded-[22px]">
                   <img
                     src={s.image}
-                    alt=""
+                    alt={s.icon}
                     // fill
                     sizes="(min-width: 1024px) 255px, (min-width: 640px) 45vw, 300px"
                     // quality={70}
