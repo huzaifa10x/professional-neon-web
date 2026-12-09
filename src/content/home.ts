@@ -129,7 +129,7 @@ export const homeServices = [
   {
     title: "Fence Solutions",
     text: "Premium quality event merchandise to make your brand unforgettable.",
-    image: "/images/home/services/fencing.webp",
+    image: "/images/home/services/Fencing.webp",
     icon: "stage",
     href: "/portfolio//pvc-fence/",
   },
