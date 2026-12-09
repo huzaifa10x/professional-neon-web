@@ -40,7 +40,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className={headingCls}>Quick Links</h2>
+          <p className={headingCls}>Quick Links</p>
           <ul className="space-y-[11.5px]">
             {footerLinks.map((link) => (
               <li key={link.href}>
@@ -54,7 +54,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className={headingCls}>Contact Info</h2>
+          <p className={headingCls}>Contact Info</p>
           <ul className="space-y-3">
             <li>
               <a href={contact.phones.mobile.href} className="flex items-start gap-3 hover:text-brand">
@@ -99,7 +99,7 @@ export function Footer() {
         </div>
 
         <div>
-          <h2 className={headingCls}>Location</h2>
+          <p className={headingCls}>Location</p>
           <a
             href={contact.mapsUrl}
             target="_blank"

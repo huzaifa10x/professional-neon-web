@@ -61,15 +61,10 @@ export const mainNav: NavItem[] = [
           { label: "Exhibition Stands", href: "/exhibition-stands-dubai/" },
         ],
       },
-      {
-        label: "More",
-        links: [
-          { label: "Fencing Hoardings", href: "/portfolio/fenching-hoardings/" },
-          { label: "PVC Fence", href: "/portfolio/pvc-fence/" },
-          { label: "Audio Visuals", href: "/portfolio/audio-visual/" },
-          { label: "Video", href: "/portfolios/video/" },
-        ],
-      },
+      // On the live site these three column titles are h3s, like "Signage" and "Events".
+      { label: "Fencing Hoardings", href: "/portfolio/fenching-hoardings/", links: [{ label: "PVC Fence", href: "/portfolio/pvc-fence/" }] },
+      { label: "Audio Visuals", href: "/portfolio/audio-visual/", links: [] },
+      { label: "Video", href: "/portfolios/video/", links: [] },
     ],
   },
   { label: "Products", href: "/products/" },

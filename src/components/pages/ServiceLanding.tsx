@@ -256,7 +256,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
 
       {/* Why choose us */}
       <section className="relative isolate overflow-hidden bg-ink py-16 text-white md:py-24">
-        <Image src="/images/bg/skyline-dark.jpg" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover" />
+        <Image src="/images/bg/why-choose.webp" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover" />
         <div className="container-site grid items-center gap-10 lg:grid-cols-[560px_1fr] lg:gap-14">
           <Image
             src={`${WP}/2025/10/17-01-Large-1024x501.jpg`}

@@ -35,24 +35,34 @@ function DesktopItem({ item }: { item: NavItem }) {
         <div className="rounded-xl border border-line bg-white p-5 shadow-[0_24px_48px_-24px_rgba(13,23,29,0.35)]">
           {isMega ? (
             <div className="grid w-[640px] grid-cols-3 gap-6">
-              {item.groups.map((group) => (
-                <div key={group.label}>
-                  {group.href ? (
-                    <Link href={group.href} prefetch={false} className="eyebrow mb-2 block hover:underline">
-                      {group.label}
-                    </Link>
-                  ) : (
-                    <p className="eyebrow mb-2">{group.label}</p>
-                  )}
-                  <ul className="space-y-1">
-                    {group.links.map((link) => (
-                      <li key={link.href}>
-                        <Link href={link.href} prefetch={false} className="block py-1 text-[13.5px] text-ink-2 hover:text-brand-dark">
-                          {link.label}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
+              {/* First two groups get a column each; the short ones share the third. */}
+              {[item.groups.slice(0, 1), item.groups.slice(1, 2), item.groups.slice(2)].map((column, ci) => (
+                <div key={ci} className="space-y-5">
+                  {column.map((group) => (
+                    <div key={group.label}>
+                      {/* Column titles are h3s, as in the live site's menu. */}
+                      <h3 className="eyebrow mb-2">
+                        {group.href ? (
+                          <Link href={group.href} prefetch={false} className="hover:underline">
+                            {group.label}
+                          </Link>
+                        ) : (
+                          group.label
+                        )}
+                      </h3>
+                      {group.links.length > 0 && (
+                        <ul className="space-y-1">
+                          {group.links.map((link) => (
+                            <li key={link.href}>
+                              <Link href={link.href} prefetch={false} className="block py-1 text-[13.5px] text-ink-2 hover:text-brand-dark">
+                                {link.label}
+                              </Link>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  ))}
                 </div>
               ))}
             </div>
@@ -161,10 +171,10 @@ export function Header() {
             className="hidden items-center gap-2.5 rounded-lg bg-brand px-3 py-1.5 text-ink transition hover:brightness-95 sm:flex"
           >
             <PhoneIcon className="size-4" />
-            <span className="leading-tight">
-              <span className="block text-[11px] font-semibold opacity-75">Get Consultation</span>
+            <div className="leading-tight">
+              <h3 className="block text-[11px] font-semibold opacity-75">Get Consultation</h3>
               <span className="block text-[13px] font-bold">{contact.phones.landline.display}</span>
-            </span>
+            </div>
           </a>
           <button
             type="button"

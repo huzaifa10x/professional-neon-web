@@ -51,9 +51,9 @@ export function OurServices() {
           Our Services
           <span className="h-0.5 w-14 bg-brand md:w-[159px]" aria-hidden="true" />
         </p>
-        <h2 id="our-services" className="mt-4 text-center font-heading text-[32px] font-bold leading-[1.15] tracking-[-0.01em] text-ink md:text-[56px]">
+        <p id="our-services" className="mt-4 text-center font-heading text-[32px] font-bold leading-[1.15] tracking-[-0.01em] text-ink md:text-[56px]">
           Complete Solutions <span className="text-brand">for your Brand</span>
-        </h2>
+        </p>
         <p className="mx-auto mt-3 max-w-[1185px] text-center font-heading text-[16px] font-semibold leading-snug text-muted md:text-[24px]">
           From concept to creation, we bring your vision to life with innovative and impactful solutions.
         </p>
@@ -78,7 +78,7 @@ export function OurServices() {
                 <span className="relative z-10 mx-auto -mt-6 grid size-12 place-items-center rounded-full bg-brand text-ink shadow-[0_4px_10px_rgba(0,0,0,0.15)]">
                   <HeroFeatureIcon name={s.icon} className="size-6" />
                 </span>
-                <h3 className="mt-2 font-heading text-[21px] font-bold leading-tight text-ink md:text-[22px]">{s.title}</h3>
+                <span className="mt-2 block font-heading text-[21px] font-bold leading-tight text-ink md:text-[22px]">{s.title}</span>
                 <p className="mx-auto mt-2 max-w-[200px] text-[12.5px] font-semibold leading-[1.6] text-ink-2">{s.text}</p>
                 <span className="mx-auto mt-auto inline-flex items-center gap-1.5 border-b-2 border-brand pb-1 pt-4 font-heading text-[15px] font-bold text-ink">
                   Learn More
@@ -102,9 +102,10 @@ export function AboutSection() {
       <Blob className="left-[-214px] top-[-40px] size-[428px]" />
       <div className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
       <div>
-        <p className="eyebrow text-ink-2">
+        {/* The live homepage has two h1s: this label and the heading below. */}
+        <h1 className="eyebrow text-ink-2">
           {about.eyebrowLead} <span className="text-gold-ink">{about.eyebrowBrand}</span>
-        </p>
+        </h1>
         <h1 className="mt-3 max-w-[520px] font-heading text-[26px] font-bold leading-[1.3] tracking-[-0.01em] text-ink-2 md:text-[30px]">
           {about.heading}
         </h1>
@@ -177,7 +178,7 @@ export function SignageSolutions() {
 export function WhyChoose() {
   return (
     <section className="relative isolate overflow-hidden bg-ink pb-4 pt-16 text-white md:pt-[72px]">
-      <Image src="/images/bg/skyline-dark.jpg" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover" />
+      <Image src="/images/bg/why-choose.webp" alt="" fill sizes="100vw" quality={70} className="-z-10 object-cover" />
       <div className="container-site">
         <h2 className="max-w-[620px] font-heading text-[28px] font-bold leading-[1.25] tracking-[-0.01em] md:text-[38px]">
           {whyChoose.heading[0]} <br className="hidden md:block" />
@@ -289,7 +290,7 @@ export function FaqSection() {
           <p className="eyebrow !text-white/60">
             How <span className="text-brand">We Works</span>
           </p>
-          <h2 className="mt-3 font-heading text-[34px] font-bold leading-[1.2] md:text-[42px]">Objectives</h2>
+          <h3 className="mt-3 font-heading text-[34px] font-bold leading-[1.2] md:text-[42px]">Objectives</h3>
           <Link
             href="/contact-us/"
             className="mt-7 inline-flex h-[46px] items-center gap-3 rounded-lg bg-brand px-5 text-[15px] font-bold text-ink transition hover:brightness-95"
@@ -298,7 +299,7 @@ export function FaqSection() {
             <Image src="/images/icons/btn-arrow.svg" alt="" width={16} height={16} />
           </Link>
         </div>
-        <FaqAccordion items={items} />
+        <FaqAccordion items={items} questionAs="div" />
       </div>
     </section>
   );
@@ -309,8 +310,8 @@ export function ProjectsSection() {
     <section className="relative isolate">
       <Blob className="left-[-119px] top-[170px] size-[238px]" />
       <div className="container-site py-16 md:py-24">
-      <p className="eyebrow">Our Projects</p>
-      <h2 className="heading-2 mt-2">Project We Have Done</h2>
+      <h5 className="eyebrow">Our Projects</h5>
+      <h3 className="heading-2 mt-2">Project We Have Done</h3>
       <ul className="mt-8 grid gap-6 md:grid-cols-3">
         {projects.map((project) => (
           <li key={project.href}>
@@ -326,7 +327,7 @@ export function ProjectsSection() {
                 />
               </div>
               <div className="mt-3 flex items-center justify-between gap-3">
-                <h3 className="font-heading text-[18px] font-bold leading-[27px] tracking-[-0.01em] text-ink-2">{project.title}</h3>
+                <p className="font-heading text-[18px] font-bold leading-[27px] tracking-[-0.01em] text-ink-2">{project.title}</p>
                 <span className="flex shrink-0 items-center gap-1.5 text-[13px] font-bold text-ink transition-colors group-hover:text-brand-dark">
                   Read More
                   <Image src="/images/icons/arrow-right.svg" alt="" width={16} height={16} className="transition-transform group-hover:translate-x-1" />
@@ -346,7 +347,7 @@ export function ReviewsSection() {
     <section className="bg-surface py-16 md:py-24">
       <div className="container-site">
         <p className="eyebrow text-center">Clients Feedback</p>
-        <h2 className="heading-2 mt-2 text-center">Our Clients Reviews</h2>
+        <p className="heading-2 mt-2 text-center">Our Clients Reviews</p>
         <div className="mt-10">
           <ReviewTrack>
             {reviews.map((review) => (
