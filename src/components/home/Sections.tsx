@@ -44,73 +44,73 @@ function Blob({ className }: { className: string }) {
 export function OurServices() {
   return (
     <section
-      className="relative isolate overflow-hidden py-16 md:pb-24 md:pt-[110px]"
+      className="relative isolate overflow-hidden py-10 md:pb-24 md:pt-[110px]"
       aria-labelledby="our-services"
     >
-      <Blob className="right-[-115px] top-[80px] size-[238px]" />
+      <Blob className="right-[-115px] top-[40px] size-[160px] md:top-[80px] md:size-[238px]" />
 
-      <div className="mx-auto max-w-[1440px] px-5 md:px-10">
+      <div className="mx-auto max-w-[1440px] px-4 md:px-10">
         {/* Eyebrow */}
-        <p className="flex items-center justify-center gap-4 font-heading text-[14px] font-bold uppercase tracking-[0.28em] text-ink-2/85 md:gap-5 md:text-[18px]">
-          <span className="h-[1.5px] w-12 bg-brand md:w-[115px]" aria-hidden="true" />
+        <p className="flex items-center justify-center gap-3 font-heading text-[12px] font-bold uppercase tracking-[0.24em] text-ink-2/85 md:gap-5 md:text-[18px] md:tracking-[0.28em]">
+          <span className="h-[1.5px] w-8 bg-brand md:w-[115px]" aria-hidden="true" />
           Our Services
-          <span className="h-[1.5px] w-12 bg-brand md:w-[115px]" aria-hidden="true" />
+          <span className="h-[1.5px] w-8 bg-brand md:w-[115px]" aria-hidden="true" />
         </p>
 
         {/* Main Title */}
         <h2
           id="our-services"
-          className="mt-3 text-center font-heading text-[30px] font-bold leading-[1.15] tracking-[-0.015em] text-ink md:text-[50px]"
+          className="mt-2 text-center font-heading text-[24px] font-bold leading-[1.15] tracking-[-0.015em] text-ink md:mt-3 md:text-[50px]"
         >
           Complete Solutions <span className="text-brand">for your Brand</span>
         </h2>
 
         {/* Subtitle */}
-        <p className="mx-auto mt-2.5 max-w-[960px] text-center font-heading text-[15px] font-semibold leading-snug text-muted md:text-[20px]">
+        <p className="mx-auto mt-1.5 max-w-[960px] text-center font-heading text-[13px] font-semibold leading-snug text-muted md:mt-2.5 md:text-[20px]">
           From concept to creation, we bring your vision to life with innovative and impactful solutions.
         </p>
 
-        {/* 5-Column Card Grid */}
-        <ul className="mx-auto mt-12 grid max-w-[1340px] grid-cols-1 gap-7 sm:grid-cols-2 md:mt-14 lg:grid-cols-5 lg:gap-7">
+        {/* Card Grid: Mobile par 2 columns aur compact gap */}
+        <ul className="mx-auto mt-7 grid max-w-[1340px] grid-cols-2 gap-3.5 sm:gap-5 md:mt-14 lg:grid-cols-5 lg:gap-7">
           {homeServices.map((s) => (
             <li key={s.title} className="mx-auto flex w-full max-w-[280px] lg:max-w-none">
               <Link
                 href={s.href}
-                className="group flex w-full flex-col overflow-hidden rounded-[22px] bg-white pb-5 text-center shadow-[0_10px_28px_-6px_rgba(13,23,29,0.14)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_36px_-8px_rgba(13,23,29,0.22)]"
+                className="group flex w-full flex-col overflow-hidden rounded-[16px] bg-white pb-3.5 text-center shadow-[0_8px_20px_-6px_rgba(13,23,29,0.14)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_36px_-8px_rgba(13,23,29,0.22)] md:rounded-[22px] md:pb-5 md:shadow-[0_10px_28px_-6px_rgba(13,23,29,0.14)]"
               >
                 {/* Top Image */}
-                <span className="relative block aspect-[245/175] w-full overflow-hidden rounded-[22px]">
+                <span className="relative block aspect-[245/160] w-full overflow-hidden rounded-[16px] md:aspect-[245/175] md:rounded-[22px]">
                   <Image
                     src={s.image}
                     alt=""
                     fill
-                    sizes="(min-width: 1024px) 245px, (min-width: 640px) 45vw, 280px"
+                    sizes="(min-width: 1024px) 245px, (min-width: 640px) 45vw, 50vw"
                     quality={75}
                     className="object-fill transition-transform duration-500 group-hover:scale-105"
                   />
                 </span>
 
                 {/* Overlapping Yellow Circle Icon */}
-                <span className="relative z-10 mx-auto -mt-6 grid size-12 place-items-center rounded-full bg-brand text-ink shadow-[0_4px_12px_rgba(0,0,0,0.12)]">
-                  <HeroFeatureIcon name={s.icon} className="size-6" />
+                <span className="relative z-10 mx-auto -mt-4 grid size-9 place-items-center rounded-full bg-brand text-ink shadow-[0_4px_12px_rgba(0,0,0,0.12)] md:-mt-6 md:size-12">
+                  <HeroFeatureIcon name={s.icon} className="size-4 md:size-6" />
                 </span>
 
                 {/* Card Title */}
-                <h3 className="mt-2.5 px-3 font-heading text-[19px] font-bold leading-tight text-ink md:text-[20px]">
+                <h3 className="mt-2 px-2 font-heading text-[15px] font-bold leading-tight text-ink md:mt-2.5 md:px-3 md:text-[20px]">
                   {s.title}
                 </h3>
 
                 {/* Card Description */}
-                <p className="mx-auto mt-1.5 max-w-[195px] px-2 text-[12px] font-medium leading-[1.55] text-ink-2/85">
+                <p className="mx-auto mt-1 max-w-[195px] px-2 text-[11px] font-medium leading-[1.4] text-ink-2/85 md:mt-1.5 md:text-[12px] md:leading-[1.55]">
                   {s.text}
                 </p>
 
                 {/* Learn More Link */}
-                <span className="mx-auto mt-auto inline-flex items-center gap-1.5 pt-3.5 font-heading text-[13.5px] font-bold text-ink">
+                <span className="mx-auto mt-auto inline-flex items-center gap-1 pt-2.5 font-heading text-[12px] font-bold text-ink md:gap-1.5 md:pt-3.5 md:text-[13.5px]">
                   <span className="border-b-[1.5px] border-brand pb-0.5">Learn More</span>
                   <svg
                     viewBox="0 0 16 16"
-                    className="size-3.5 text-brand transition-transform duration-300 group-hover:translate-x-1"
+                    className="size-3 text-brand transition-transform duration-300 group-hover:translate-x-1 md:size-3.5"
                     fill="none"
                     stroke="currentColor"
                     strokeWidth="2.2"
@@ -135,8 +135,8 @@ export function AboutSection() {
   return (
     <section className="relative isolate">
       <Blob className="left-[-214px] top-[-40px] size-[428px]" />
-      <div className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
-        <div>
+      <div className="container-site grid items-center gap-12 py-8 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
+        <div className="order-2 lg:order-none">
           {/* The live homepage has two h1s: this label and the heading below. */}
           <h1 className="eyebrow text-ink-2">
             {about.eyebrowLead} <span className="text-gold-ink">{about.eyebrowBrand}</span>
@@ -164,7 +164,7 @@ export function AboutSection() {
           </div>
         </div>
 
-        <div className="relative pb-8">
+        <div className="relative order-1 pb-8 lg:order-none">
           <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
             <VideoFacade {...about.video} />
           </div>
