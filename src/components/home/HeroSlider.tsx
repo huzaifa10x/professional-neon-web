@@ -27,6 +27,7 @@ export function HeroSlider() {
   const busy = useRef(false);
   const timers = useRef<number[]>([]);
   const bgRef = useRef(0);
+  const touchX = useRef(0);
 
   const mount = useCallback((...indexes: number[]) => {
     setMounted((prev) => {
@@ -94,11 +95,18 @@ export function HeroSlider() {
     <section
       aria-roledescription="carousel"
       aria-label="Featured work"
-      className="relative isolate h-[560px] overflow-hidden bg-ink text-white sm:h-[600px] lg:h-[clamp(560px,32.4vw,700px)]"
+      className="relative isolate aspect-[11/5] overflow-hidden bg-ink text-white lg:aspect-auto lg:h-[clamp(560px,32.4vw,700px)]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
       onBlur={() => setPaused(false)}
+      onTouchStart={(e) => {
+        touchX.current = e.touches[0].clientX;
+      }}
+      onTouchEnd={(e) => {
+        const dx = e.changedTouches[0].clientX - touchX.current;
+        if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));
+      }}
     >
       {/* Backgrounds */}
       <div className="absolute inset-0 -z-20">
@@ -119,7 +127,7 @@ export function HeroSlider() {
                 preload={idx === 0}
                 loading={idx === 0 ? "eager" : "lazy"}
                 fetchPriority={idx === 0 ? "high" : "low"}
-                className={`object-cover object-[70%_center] ${s.framed ? "lg:object-center" : "lg:object-right"}`}
+                className={`object-cover object-center ${s.framed ? "" : "lg:object-right"}`}
               />
             </div>
           ) : null,
@@ -130,18 +138,18 @@ export function HeroSlider() {
           (framed) already has a dark side and gold frame, so on desktop it shows as is. */}
       <div
         aria-hidden="true"
-        className={`absolute inset-0 -z-10 transition-opacity duration-700 bg-[linear-gradient(90deg,rgba(5,8,11,0.96)_0%,rgba(5,8,11,0.9)_30%,rgba(5,8,11,0.45)_58%,rgba(5,8,11,0.05)_80%)] max-lg:bg-[linear-gradient(180deg,rgba(5,8,11,0.55)_0%,rgba(5,8,11,0.88)_55%,rgba(5,8,11,0.95)_100%)] ${framed ? "lg:opacity-75 min-[1760px]:opacity-0" : ""
+        className={`absolute inset-0 -z-10 transition-opacity duration-700 bg-[linear-gradient(90deg,rgba(5,8,11,0.96)_0%,rgba(5,8,11,0.9)_30%,rgba(5,8,11,0.45)_58%,rgba(5,8,11,0.05)_80%)] max-lg:bg-[linear-gradient(90deg,rgba(5,8,11,0.95)_0%,rgba(5,8,11,0.9)_38%,rgba(5,8,11,0.55)_56%,rgba(5,8,11,0)_78%)] ${framed ? "lg:opacity-75 min-[1760px]:opacity-0" : ""
           }`}
       />
 
       {/* Copy */}
-      <div className="flex h-full items-center px-5 md:px-10 lg:pl-[10.2vw] lg:pr-10">
-        <div key={textIndex} className="hero-copy max-w-[780px]" data-state={copyState}>
-          <p className="reveal flex items-center gap-3 text-[13px] font-semibold uppercase tracking-[0.12em] md:text-[15px]" style={{ "--i": i++ } as React.CSSProperties}>
-            <span className="h-px w-[35px] bg-brand" aria-hidden="true" />
+      <div className="flex h-full items-center px-[4.5vw] lg:pl-[10.2vw] lg:pr-10">
+        <div key={textIndex} className="hero-copy max-w-[54%] lg:max-w-[780px]" data-state={copyState}>
+          <p className="reveal flex items-center gap-[1.4vw] text-[min(1.9vw,15px)] font-semibold uppercase leading-[1.25] tracking-[0.06em] lg:gap-3 lg:text-[15px] lg:tracking-[0.12em]" style={{ "--i": i++ } as React.CSSProperties}>
+            <span className="h-px w-[min(5vw,35px)] shrink-0 bg-brand lg:w-[35px]" aria-hidden="true" />
             {slide.eyebrow}
           </p>
-          <p className="mt-4 font-heading text-[34px] font-bold leading-[1.15] tracking-[-0.01em] sm:text-[44px] xl:text-[54px]">
+          <p className="mt-[1.2vw] font-heading text-[min(3.8vw,44px)] font-bold leading-[1.15] tracking-[-0.01em] lg:mt-4 lg:text-[44px] xl:text-[54px]">
             <span className="reveal block" style={{ "--i": i++ } as React.CSSProperties}>
               {slide.title[0]}
             </span>
@@ -149,15 +157,15 @@ export function HeroSlider() {
               {slide.title[1]}
             </span>
           </p>
-          <p className="reveal mt-5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm font-bold text-white/85" style={{ "--i": i++ } as React.CSSProperties}>
+          <p className="reveal mt-[1.4vw] flex flex-wrap items-center gap-x-[1.2vw] gap-y-[0.3vw] text-[min(2.1vw,14px)] font-bold leading-snug text-white/85 lg:mt-5 lg:gap-x-3 lg:gap-y-1 lg:text-sm" style={{ "--i": i++ } as React.CSSProperties}>
             {slide.tagline.map((t, idx) => (
               <Fragment key={t}>
-                {idx > 0 && <span className="size-2 rounded-full bg-brand" aria-hidden="true" />}
+                {idx > 0 && <span className="size-[min(1.1vw,8px)] rounded-full bg-brand lg:size-2" aria-hidden="true" />}
                 <span>{t}</span>
               </Fragment>
             ))}
           </p>
-          <ul className="mt-8 hidden items-center sm:flex">
+          <ul className="mt-8 hidden items-center lg:flex">
             {slide.features.map((f, idx) => (
               <li
                 key={f.label}
@@ -176,13 +184,13 @@ export function HeroSlider() {
           </ul>
           <Link
             href={slide.cta.href}
-            className="reveal group mt-9 inline-flex h-12 items-center gap-3 rounded-full border border-brand/80 px-6 font-heading text-base font-medium tracking-wide text-brand transition-all duration-300 hover:border-brand hover:bg-brand hover:text-ink md:h-13 md:px-7 md:text-lg"
+            className="reveal group mt-[2vw] inline-flex h-[min(6vw,48px)] items-center gap-[1.2vw] rounded-full border border-brand/80 px-[min(3vw,24px)] font-heading text-[min(2.4vw,16px)] font-medium tracking-wide text-brand transition-all duration-300 hover:border-brand hover:bg-brand hover:text-ink lg:mt-9 lg:h-13 lg:gap-3 lg:px-7 lg:text-lg"
             style={{ "--i": i + 4 } as React.CSSProperties}
           >
             <span>{slide.cta.label}</span>
             <svg
               viewBox="0 0 24 24"
-              className="size-5 transition-transform duration-300 group-hover:translate-x-1"
+              className="size-[min(3vw,20px)] transition-transform duration-300 group-hover:translate-x-1 lg:size-5"
               fill="none"
               stroke="currentColor"
               strokeWidth="1.75"
@@ -197,7 +205,7 @@ export function HeroSlider() {
       </div>
 
       {/* Controls */}
-      <div className="absolute inset-x-0 bottom-5 flex items-center justify-between gap-4 px-5 md:px-10 lg:pl-[10.2vw] lg:pr-[4vw]">
+      <div className="absolute inset-x-0 bottom-[1.2vw] flex items-center justify-end gap-4 px-[3vw] lg:bottom-5 lg:justify-between lg:pl-[10.2vw] lg:pr-[4vw]">
         <div className="flex flex-wrap items-center" role="tablist" aria-label="Choose slide">
           {heroSlides.map((s, idx) => (
             <button
@@ -207,16 +215,16 @@ export function HeroSlider() {
               aria-selected={idx === bgIndex}
               aria-label={`Slide ${idx + 1} of ${total}`}
               onClick={() => goTo(idx)}
-              className="group grid h-6 min-w-6 place-items-center"
+              className="group grid h-[max(4.5vw,18px)] min-w-[max(4.5vw,18px)] place-items-center lg:h-6 lg:min-w-6"
             >
               <span
-                className={`block h-1 rounded-full transition-all duration-500 ${idx === bgIndex ? "w-8 bg-brand" : "w-3 bg-white/40 group-hover:bg-white/70"
+                className={`block h-1 rounded-full transition-all duration-500 ${idx === bgIndex ? "w-[max(5vw,20px)] bg-brand lg:w-8" : "w-[max(2vw,8px)] bg-white/50 group-hover:bg-white/70 lg:w-3"
                   }`}
               />
             </button>
           ))}
         </div>
-        <div className="flex gap-2">
+        <div className="hidden gap-2 lg:flex">
           <ArrowButton direction="prev" onClick={() => goTo(bgRef.current - 1)} />
           <ArrowButton direction="next" onClick={() => goTo(bgRef.current + 1)} />
         </div>
