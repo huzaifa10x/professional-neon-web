@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
-import { ContactForm } from "@/components/pages/ContactForm";
+import { InquiryForm } from "@/components/forms/InquiryForm";
 import { Eyebrow } from "@/components/pages/PageBanner";
 import { contact } from "@/lib/site";
 import { pageGraph } from "@/lib/schema";
@@ -106,7 +106,7 @@ export default function ContactPage() {
             <p className="mt-2 text-[15px] leading-relaxed text-ink-2">
               Fill Out the form below and our team will get back to you as soon as possible.
             </p>
-            <ContactForm />
+            <InquiryForm className="mt-7" />
           </div>
         </div>
       </section>

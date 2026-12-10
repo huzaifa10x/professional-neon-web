@@ -37,15 +37,23 @@ On a slide change the current text fades out, the background cross-fades (with a
 
 ## Contact form
 
-The form on `/contact-us/` emails each message through [Resend](https://resend.com). Set these environment variables where the site is hosted:
+Every form on the site is the one `InquiryForm` component (`src/components/forms/InquiryForm.tsx`), so they all share the same validation, CAPTCHA and submission. Field rules and the API call are in `src/lib/inquiry.ts`.
+
+Messages are posted from the browser to the WordPress endpoint `https://professionalneon.ae/wp-json/ccf/v1/submit` as JSON: `{ name, email, phone, service: "", message }`.
+
+Use it anywhere with `<InquiryForm />`. Optional props: `variant` (`"default"` card style with icons, `"compact"`, or `"dark"` for dark sections), `title`, `submitLabel` and `className`.
+
+### CAPTCHA
+
+The form uses Google reCAPTCHA v2 ("I'm not a robot" checkbox), loaded straight from Google with no extra package. Create a v2 checkbox key at https://www.google.com/recaptcha/admin, add every domain the site runs on, then set:
 
 | Variable | Value |
 | --- | --- |
-| `RESEND_API_KEY` | API key from Resend |
-| `CONTACT_FROM` | Sender address on a domain verified in Resend, e.g. `Website <website@professionalneon.ae>` |
-| `CONTACT_TO` | Optional. Where messages go; defaults to info@professionalneon.com |
+| `NEXT_PUBLIC_RECAPTCHA_SITE_KEY` | The reCAPTCHA v2 **site** key (public) |
 
-Without them the form shows an error asking the visitor to email or call instead.
+It is read at build time, so rebuild after setting it. While it is empty the CAPTCHA is turned off and the form submits without it. Once set, the form can't be sent until the box is ticked.
+
+The checkbox is checked in the browser only: the endpoint's request format has no field for the CAPTCHA token, so the WordPress side doesn't verify it.
 
 ## Portfolio images (do this before launch)
 
