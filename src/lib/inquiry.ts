@@ -6,7 +6,7 @@
 export const INQUIRY_ENDPOINT = "https://professionalneon.ae/wp-json/ccf/v1/submit";
 
 /** Google reCAPTCHA v2 ("I'm not a robot") site key. Empty = CAPTCHA turned off. */
-export const RECAPTCHA_SITE_KEY = "6LelCkQuAAAAAJwKlf-BR_IDhh0d1jJ9rVl6l27k";
+export const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "";
 
 export type InquiryField = "name" | "email" | "phone" | "message";
 export type InquiryValues = Record<InquiryField, string>;
