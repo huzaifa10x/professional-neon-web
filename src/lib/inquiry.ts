@@ -56,7 +56,7 @@ export async function submitInquiry(values: InquiryValues): Promise<{ message?: 
       name,
       email,
       phone,
-      service: "",
+      // service: "",
       message,
     }),
   });
