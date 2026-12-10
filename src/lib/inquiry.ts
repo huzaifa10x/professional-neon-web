@@ -3,8 +3,6 @@
  * submission to the WordPress endpoint. The form UI lives in components/forms/InquiryForm.tsx.
  */
 
-export const INQUIRY_ENDPOINT = "https://professionalneon.ae/wp-json/ccf/v1/submit";
-
 /** Google reCAPTCHA v2 ("I'm not a robot") site key. Empty = CAPTCHA turned off. */
 export const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "";
 
@@ -40,46 +38,37 @@ export function trimmed(values: InquiryValues): InquiryValues {
   };
 }
 
-export type InquiryResult = { ok: true; message?: string } | { ok: false; message?: string };
-
 /**
- * Posts an inquiry to the WordPress endpoint. The live site sends no service, so `service`
- * is always "". The endpoint's response format isn't documented: any 2xx counts as sent
- * unless its JSON says `success: false`, and a `message` in the JSON is shown to the visitor.
+ * Posts an inquiry to the WordPress endpoint. Always a real network request: nothing here
+ * fakes a response. The live site sends no service, so `service` is always "".
+ * Resolves with the server's JSON on success; throws an Error with the server's message
+ * (or "Failed to submit form") when the server rejects it.
  */
-export async function submitInquiry(values: InquiryValues): Promise<InquiryResult> {
+export async function submitInquiry(values: InquiryValues): Promise<{ message?: string }> {
   const { name, email, phone, message } = trimmed(values);
 
-  let response: Response;
-  try {
-    response = await fetch(INQUIRY_ENDPOINT, {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({
-        name,
-        email,
-        phone,
-        service: "",
-        message,
-      }),
-    });
-  } catch {
-    return { ok: false, message: "We couldn't reach our server. Please check your connection and try again." };
-  }
+  const response = await fetch("https://professionalneon.ae/wp-json/ccf/v1/submit", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      name,
+      email,
+      phone,
+      service: "",
+      message,
+    }),
+  });
 
-  const data: unknown = await response.json().catch(() => null);
-  const body = data && typeof data === "object" ? (data as Record<string, unknown>) : {};
-  const apiMessage = typeof body.message === "string" && body.message.trim() ? stripTags(body.message) : undefined;
-
-  if (!response.ok || body.success === false || body.status === "error") {
-    return { ok: false, message: apiMessage };
+  const data = await response.json();
+  if (!response.ok) {
+    throw new Error(data?.message || "Failed to submit form");
   }
-  return { ok: true, message: apiMessage };
+  return data ?? {};
 }
 
 /** WordPress messages can contain markup; show them as plain text. */
-function stripTags(text: string) {
-  return text.replace(/<[^>]*>/g, "").trim();
+export function plainMessage(text: unknown) {
+  return typeof text === "string" ? text.replace(/<[^>]*>/g, "").trim() : "";
 }

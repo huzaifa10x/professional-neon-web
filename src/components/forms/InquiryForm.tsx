@@ -5,6 +5,7 @@ import { useId, useRef, useState, type FormEvent } from "react";
 import { contact } from "@/lib/site";
 import {
   emptyInquiry,
+  plainMessage,
   submitInquiry,
   validateInquiry,
   type InquiryErrors,
@@ -115,14 +116,6 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
     if (submitting) return;
     setAttempted(true);
 
-    // Honeypot: people never see this field, bots fill it. Pretend it worked.
-    const trap = new FormData(e.currentTarget).get("company");
-    if (trap) {
-      setStatus("success");
-      setFeedback(SUCCESS);
-      return;
-    }
-
     const found = validateInquiry(values);
     if (captchaOn && !captchaToken) {
       found.captcha =
@@ -141,20 +134,23 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
 
     setStatus("submitting");
     setFeedback("");
-    const result = await submitInquiry(values);
-
-    if (result.ok) {
+    try {
+      // Real POST to the WordPress endpoint; success is only shown when the server accepts it.
+      const data = await submitInquiry(values);
       setValues(emptyInquiry);
       setErrors({});
       setAttempted(false);
       resetCaptcha();
       setStatus("success");
-      setFeedback(result.message || SUCCESS);
-    } else {
+      setFeedback(plainMessage(data.message) || SUCCESS);
+    } catch (err) {
       // A used CAPTCHA token can't be reused, so ask for a fresh one.
       resetCaptcha();
       setStatus("error");
-      setFeedback(result.message || FALLBACK_ERROR);
+      // Server rejections carry the server's message. Network failures (TypeError) and
+      // non-JSON replies (SyntaxError) get a plain explanation instead of a technical one.
+      const serverMessage = err instanceof Error && err.name === "Error" ? plainMessage(err.message) : "";
+      setFeedback(serverMessage || FALLBACK_ERROR);
     }
   }
 
@@ -169,13 +165,6 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
   return (
     <form ref={formRef} onSubmit={onSubmit} noValidate aria-busy={submitting} className={`relative ${className}`}>
       {title && <p className={`mb-5 ${s.title}`}>{title}</p>}
-
-      {/* Honeypot: hidden from people, filled by bots */}
-      <div aria-hidden="true" className="absolute -left-[9999px] h-px w-px overflow-hidden">
-        <label>
-          Company <input type="text" name="company" tabIndex={-1} autoComplete="off" />
-        </label>
-      </div>
 
       <fieldset disabled={submitting} className={`min-w-0 ${variant === "default" ? "space-y-4" : "grid gap-3 sm:grid-cols-2"}`}>
         {fields.map((f) => (
