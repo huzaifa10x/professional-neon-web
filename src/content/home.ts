@@ -98,6 +98,20 @@ const events: HeroTheme = {
   cta: { label: "Let's Plan Your Event", href: "/contact-us/" },
 };
 
+const printing: HeroTheme = {
+  eyebrow: "Premium Large Format & Sticker Printing in UAE",
+  title: ["High-Impact Large Format &", "Custom Sticker Printing In UAE"],
+  tagline: ["Creative Concepts", "Stage & AV Solutions", "Seamless Execution"],
+  features: [
+    { label: "Stages", icon: "stage" },
+    { label: "Backdrops", icon: "print" },
+    { label: "LED Screens", icon: "screen" },
+    { label: "Audio Visuals", icon: "speaker" },
+    { label: "3D Designs", icon: "cube" },
+  ],
+  cta: { label: "Let's Plan Your Event", href: "/contact-us/" },
+};
+
 /** Banner backgrounds are the same images as the live homepage slider, in the same order. */
 export const heroSlides: { image: string; alt: string; theme: HeroTheme; framed?: boolean }[] = [
   { image: "/images/hero/slide-00.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, framed: true },
@@ -105,6 +119,7 @@ export const heroSlides: { image: string; alt: string; theme: HeroTheme; framed?
   { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: fencing },
   { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding },
   { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
+  { image: "/images/hero/slide-14.webp", alt: "Event venue production and staging by Professional Neon", theme: printing },
 ];
 
 export const about = {
