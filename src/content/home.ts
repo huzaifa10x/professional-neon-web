@@ -10,6 +10,10 @@ export type HeroTheme = {
   tagline: string[];
   features: { label: string; icon: HeroIcon }[];
   cta: { label: string; href: string };
+  /** Outlined second button (desktop). */
+  secondaryCta: { label: string; href: string };
+  /** Three key figures under the tagline (desktop). */
+  stats: { value: string; label: string; icon: HeroIcon }[];
 };
 
 export type HeroIcon =
@@ -31,7 +35,11 @@ export type HeroIcon =
   | "vinyl"
   | "sticker"
   | "roll"
-  | "window";
+  | "window"
+  | "award"
+  | "crowd"
+  | "factory"
+  | "box";
 
 const exhibition: HeroTheme = {
   eyebrow: "DESIGNED TO MAKE YOUR BRAND STAND OUT",
@@ -44,7 +52,9 @@ const exhibition: HeroTheme = {
     { label: "Fabrication", icon: "hammer" },
     { label: "Installation", icon: "wrench" },
   ],
+  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "1,000+", label: "Valuable Clients", icon: "crowd" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
   cta: { label: "Get Your Stand Designed", href: "/contact-us/" },
+  secondaryCta: { label: "View Stand Portfolio", href: "/exhibition-stands-dubai/" },
 };
 
 const signage: HeroTheme = {
@@ -58,7 +68,9 @@ const signage: HeroTheme = {
     { label: "Fabrication", icon: "hammer" },
     { label: "Installation", icon: "wrench" },
   ],
+  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "5,000+", label: "Signage Done", icon: "sign" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
   cta: { label: "Get a Free Quote", href: "/contact-us/" },
+  secondaryCta: { label: "View Signage Portfolio", href: "/signage/" },
 };
 
 const fencing: HeroTheme = {
@@ -72,7 +84,9 @@ const fencing: HeroTheme = {
     { label: "Fabrication", icon: "hammer" },
     { label: "Installation", icon: "wrench" },
   ],
+  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "800+", label: "Hoardings Installed", icon: "fence" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
   cta: { label: "Request a Fencing Quote", href: "/contact-us/" },
+  secondaryCta: { label: "View Fencing Portfolio", href: "/portfolio/fenching-hoardings/" },
 };
 
 const hoarding: HeroTheme = {
@@ -86,7 +100,9 @@ const hoarding: HeroTheme = {
     { label: "Fabrication", icon: "hammer" },
     { label: "Installation", icon: "wrench" },
   ],
+  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "800+", label: "Hoardings Installed", icon: "fence" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
   cta: { label: "Get a Hoarding Quote", href: "/contact-us/" },
+  secondaryCta: { label: "View Hoarding Portfolio", href: "/portfolio/fenching-hoardings/" },
 };
 
 const events: HeroTheme = {
@@ -100,7 +116,9 @@ const events: HeroTheme = {
     { label: "Audio Visuals", icon: "speaker" },
     { label: "3D Designs", icon: "cube" },
   ],
+  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "1,200+", label: "Events Delivered", icon: "crowd" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
   cta: { label: "Let's Plan Your Event", href: "/contact-us/" },
+  secondaryCta: { label: "View Event Portfolio", href: "/portfolio/event-backdrop/" },
 };
 
 const printing: HeroTheme = {
@@ -114,7 +132,9 @@ const printing: HeroTheme = {
     { label: "Roll Labels", icon: "roll" },
     { label: "Window Graphics", icon: "window" },
   ],
+  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "10,000+", label: "Completed Projects", icon: "box" }, { value: "100%", label: "In-House Sharjah Facility", icon: "factory" }],
   cta: { label: "Request Print Quote", href: "/contact-us/" },
+  secondaryCta: { label: "View Print Portfolio", href: "/portfolios/" },
 };
 
 /** Banner backgrounds are the same images as the live homepage slider, in the same order. */

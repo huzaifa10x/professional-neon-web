@@ -94,7 +94,7 @@ export function HeroSlider() {
     <section
       aria-roledescription="carousel"
       aria-label="Featured work"
-      className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink lg:aspect-auto lg:h-[clamp(560px,32.4vw,700px)]"
+      className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink lg:aspect-auto lg:h-[clamp(500px,34vw,680px)]"
       onMouseEnter={() => setPaused(true)}
       onMouseLeave={() => setPaused(false)}
       onFocus={() => setPaused(true)}
@@ -107,8 +107,8 @@ export function HeroSlider() {
         if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));
       }}
     >
-      {/* Backgrounds */}
-      <div className="absolute inset-0 -z-20">
+      {/* Backgrounds: the photos already carry a clean white left side, so no overlay. */}
+      <div className="absolute inset-0 -z-10">
         {heroSlides.map((s, idx) =>
           mounted.has(idx) ? (
             <div
@@ -122,88 +122,104 @@ export function HeroSlider() {
                 alt={idx === bgIndex ? s.alt : ""}
                 fill
                 sizes="100vw"
-                quality={75}
+                quality={80}
                 preload={idx === 0}
                 loading={idx === 0 ? "eager" : "lazy"}
                 fetchPriority={idx === 0 ? "high" : "low"}
-                className={`object-cover object-center ${s.framed ? "" : "lg:object-right"}`}
+                className="object-cover object-center lg:object-[22%_50%]"
               />
             </div>
           ) : null,
         )}
       </div>
 
-      {/* White fade so the dark copy stays readable over any banner. */}
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(255,255,255,0.97)_0%,rgba(255,255,255,0.93)_32%,rgba(255,255,255,0.6)_56%,rgba(255,255,255,0.08)_80%)] max-lg:bg-[linear-gradient(90deg,rgba(255,255,255,0.96)_0%,rgba(255,255,255,0.92)_40%,rgba(255,255,255,0.6)_57%,rgba(255,255,255,0)_80%)]"
-      />
-
-      {/* Copy */}
-      <div className="flex h-full items-center px-[4.5vw] lg:pl-[10.2vw] lg:pr-10">
-        <div key={textIndex} className="hero-copy max-w-[54%] lg:max-w-[780px]" data-state={copyState}>
-          <p className="reveal flex items-center gap-[1.4vw] text-[min(1.9vw,15px)] font-semibold uppercase leading-[1.25] tracking-[0.06em] text-gold-ink lg:gap-3 lg:text-[15px] lg:tracking-[0.12em]" style={{ "--i": i++ } as React.CSSProperties}>
-            <span className="h-px w-[min(5vw,35px)] shrink-0 bg-brand lg:w-[35px]" aria-hidden="true" />
+      {/* Copy: kept inside the white left part of each banner. */}
+      <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-2">
+        <div key={textIndex} className="hero-copy max-w-[50%] lg:max-w-[min(40vw,640px)]" data-state={copyState}>
+          <p
+            className="reveal inline-flex items-center gap-[1vw] rounded-full border border-brand/70 bg-brand/12 px-[1.8vw] py-[0.6vw] text-[min(1.7vw,12px)] font-semibold uppercase leading-none tracking-[0.06em] text-gold-ink lg:gap-1.5 lg:px-3 lg:py-1.5 lg:text-[11px] lg:tracking-[0.1em] xl:text-xs"
+            style={{ "--i": i++ } as React.CSSProperties}
+          >
+            <svg viewBox="0 0 24 24" className="size-[min(2vw,14px)] shrink-0 lg:size-3.5" fill="currentColor" aria-hidden="true">
+              <path d="m12 2.5 2.9 6 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.2 1.3-6.6-4.9-4.6 6.6-.8L12 2.5Z" />
+            </svg>
             {slide.eyebrow}
           </p>
-          <p className="mt-[1.2vw] font-heading text-[min(3.8vw,44px)] font-bold leading-[1.15] tracking-[-0.01em] lg:mt-4 lg:text-[44px] xl:text-[54px]">
-            <span className="reveal block" style={{ "--i": i++ } as React.CSSProperties}>
-              {slide.title[0]}
-            </span>
-            <span className="reveal block text-[#a67c00]" style={{ "--i": i++ } as React.CSSProperties}>
-              {slide.title[1]}
-            </span>
+          <p
+            className="reveal mt-[1.4vw] text-balance font-heading text-[min(3.6vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] text-ink lg:mt-4 lg:text-[clamp(26px,2.4vw,44px)]"
+            style={{ "--i": i++ } as React.CSSProperties}
+          >
+            {slide.title[0]} {slide.title[1]}
           </p>
-          <p className="reveal mt-[1.4vw] flex flex-wrap items-center gap-x-[1.2vw] gap-y-[0.3vw] text-[min(2.1vw,14px)] font-bold leading-snug text-ink-2 lg:mt-5 lg:gap-x-3 lg:gap-y-1 lg:text-sm" style={{ "--i": i++ } as React.CSSProperties}>
+          <p
+            className="reveal mt-[1vw] flex flex-wrap items-center gap-x-[1vw] text-[min(1.9vw,14px)] font-medium leading-snug text-ink-2 lg:mt-3 lg:gap-x-2 lg:text-[clamp(13px,1vw,16px)]"
+            style={{ "--i": i++ } as React.CSSProperties}
+          >
             {slide.tagline.map((t, idx) => (
               <Fragment key={t}>
-                {idx > 0 && <span className="size-[min(1.1vw,8px)] rounded-full bg-brand lg:size-2" aria-hidden="true" />}
+                {idx > 0 && <span className="text-[#a67c00]" aria-hidden="true">•</span>}
                 <span>{t}</span>
               </Fragment>
             ))}
           </p>
-          <ul className="mt-8 hidden items-center lg:flex">
-            {slide.features.map((f, idx) => (
-              <li
-                key={f.label}
-                className="reveal flex min-w-[116px] flex-col items-center gap-2.5 border-brand px-4 text-center xl:min-w-[144px] xl:px-6 [&:not(:first-child)]:border-l"
-                style={{ "--i": i + idx * 0.6 } as React.CSSProperties}
-              >
-                <HeroFeatureIcon
-                  name={f.icon}
-                  className="size-8 text-ink transition-transform duration-300 hover:-translate-y-0.5 xl:size-9"
-                />
-                <span className="text-xs font-medium tracking-wide text-ink-2 xl:text-[13px]">
-                  {f.label}
+
+          <ul className="reveal mt-5 hidden flex-wrap gap-x-6 gap-y-3 lg:flex 2xl:mt-7 xl:gap-x-8" style={{ "--i": i++ } as React.CSSProperties}>
+            {slide.stats.map((st) => (
+              <li key={st.label} className="flex items-center gap-2.5">
+                <span className="grid size-9 shrink-0 place-items-center rounded-full bg-brand/15 text-[#a67c00] xl:size-10">
+                  <HeroFeatureIcon name={st.icon} className="size-[18px] xl:size-5" />
+                </span>
+                <span className="leading-tight">
+                  <span className="block font-heading text-lg font-bold text-ink xl:text-xl">{st.value}</span>
+                  <span className="block text-xs text-muted xl:text-[13px]">{st.label}</span>
                 </span>
               </li>
             ))}
           </ul>
-          <Link
-            href={slide.cta.href}
-            className="reveal group mt-[2vw] inline-flex h-[min(6vw,48px)] items-center gap-[1.2vw] rounded-full border border-brand/80 px-[min(3vw,24px)] font-heading text-[min(2.4vw,16px)] font-semibold tracking-wide text-ink transition-all duration-300 hover:border-brand hover:bg-brand hover:text-ink lg:mt-9 lg:h-13 lg:gap-3 lg:px-7 lg:text-lg"
-            style={{ "--i": i + 4 } as React.CSSProperties}
-          >
-            <span>{slide.cta.label}</span>
-            <svg
-              viewBox="0 0 24 24"
-              className="size-[min(3vw,20px)] transition-transform duration-300 group-hover:translate-x-1 lg:size-5"
-              fill="none"
-              stroke="currentColor"
-              strokeWidth="1.75"
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              aria-hidden="true"
+
+          <div className="reveal mt-[1.8vw] flex items-center gap-3 lg:mt-5 2xl:mt-7" style={{ "--i": i++ } as React.CSSProperties}>
+            <Link
+              href={slide.cta.href}
+              className="group inline-flex h-[min(6vw,44px)] items-center gap-[1vw] rounded-[min(0.8vw,6px)] bg-brand px-[min(2.8vw,22px)] font-heading text-[min(2.1vw,15px)] font-semibold text-ink shadow-sm transition-colors duration-300 hover:bg-brand-dark lg:h-11 lg:gap-2 lg:rounded-md lg:px-5 lg:text-[15px]"
             >
-              <path d="M5 12h14M13 6l6 6-6 6" />
-            </svg>
-          </Link>
+              <span>{slide.cta.label}</span>
+              <svg
+                viewBox="0 0 24 24"
+                className="size-[min(2.6vw,18px)] transition-transform duration-300 group-hover:translate-x-1 lg:size-[18px]"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </Link>
+            <Link
+              href={slide.secondaryCta.href}
+              className="hidden h-11 items-center rounded-md border border-[#cfd6dc] bg-white px-5 font-heading text-[15px] font-semibold text-ink transition-colors duration-300 hover:border-ink lg:inline-flex"
+            >
+              {slide.secondaryCta.label}
+            </Link>
+          </div>
+
+          <div className="reveal mt-5 hidden border-t border-line pt-4 lg:block 2xl:mt-7 2xl:pt-5" style={{ "--i": i++ } as React.CSSProperties}>
+            <ul className="flex flex-wrap gap-x-4 gap-y-2 xl:gap-x-5 2xl:gap-x-6">
+              {slide.features.map((f) => (
+                <li key={f.label} className="flex items-center gap-1.5 text-[13px] font-medium text-ink-2 2xl:text-sm">
+                  <HeroFeatureIcon name={f.icon} className="size-[18px] text-[#a67c00] 2xl:size-5" />
+                  {f.label}
+                </li>
+              ))}
+            </ul>
+          </div>
         </div>
       </div>
 
-      {/* Controls */}
-      <div className="absolute inset-x-0 bottom-[1.2vw] flex items-center justify-end gap-4 px-[3vw] lg:bottom-5 lg:justify-between lg:pl-[10.2vw] lg:pr-[4vw]">
-        <div className="flex flex-wrap items-center" role="tablist" aria-label="Choose slide">
+      {/* Controls: bottom-right, over the photo. */}
+      <div className="absolute bottom-[1.2vw] right-[3vw] flex items-center gap-3 lg:bottom-5 lg:right-[3vw]">
+        <div className="flex items-center" role="tablist" aria-label="Choose slide">
           {heroSlides.map((s, idx) => (
             <button
               key={s.image}
@@ -212,11 +228,10 @@ export function HeroSlider() {
               aria-selected={idx === bgIndex}
               aria-label={`Slide ${idx + 1} of ${total}`}
               onClick={() => goTo(idx)}
-              className="group grid h-[max(4.5vw,18px)] min-w-[max(4.5vw,18px)] place-items-center lg:h-6 lg:min-w-6"
+              className="group grid h-[max(4.5vw,18px)] min-w-[max(4vw,16px)] place-items-center lg:h-6 lg:min-w-5"
             >
               <span
-                className={`block h-1 rounded-full transition-all duration-500 ${idx === bgIndex ? "w-[max(5vw,20px)] bg-brand lg:w-8" : "w-[max(2vw,8px)] bg-white/70 group-hover:bg-white lg:w-3 lg:bg-ink/25 lg:group-hover:bg-ink/45"
-                  }`}
+                className={`block h-1 rounded-full shadow-[0_0_0_1px_rgba(255,255,255,0.6)] transition-all duration-500 ${idx === bgIndex ? "w-[max(5vw,20px)] bg-brand lg:w-7" : "w-[max(2vw,8px)] bg-ink/30 group-hover:bg-ink/55 lg:w-2.5"}`}
               />
             </button>
           ))}
@@ -236,7 +251,7 @@ function ArrowButton({ direction, onClick }: { direction: "prev" | "next"; onCli
       type="button"
       onClick={onClick}
       aria-label={direction === "prev" ? "Previous slide" : "Next slide"}
-      className="grid size-11 place-items-center rounded-full border border-white/25 bg-black/20 text-white backdrop-blur transition hover:border-brand hover:bg-brand hover:text-ink"
+      className="grid size-10 place-items-center rounded-full border border-ink/10 bg-white/90 text-ink shadow-sm transition hover:border-brand hover:bg-brand"
     >
       <svg viewBox="0 0 16 16" className={`size-4 ${direction === "prev" ? "rotate-180" : ""}`} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
         <path d="M3.3 8h9.4M8.7 4l4 4-4 4" />

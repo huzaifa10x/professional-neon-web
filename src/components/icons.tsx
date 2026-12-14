@@ -135,6 +135,33 @@ const heroPaths: Record<HeroIcon, React.ReactNode> = {
       <path d="m6 9 3-3M15 18l3-3" />
     </>
   ),
+  award: (
+    <>
+      <circle cx="12" cy="9" r="6" />
+      <path d="m9.5 14.5-1.5 7 4-2 4 2-1.5-7" />
+      <path d="m9.8 9 1.5 1.5 3-3" />
+    </>
+  ),
+  crowd: (
+    <>
+      <circle cx="12" cy="7" r="2.5" />
+      <circle cx="5.5" cy="9" r="2" />
+      <circle cx="18.5" cy="9" r="2" />
+      <path d="M7.5 20v-2.5a4.5 4.5 0 0 1 9 0V20M2 20v-1.5A3.5 3.5 0 0 1 5.5 15M22 20v-1.5a3.5 3.5 0 0 0-3.5-3.5" />
+    </>
+  ),
+  factory: (
+    <>
+      <path d="M2 21V10l6 3.5V10l6 3.5V5h3l1 6h4v10H2Z" />
+      <path d="M6 17h2M11 17h2M16 17h2" />
+    </>
+  ),
+  box: (
+    <>
+      <path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z" />
+      <path d="m3 7 9 5 9-5M12 12v10M7.5 4.5l9 5" />
+    </>
+  ),
 };
 
 export function HeroFeatureIcon({ name, ...props }: IconProps & { name: HeroIcon }) {
