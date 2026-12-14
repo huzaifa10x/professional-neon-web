@@ -36,7 +36,8 @@ yarn-error.log*
 # vercel
 .vercel
 
-vendor/
+/vendor/*
+!/vendor/dynamic-sitemap-service/
 
 # typescript
 *.tsbuildinfo
