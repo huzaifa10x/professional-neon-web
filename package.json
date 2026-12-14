@@ -3,16 +3,18 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "dynamic-sitemap scan && next dev",
+    "build": "dynamic-sitemap scan && next build",
     "start": "next start",
     "lint": "eslint",
-    "fetch:portfolio": "node scripts/fetch-portfolio-images.mjs"
+    "fetch:portfolio": "node scripts/fetch-portfolio-images.mjs",
+    "sitemap:sync": "dynamic-sitemap sync"
   },
   "dependencies": {
     "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "@huzaifa10x/dynamic-sitemap-service": "file:./vendor/dynamic-sitemap-service"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

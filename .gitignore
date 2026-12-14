@@ -36,8 +36,13 @@ yarn-error.log*
 # vercel
 .vercel
 
+vendor/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts
 
 secrets.md
+
+# sitemap snapshot (runtime state)
+/.sitemap-state/
