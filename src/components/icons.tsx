@@ -97,6 +97,63 @@ const heroPaths: Record<HeroIcon, React.ReactNode> = {
       <path d="M7.07 14.94c-1.66 0-3 1.35-3 3.02 0 1.33-2.5 1.52-2 2.02 1.08 1.1 2.49 2.02 4 2.02 2.2 0 4-1.8 4-4.04a3.01 3.01 0 0 0-3-3.02Z" />
     </>
   ),
+  banner: (
+    <>
+      <path d="M4 21V3M20 21V3" />
+      <rect x="4" y="5" width="16" height="9" rx="0.5" />
+      <path d="M7.5 8.5h9M7.5 11h5.5" />
+    </>
+  ),
+  vinyl: (
+    <>
+      <path d="M2 16V9.5A1.5 1.5 0 0 1 3.5 8H14l4 4h2.5A1.5 1.5 0 0 1 22 13.5V16h-2" />
+      <path d="M9 16h6M4 16H2" />
+      <circle cx="6.5" cy="16.5" r="2" />
+      <circle cx="17.5" cy="16.5" r="2" />
+      <path d="M5 12h8" />
+    </>
+  ),
+  sticker: (
+    <>
+      <path d="M15 3H6a3 3 0 0 0-3 3v12a3 3 0 0 0 3 3h7l8-8V9" />
+      <path d="M21 9v4h-5a3 3 0 0 0-3 3v5" />
+      <path d="M15 3v3a3 3 0 0 0 3 3h3" />
+    </>
+  ),
+  roll: (
+    <>
+      <ellipse cx="7" cy="12" rx="4" ry="7" />
+      <ellipse cx="7" cy="12" rx="1.5" ry="2.6" />
+      <path d="M7 5h12v14H7" />
+      <path d="M13 9.5h3M13 14.5h3" />
+    </>
+  ),
+  window: (
+    <>
+      <rect x="3" y="3" width="18" height="18" rx="1.5" />
+      <path d="M12 3v18M3 12h18" />
+      <path d="m6 9 3-3M15 18l3-3" />
+    </>
+  ),
+  award: (
+    <>
+      <circle cx="12" cy="9" r="6" />
+      <path d="m9.5 14.5-1.5 7 4-2 4 2-1.5-7" />
+      <path d="m10 9 1.4 1.4L14.5 7.5" />
+    </>
+  ),
+  box: (
+    <>
+      <path d="m12 2 9 5v10l-9 5-9-5V7l9-5Z" />
+      <path d="m3 7 9 5 9-5M12 12v10M7.5 4.5l9 5" />
+    </>
+  ),
+  factory: (
+    <>
+      <path d="M2 21V10l6 3.5V10l6 3.5V5h3l1 6h4v10H2Z" />
+      <path d="M6 17h2M11 17h2M16 17h2" />
+    </>
+  ),
 };
 
 export function HeroFeatureIcon({ name, ...props }: IconProps & { name: HeroIcon }) {
