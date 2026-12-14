@@ -10,10 +10,6 @@ export type HeroTheme = {
   tagline: string[];
   features: { label: string; icon: HeroIcon }[];
   cta: { label: string; href: string };
-  /** Optional second, outlined button. */
-  secondaryCta?: { label: string; href: string };
-  /** Optional row of figures under the tagline (desktop). */
-  stats?: { value: string; label: string; icon: HeroIcon }[];
 };
 
 export type HeroIcon =
@@ -35,10 +31,7 @@ export type HeroIcon =
   | "vinyl"
   | "sticker"
   | "roll"
-  | "window"
-  | "award"
-  | "box"
-  | "factory";
+  | "window";
 
 const exhibition: HeroTheme = {
   eyebrow: "DESIGNED TO MAKE YOUR BRAND STAND OUT",
@@ -114,11 +107,6 @@ const printing: HeroTheme = {
   eyebrow: "PREMIUM LARGE FORMAT & STICKER PRINTING IN THE UAE",
   title: ["High-Impact Large Format &", "Custom Sticker Printing in UAE"],
   tagline: ["In-House Production", "Outdoor Banners & Vehicle Graphics", "Custom Die-Cut Stickers & Labels"],
-  stats: [
-    { value: "15+", label: "Years Experience", icon: "award" },
-    { value: "10,000+", label: "Completed Projects", icon: "box" },
-    { value: "100%", label: "In-House Sharjah Facility", icon: "factory" },
-  ],
   features: [
     { label: "Banners & Flex", icon: "banner" },
     { label: "Vinyl Wraps", icon: "vinyl" },
@@ -127,21 +115,17 @@ const printing: HeroTheme = {
     { label: "Window Graphics", icon: "window" },
   ],
   cta: { label: "Request Print Quote", href: "/contact-us/" },
-  secondaryCta: { label: "View Print Portfolio", href: "/portfolios/" },
 };
 
 /** Banner backgrounds are the same images as the live homepage slider, in the same order. */
-/**
- * Banner photos, in the live homepage slider's order. Each is shown in the right-hand panel
- * of the white banner; `focus` is the CSS object-position that keeps its subject in view.
- */
-export const heroSlides: { image: string; alt: string; theme: HeroTheme; focus: string }[] = [
-  { image: "/images/hero/slide-00.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, focus: "100% 50%" },
-  { image: "/images/hero/slide-13.webp", alt: "Illuminated rooftop building sign at night", theme: signage, focus: "80% 50%" },
-  { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: fencing, focus: "55% 50%" },
-  { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, focus: "100% 50%" },
-  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events, focus: "50% 50%" },
-  { image: "/images/hero/slide-14.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing, focus: "88% 50%" },
+/** Banner backgrounds are the same images as the live homepage slider, in the same order. */
+export const heroSlides: { image: string; alt: string; theme: HeroTheme; framed?: boolean }[] = [
+  { image: "/images/hero/slide-00.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, framed: true },
+  { image: "/images/hero/slide-13.webp", alt: "Illuminated rooftop building sign at night", theme: signage },
+  { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: fencing },
+  { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding },
+  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
+  { image: "/images/hero/slide-14.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing },
 ];
 
 export const about = {
