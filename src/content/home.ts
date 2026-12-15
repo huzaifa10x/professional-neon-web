@@ -4,18 +4,6 @@
  * ranks; edit with care.
  */
 
-export type HeroTheme = {
-  eyebrow: string;
-  title: [string, string];
-  tagline: string[];
-  features: { label: string; icon: HeroIcon }[];
-  cta: { label: string; href: string };
-  /** Outlined second button (desktop). */
-  secondaryCta: { label: string; href: string };
-  /** Three key figures under the tagline (desktop). */
-  stats: { value: string; label: string; icon: HeroIcon }[];
-};
-
 export type HeroIcon =
   | "stand"
   | "modular"
@@ -40,113 +28,6 @@ export type HeroIcon =
   | "crowd"
   | "factory"
   | "box";
-
-const exhibition: HeroTheme = {
-  eyebrow: "DESIGNED TO MAKE YOUR BRAND STAND OUT",
-  title: ["Custom Exhibition Stands", "Across the UAE"],
-  tagline: ["Creative 3D Designs", "In-House Fabrication", "Complete Installation"],
-  features: [
-    { label: "Custom Stands", icon: "stand" },
-    { label: "Modular Stands", icon: "modular" },
-    { label: "3D Designs", icon: "cube" },
-    { label: "Fabrication", icon: "hammer" },
-    { label: "Installation", icon: "wrench" },
-  ],
-  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "1,000+", label: "Valuable Clients", icon: "crowd" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
-  cta: { label: "Get Your Stand Designed", href: "/contact-us/" },
-  secondaryCta: { label: "View Stand Portfolio", href: "/exhibition-stands-dubai/" },
-};
-
-const signage: HeroTheme = {
-  eyebrow: "CUSTOM SIGNAGE & BRANDING SOLUTIONS",
-  title: ["Leading Signage Company", "in UAE"],
-  tagline: ["Custom Designs", "Precision Manufacturing", "Lasting Impact"],
-  features: [
-    { label: "LED Signs", icon: "led" },
-    { label: "3D Letters", icon: "letters" },
-    { label: "Directional Signs", icon: "sign" },
-    { label: "Fabrication", icon: "hammer" },
-    { label: "Installation", icon: "wrench" },
-  ],
-  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "5,000+", label: "Signage Done", icon: "sign" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
-  cta: { label: "Get a Free Quote", href: "/contact-us/" },
-  secondaryCta: { label: "View Signage Portfolio", href: "/signage/" },
-};
-
-const fencing: HeroTheme = {
-  eyebrow: "BUILT FOR SAFETY AND DURABILITY",
-  title: ["Reliable Fencing Solutions", "in the UAE"],
-  tagline: ["Durable Materials", "Secure Boundaries", "Professional Installation"],
-  features: [
-    { label: "Hoardings", icon: "fence" },
-    { label: "PVC Fence", icon: "fence" },
-    { label: "Large Format Print", icon: "print" },
-    { label: "Fabrication", icon: "hammer" },
-    { label: "Installation", icon: "wrench" },
-  ],
-  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "800+", label: "Hoardings Installed", icon: "fence" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
-  cta: { label: "Request a Fencing Quote", href: "/contact-us/" },
-  secondaryCta: { label: "View Fencing Portfolio", href: "/portfolio/fenching-hoardings/" },
-};
-
-const hoarding: HeroTheme = {
-  eyebrow: "TURN YOUR SITE INTO A BRAND STATEMENT",
-  title: ["High-Impact Hoarding Solutions", "in the UAE"],
-  tagline: ["Custom Branding", "Quality Fabrication", "Maximum Visibility"],
-  features: [
-    { label: "Hoardings", icon: "fence" },
-    { label: "PVC Fence", icon: "fence" },
-    { label: "Large Format Print", icon: "print" },
-    { label: "Fabrication", icon: "hammer" },
-    { label: "Installation", icon: "wrench" },
-  ],
-  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "800+", label: "Hoardings Installed", icon: "fence" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
-  cta: { label: "Get a Hoarding Quote", href: "/contact-us/" },
-  secondaryCta: { label: "View Hoarding Portfolio", href: "/portfolio/fenching-hoardings/" },
-};
-
-const events: HeroTheme = {
-  eyebrow: "FROM CONCEPT TO EXECUTION",
-  title: ["End-to-End Event Production", "in the UAE"],
-  tagline: ["Creative Concepts", "Stage & AV Solutions", "Seamless Execution"],
-  features: [
-    { label: "Stages", icon: "stage" },
-    { label: "Backdrops", icon: "print" },
-    { label: "LED Screens", icon: "screen" },
-    { label: "Audio Visuals", icon: "speaker" },
-    { label: "3D Designs", icon: "cube" },
-  ],
-  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "1,200+", label: "Events Delivered", icon: "crowd" }, { value: "100%", label: "In-House Fabrication", icon: "factory" }],
-  cta: { label: "Let's Plan Your Event", href: "/contact-us/" },
-  secondaryCta: { label: "View Event Portfolio", href: "/portfolio/event-backdrop/" },
-};
-
-const printing: HeroTheme = {
-  eyebrow: "PREMIUM LARGE FORMAT & STICKER PRINTING IN THE UAE",
-  title: ["High-Impact Large Format &", "Custom Sticker Printing in UAE"],
-  tagline: ["In-House Production", "Outdoor Banners & Vehicle Graphics", "Custom Die-Cut Stickers & Labels"],
-  features: [
-    { label: "Banners & Flex", icon: "banner" },
-    { label: "Vinyl Wraps", icon: "vinyl" },
-    { label: "Die-Cut Stickers", icon: "sticker" },
-    { label: "Roll Labels", icon: "roll" },
-    { label: "Window Graphics", icon: "window" },
-  ],
-  stats: [{ value: "15+", label: "Years Experience", icon: "award" }, { value: "10,000+", label: "Completed Projects", icon: "box" }, { value: "100%", label: "In-House Sharjah Facility", icon: "factory" }],
-  cta: { label: "Request Print Quote", href: "/contact-us/" },
-  secondaryCta: { label: "View Print Portfolio", href: "/portfolios/" },
-};
-
-/** Banner backgrounds are the same images as the live homepage slider, in the same order. */
-/** Banner backgrounds are the same images as the live homepage slider, in the same order. */
-export const heroSlides: { image: string; alt: string; theme: HeroTheme; framed?: boolean }[] = [
-  { image: "/images/hero/slide-00.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, framed: true },
-  { image: "/images/hero/slide-13.webp", alt: "Illuminated rooftop building sign at night", theme: signage },
-  { image: "/images/hero/slide-05.webp", alt: "Printed hoarding and site fencing in the UAE", theme: fencing },
-  { image: "/images/hero/slide-12.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding },
-  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
-  { image: "/images/hero/slide-14.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing },
-];
 
 export const about = {
   eyebrowLead: "About",
