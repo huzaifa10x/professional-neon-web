@@ -108,7 +108,7 @@ export function Footer() {
             aria-label="Open our location in Google Maps"
           >
             <Image
-              src="/images/location-map.png"
+              src="/images/location-map.webp"
               alt="Professional Neon location in Emirates Industrial City, Sharjah"
               width={528}
               height={391}

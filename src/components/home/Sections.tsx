@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
-import { about, faqs, homeServices, projects, reviews, services, whyChoose } from "@/content/home";
+import type { ReactNode } from "react";
+import { about, faqLinkPattern, faqs, homeServices, projects, reviews, services, whyChoose } from "@/content/home";
 import { HeroFeatureIcon } from "@/components/icons";
 import { contact } from "@/lib/site";
 import { CountUp, Expandable, FaqAccordion, ReviewTrack, VideoFacade } from "./Interactive";
@@ -282,27 +283,27 @@ export function ServiceCards() {
   );
 }
 
+/** Renders [text](/path/) markup in FAQ answers as internal links. */
+function withLinks(para: string) {
+  const out: ReactNode[] = [];
+  let last = 0;
+  for (const m of para.matchAll(faqLinkPattern)) {
+    out.push(para.slice(last, m.index));
+    out.push(
+      <Link key={m.index} href={m[2]} className="font-semibold text-gold-ink underline-offset-2 hover:underline">
+        {m[1]}
+      </Link>,
+    );
+    last = m.index + m[0].length;
+  }
+  out.push(para.slice(last));
+  return out;
+}
+
 export function FaqSection() {
   const items = faqs.map((faq) => ({
     question: faq.question,
-    answer: faq.answer.map((para) => {
-      const [before, after] = para.split("{exhibition stands}");
-      return (
-        <p key={para.slice(0, 24)}>
-          {after === undefined ? (
-            para
-          ) : (
-            <>
-              {before}
-              <Link href="/exhibition-stands-dubai/" className="font-semibold text-brand hover:underline">
-                exhibition stands
-              </Link>
-              {after}
-            </>
-          )}
-        </p>
-      );
-    }),
+    answer: faq.answer.map((para) => <p key={para.slice(0, 24)}>{withLinks(para)}</p>),
   }));
 
   return (

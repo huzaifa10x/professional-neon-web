@@ -11,14 +11,14 @@ import {
   WhyChoose,
 } from "@/components/home/Sections";
 import { JsonLd } from "@/components/JsonLd";
-import { faqs } from "@/content/home";
+import { faqPlainText, faqs } from "@/content/home";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { LANGUAGE, localBusinessNode, organizationNode, websiteNode } from "@/lib/schema";
 
 const title = "Signage Company in Sharjah & Dubai | Professional Neon";
 const description =
   "Leading signage company in Dubai & Sharjah. Professional Neon offers custom LED displays, business signs & advertising solutions across UAE.";
-const ogImage = { url: "/images/og-image.jpg", width: 1920, height: 800, alt: "Professional Neon Advertising" };
+const ogImage = { url: "/images/og-image.jpg", width: 1200, height: 630, alt: "Professional Neon Advertising" };
 
 export const metadata: Metadata = {
   title: { absolute: title },
@@ -61,7 +61,7 @@ const graph = {
       inLanguage: LANGUAGE,
       isPartOf: { "@id": `${SITE_URL}/#website` },
       breadcrumb: { "@id": `${SITE_URL}/#breadcrumblist` },
-      image: { "@type": "ImageObject", url: `${SITE_URL}${ogImage.url}`, "@id": `${SITE_URL}/#mainImage`, width: 1920, height: 800 },
+      image: { "@type": "ImageObject", url: `${SITE_URL}${ogImage.url}`, "@id": `${SITE_URL}/#mainImage`, width: 1200, height: 630 },
       primaryImageOfPage: { "@id": `${SITE_URL}/#mainImage` },
     },
     websiteNode,
@@ -73,7 +73,7 @@ const graph = {
         name: faq.question,
         acceptedAnswer: {
           "@type": "Answer",
-          text: faq.answer.map((p) => p.replace("{exhibition stands}", "exhibition stands")).join("\n\n"),
+          text: faq.answer.map(faqPlainText).join("\n\n"),
         },
       })),
     },

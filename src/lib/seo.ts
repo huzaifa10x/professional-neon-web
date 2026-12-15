@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { SITE_NAME } from "@/lib/site";
 
-const defaultImage = { url: "/images/og-image.jpg", width: 1920, height: 800, alt: "Professional Neon Advertising" };
+const defaultImage = { url: "/images/og-image.jpg", width: 1200, height: 630, alt: "Professional Neon Advertising" };
 
 /** Title, description, canonical, Open Graph and Twitter tags for an inner page. */
 export function pageMetadata({

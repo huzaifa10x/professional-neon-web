@@ -135,32 +135,36 @@ export const services = [
   },
 ];
 
+/** FAQ answers may link with [text](/path/); faqPlainText() strips the markup. */
+export const faqLinkPattern = /\[([^\]]+)\]\(([^)]+)\)/g;
+export const faqPlainText = (para: string) => para.replace(faqLinkPattern, "$1");
+
 export const faqs = [
   {
     question: "What signage services does Professional Neon offer in Dubai and Sharjah?",
     answer: [
-      "Professional Neon is known as one of the most trusted signage companies in Sharjah and Dubai. We offer a comprehensive range of different signage services. Our services include LED Signs, 3D Acrylic and Stainless Steel Letters, Outdoor hoardings and {exhibition stands}, Vehicle branding and large format printing.",
+      "Professional Neon is known as one of the most trusted signage companies in Sharjah and Dubai. We offer a comprehensive range of different signage services. Our services include [LED Signs](/signage/), 3D Acrylic and Stainless Steel Letters, [Outdoor hoardings](/construction-fencing-dubai/) and [exhibition stands](/exhibition-stands-dubai/), [Vehicle branding](/portfolio/vehicle-branding/) and large format printing.",
       "Our signage company Dubai and Sharjah also offers Audiovisual and video solutions into our service, so that businesses in the UAE can receive quality signage and branding services that fit to their specific needs.",
     ],
   },
   {
     question: "How long does custom signage installation take?",
     answer: [
-      "The completion of installation depends on design and size considerations for each project. We employ the latest technology such as CNC routers, laser cutters, and large printers in the design, fabrication, and installation stages. We ensure to be as efficient as possible whilst maintaining correct accuracy and long lasting quality. To know more about the installation timeline contact our signage company Sharjah today.",
+      "The completion of installation depends on design and size considerations for each project. We employ the latest technology such as CNC routers, laser cutters, and large printers in the design, fabrication, and installation stages. We ensure to be as efficient as possible whilst maintaining correct accuracy and long lasting quality. To know more about the installation timeline [contact our signage company Sharjah](/contact-us/) today.",
     ],
   },
   {
     question: "Do you provide signage maintenance in Dubai?",
     answer: [
-      "We are one of the top top signage companies in Dubai, that is why we cover a wide range of services which includes maintenance as well. We provide maintenance services for existing signs. For an estimate and to discuss your requirements with our staff, get in touch with us.",
+      "We are one of the top top signage companies in Dubai, that is why we cover a wide range of services which includes maintenance as well. We provide maintenance services for existing signs. For an estimate and to discuss your requirements with our staff, [get in touch with us](/contact-us/).",
     ],
   },
 ];
 
 export const projects = [
-  { title: "Events & Exhibition", href: "/exhibition-stands-dubai/", image: "/images/projects/events-exhibition.png", alt: "Events and exhibition stands by Professional Neon" },
-  { title: "Outdoor & Indoor Signage", href: "/portfolio/external-signage/", image: "/images/projects/outdoor-indoor-signage.png", alt: "Outdoor building signage installed by Professional Neon" },
-  { title: "Hoarding & Fencing", href: "/portfolio/fenching-hoardings/", image: "/images/projects/hoarding-fencing.png", alt: "Printed hoarding and fencing project in the UAE" },
+  { title: "Events & Exhibition", href: "/exhibition-stands-dubai/", image: "/images/projects/events-exhibition.webp", alt: "Events and exhibition stands by Professional Neon" },
+  { title: "Outdoor & Indoor Signage", href: "/portfolio/external-signage/", image: "/images/projects/outdoor-indoor-signage.webp", alt: "Outdoor building signage installed by Professional Neon" },
+  { title: "Hoarding & Fencing", href: "/portfolio/fenching-hoardings/", image: "/images/projects/hoarding-fencing.webp", alt: "Printed hoarding and fencing project in the UAE" },
 ];
 
 /** Google reviews as shown on the live homepage. */
