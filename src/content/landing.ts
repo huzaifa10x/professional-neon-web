@@ -36,27 +36,27 @@ export const specialties = [
   {
     "title": "Hoarding & Fencing",
     "href": "/portfolio/fenching-hoardings/",
-    "image": "https://professionalneon.ae/wp-content/uploads/2022/11/26FH.jpg"
+    "image": "/wp-content/uploads/2022/11/26FH.jpg"
   },
   {
     "title": "Events & Exhibition Booths",
     "href": "/exhibition-stands-dubai/",
-    "image": "https://professionalneon.ae/wp-content/uploads/2022/11/11EE.jpg"
+    "image": "/wp-content/uploads/2022/11/11EE.jpg"
   },
   {
     "title": "A/V Equipment Rental & Setup",
     "href": "/portfolio/audio-visual/",
-    "image": "https://professionalneon.ae/wp-content/uploads/2022/11/banner-2-768x432.jpeg"
+    "image": "/wp-content/uploads/2022/11/banner-2-768x432.jpeg"
   },
   {
     "title": "Outdoor & Indoor Advertising",
     "href": "/outdoor-signage-dubai/",
-    "image": "https://professionalneon.ae/wp-content/uploads/2022/11/banner-5-768x432.jpeg"
+    "image": "/wp-content/uploads/2022/11/banner-5-768x432.jpeg"
   },
   {
     "title": "Construction Branding Solutions",
     "href": "/portfolio/construction-sign/",
-    "image": "https://professionalneon.ae/wp-content/uploads/2022/11/Construction-Sign2.jpg"
+    "image": "/wp-content/uploads/2022/11/Construction-Sign2.jpg"
   }
 ];
 
@@ -93,51 +93,51 @@ export const landingPages: LandingPage[] = [
     },
     "gallery": [
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop1-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop1-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
         "alt": "exhibition stand design company in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop-rusibo1xasb121esdpj69j7bmhnl9i7uug53lqa4rk.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop-rusibo1xasb121esdpj69j7bmhnl9i7uug53lqa4rk.jpg",
         "alt": "exhibition stand contractor dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop7-600x380-2-rusia3nlwq5tpfopj15k3xfnzddkfnzymozyt4lr4w.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop7-600x380-2-rusia3nlwq5tpfopj15k3xfnzddkfnzymozyt4lr4w.jpg",
         "alt": "exhibition stand design company in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop17-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop17-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
         "alt": "exhibition stand contractor in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop16-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop16-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
         "alt": "exhibition stand contractor dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop15-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop15-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
         "alt": "exhibition stand suppliers in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop14-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop14-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
         "alt": "exhibition stand manufacturers dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop11-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop11-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
         "alt": "exhibition stand design company in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop9-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop9-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
         "alt": "exhibition stand contractor in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop8-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop8-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
         "alt": "exhibition stand contractor dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop6-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop6-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
         "alt": "exhibition stand suppliers in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Event-Backdrop4-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop4-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
         "alt": "exhibition stand manufacturers dubai"
       }
     ],
@@ -254,59 +254,59 @@ export const landingPages: LandingPage[] = [
     },
     "gallery": [
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Emg-Caution5-600x380-1-3-rusi9bgg7p3814to3oyr14ju5t8k0qw0itfeetrkbk.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Emg-Caution5-600x380-1-3-rusi9bgg7p3814to3oyr14ju5t8k0qw0itfeetrkbk.jpg",
         "alt": "temporary construction fencing"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Restuarant-Sign13-600x380-3-1-rusi7vrbrt4gakwrhkm9pzlhhmbd9e6rzpjp0lw7ts.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Restuarant-Sign13-600x380-3-1-rusi7vrbrt4gakwrhkm9pzlhhmbd9e6rzpjp0lw7ts.jpg",
         "alt": "construction fencing in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Building-Dirctory14-600x380-4-rusi9om6vdl8joajyunj018ah7fp0ic98mk74p81wg.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Building-Dirctory14-600x380-4-rusi9om6vdl8joajyunj018ah7fp0ic98mk74p81wg.jpg",
         "alt": "construction fencing in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Traffic-Parking2-1-rusi906dxons5ta1xk3877eb16s5gdn8h9lkni8ae8.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Traffic-Parking2-1-rusi906dxons5ta1xk3877eb16s5gdn8h9lkni8ae8.jpg",
         "alt": "temporary fencing construction site"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Vehicle-Branding10-600x380-1-3-rusi9aim0v1xpiv196k4gmsdkfd6t1sa6orwxjsyhs.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding10-600x380-1-3-rusi9aim0v1xpiv196k4gmsdkfd6t1sa6orwxjsyhs.jpg",
         "alt": "temporary construction fence"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Acrylic-Sign13-600x380-1-2-rusi83a1aheqvglu9nva9xp68paayz0moqrkutl2g0.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Acrylic-Sign13-600x380-1-2-rusi83a1aheqvglu9nva9xp68paayz0moqrkutl2g0.jpg",
         "alt": "temporary construction fencing"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Building-Dirctory6-1-rusi9yyeyjze3dvjah4f9gmd0g0qd6hay1qjeqsq00.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Building-Dirctory6-1-rusi9yyeyjze3dvjah4f9gmd0g0qd6hay1qjeqsq00.jpg",
         "alt": "construction fencing in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Construction-Sign1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
         "alt": "construction fencing in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Construction-Sign2-600x380-1-2-rusi9nocojjy82bx4c8wfjgtvtkbst8iwhwpnf9g2o.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign2-600x380-1-2-rusi9nocojjy82bx4c8wfjgtvtkbst8iwhwpnf9g2o.jpg",
         "alt": "temporary fencing construction site"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Construction-Sign3-1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign3-1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
         "alt": "temporary construction fence"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Construction-Sign5-600x380-1-rusia2prpw4jdtq2oiqxjfo7dzi77yw8akchbun5b4.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign5-600x380-1-rusia2prpw4jdtq2oiqxjfo7dzi77yw8akchbun5b4.jpg",
         "alt": "temporary construction fencing"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Construction-Sign7-rusia7eyo2ayzvj8x2s2dwhicwv1agevz7lwq8g6g0.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign7-rusia7eyo2ayzvj8x2s2dwhicwv1agevz7lwq8g6g0.jpg",
         "alt": "construction fencing in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Construction-Sign8-rusia6h4h89oo9km2kdfteq1rizo2rb5n2yf8yhkm8.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign8-rusia6h4h89oo9km2kdfteq1rizo2rb5n2yf8yhkm8.jpg",
         "alt": "temporary fencing construction site"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/Directional-Sign18-1-2-pxel8aqkjg1nt16ebim6nrg9u1wmi88oag6zj099k0.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/Directional-Sign18-1-2-pxel8aqkjg1nt16ebim6nrg9u1wmi88oag6zj099k0.jpg",
         "alt": "temporary construction fence"
       }
     ],
@@ -427,43 +427,43 @@ export const landingPages: LandingPage[] = [
     },
     "gallery": [
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-1-q1yi10olucy7jilwsi0gdm4t71s3xmjc6zw6pw2q3k.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-1-q1yi10olucy7jilwsi0gdm4t71s3xmjc6zw6pw2q3k.jpeg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/About-Us-banner-1-scaled-rc6no57cdb67x52pdt73nhn77bpwte4j25d8bbm3z4.jpg",
+        "src": "/wp-content/uploads/elementor/thumbs/About-Us-banner-1-scaled-rc6no57cdb67x52pdt73nhn77bpwte4j25d8bbm3z4.jpg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-2-q1yi12ka810s6qj6hitpilnqdtiud0qsv975ofzxr4.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-2-q1yi12ka810s6qj6hitpilnqdtiud0qsv975ofzxr4.jpeg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-8-q1yi1cwib7exqg45t5als11sx23vpovukodhyhkluo.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-8-q1yi1cwib7exqg45t5als11sx23vpovukodhyhkluo.jpeg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-q1yi1wn4aq5yi9bhlvtrqe2he5el7c27ne2p1arc80.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-q1yi1wn4aq5yi9bhlvtrqe2he5el7c27ne2p1arc80.jpeg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-18-q1yi1ttlq823jffl2clw0ws3lzshk8r0n048lgviqo.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-18-q1yi1ttlq823jffl2clw0ws3lzshk8r0n048lgviqo.jpeg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-11-q1yi1jhdn1nxzpulqq4zrhe12r7g7klyxkxwbfaun4.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-11-q1yi1jhdn1nxzpulqq4zrhe12r7g7klyxkxwbfaun4.jpeg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-3-q1yi14fylp3ctygg6jmynl6nkl9ksey9jii4mzx5eo.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-3-q1yi14fylp3ctygg6jmynl6nkl9ksey9jii4mzx5eo.jpeg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-5-rushw7lgwv5a4vv2n1019fmfyduaoourdxxnhx7734.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-5-rushw7lgwv5a4vv2n1019fmfyduaoourdxxnhx7734.jpeg",
         "alt": "outdoor signage companies in dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/banner-4-rushw8jb3p6kghtphjentxdwjrpnwdyhq2l4z75sww.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/banner-4-rushw8jb3p6kghtphjentxdwjrpnwdyhq2l4z75sww.jpeg",
         "alt": "outdoor signage companies in dubai"
       }
     ],
@@ -560,47 +560,47 @@ export const landingPages: LandingPage[] = [
     },
     "gallery": [
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-2-rushuo4zpn1d3w3mmv11obm8wnfn2jqlibg06lhfa8.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-2-rushuo4zpn1d3w3mmv11obm8wnfn2jqlibg06lhfa8.jpeg",
         "alt": "pvc fence dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-3-rushun75it02sa4zscmf3tusb9k9uumv66sipbitgg.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-3-rushun75it02sa4zscmf3tusb9k9uumv66sipbitgg.jpeg",
         "alt": "pvc fence supplier in uae"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-1-rushup2twh2nfi29hdfo8tdpi1b0a8ubug3hnvg140.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-1-rushup2twh2nfi29hdfo8tdpi1b0a8ubug3hnvg140.jpeg",
         "alt": "pvc fence supplier in Dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-7-rushukdmyaw7tg938tejeckej3y67rbo5su29hmzz4.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-7-rushukdmyaw7tg938tejeckej3y67rbo5su29hmzz4.jpeg",
         "alt": "pvc fence dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-6-rcgva2gud7f0i228k8wqxyebsje55bvx7zoquhjjxc.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-6-rcgva2gud7f0i228k8wqxyebsje55bvx7zoquhjjxc.jpeg",
         "alt": "pvc fence supplier Abu Dhabi"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-8-rushujfsrguxhuageazwtusxxq2t027xto6ks7oe5c.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-8-rushujfsrguxhuageazwtusxxq2t027xto6ks7oe5c.jpeg",
         "alt": "pvc fence supplier in uae"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-9-rushuihykmtn68btjsla9d1hcc7fsd47hjj3axpsbk.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-9-rushuihykmtn68btjsla9d1hcc7fsd47hjj3axpsbk.jpeg",
         "alt": "pvc fence supplier in Dubai"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-10-rushuhk4dsscumd6pa6nova0qyc2ko0h5evltnr6hs.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-10-rushuhk4dsscumd6pa6nova0qyc2ko0h5evltnr6hs.jpeg",
         "alt": "Dubai construction fencing"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-11-rushugma6yr2j0ejurs14dik5kgpcywqta84cdsko0.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-11-rushugma6yr2j0ejurs14dik5kgpcywqta84cdsko0.jpeg",
         "alt": "pvc fence supplier Abu Dhabi"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-5-rushulbh54xi527q3bt5yubv4htjfgfehxhjqrllsw.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-5-rushulbh54xi527q3bt5yubv4htjfgfehxhjqrllsw.jpeg",
         "alt": "Dubai construction fencing"
       },
       {
-        "src": "https://professionalneon.ae/wp-content/uploads/elementor/thumbs/PVC-Fencing-4-rushum9bbyysgo6cxu7sjc3bpvown5j4u25181k7mo.jpeg",
+        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-4-rushum9bbyysgo6cxu7sjc3bpvown5j4u25181k7mo.jpeg",
         "alt": "pvc fence supplier in Dubai"
       }
     ],
@@ -753,57 +753,57 @@ export const landingPages: LandingPage[] = [
       {
         "title": "3D Letters",
         "href": "/portfolio/3d-letters/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2025/10/signboard-15-768x576.jpeg"
+        "image": "/wp-content/uploads/2025/10/signboard-15-768x576.jpeg"
       },
       {
         "title": "Acrylic Signs",
         "href": "/portfolio/acrylic-sign/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2025/10/indoor-sticker-4-768x576.jpeg"
+        "image": "/wp-content/uploads/2025/10/indoor-sticker-4-768x576.jpeg"
       },
       {
         "title": "External Signage",
         "href": "/portfolio/external-signage/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2025/10/damac-sign-3-768x810.jpg"
+        "image": "/wp-content/uploads/2025/10/damac-sign-3-768x810.jpg"
       },
       {
         "title": "Building & Directory Signs",
         "href": "/portfolio/building-directory-sign/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2022/11/Building-Dirctory4.jpg"
+        "image": "/wp-content/uploads/2022/11/Building-Dirctory4.jpg"
       },
       {
         "title": "Construction Sign",
         "href": "/portfolio/construction-sign/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2022/11/Construction-Sign2.jpg"
+        "image": "/wp-content/uploads/2022/11/Construction-Sign2.jpg"
       },
       {
         "title": "Directional Sign",
         "href": "/portfolio/directional-sign/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2025/10/direction-sign-4.jpg"
+        "image": "/wp-content/uploads/2025/10/direction-sign-4.jpg"
       },
       {
         "title": "EMG & Caution Sign",
         "href": "/portfolio/emg-caution-signs/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2022/11/Emg-Caution9.jpg"
+        "image": "/wp-content/uploads/2022/11/Emg-Caution9.jpg"
       },
       {
         "title": "Traffic & Car Parking Sign",
         "href": "/portfolio/traffic-car-parking-signs/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2025/10/traffic-sign.jpeg"
+        "image": "/wp-content/uploads/2025/10/traffic-sign.jpeg"
       },
       {
         "title": "Restaurant Sign",
         "href": "/portfolio/restaurant-sign/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2025/10/siganage-21-768x576.jpeg"
+        "image": "/wp-content/uploads/2025/10/siganage-21-768x576.jpeg"
       },
       {
         "title": "Reception Sign",
         "href": "/portfolio/reception-sign/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2025/10/signage-6.jpeg"
+        "image": "/wp-content/uploads/2025/10/signage-6.jpeg"
       },
       {
         "title": "Metal Sign",
         "href": "/portfolio/metal-signs/",
-        "image": "https://professionalneon.ae/wp-content/uploads/2022/11/Metal-Sign9.jpg"
+        "image": "/wp-content/uploads/2022/11/Metal-Sign9.jpg"
       }
     ]
   }

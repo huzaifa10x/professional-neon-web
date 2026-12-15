@@ -7,7 +7,7 @@
     "build": "dynamic-sitemap scan && next build",
     "start": "next start",
     "lint": "eslint",
-    "fetch:portfolio": "node scripts/fetch-portfolio-images.mjs",
+    "fetch:wp-uploads": "node scripts/fetch-wp-uploads.mjs",
     "sitemap:sync": "dynamic-sitemap sync"
   },
   "dependencies": {

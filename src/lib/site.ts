@@ -29,8 +29,8 @@ export type NavItem =
   | { label: string; groups: NavGroup[] }
   | { label: string; links: (NavLink & { external?: boolean })[] };
 
-const WP_UPLOADS = `${SITE_URL}/wp-content/uploads/2022/11`;
-const THUMBS = `${SITE_URL}/wp-content/uploads/elementor/thumbs`;
+const WP_UPLOADS = "/wp-content/uploads/2022/11";
+const THUMBS = "/wp-content/uploads/elementor/thumbs";
 
 /** Main navigation, mirroring the live site's menu and URLs. */
 export const mainNav: NavItem[] = [

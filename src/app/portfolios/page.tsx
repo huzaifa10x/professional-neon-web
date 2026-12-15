@@ -3,7 +3,6 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { PageBanner } from "@/components/pages/PageBanner";
 import { getPortfolioPage } from "@/content/portfolio";
-import { galleryImageSrc } from "@/lib/portfolio-images";
 import { SITE_URL } from "@/lib/site";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
@@ -47,7 +46,7 @@ const order = [
 const items = order.map((slug) => {
   const page = getPortfolioPage(slug)!;
   const cover = page.gallery[0];
-  return { slug, name: page.name, image: galleryImageSrc(slug, cover.src), alt: cover.alt };
+  return { slug, name: page.name, image: cover.src, alt: cover.alt };
 });
 
 export default function PortfoliosPage() {

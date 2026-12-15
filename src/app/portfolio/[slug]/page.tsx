@@ -5,7 +5,6 @@ import { Eyebrow, PageBanner } from "@/components/pages/PageBanner";
 import { PortfolioGallery } from "@/components/pages/PortfolioGallery";
 import { RelatedWork } from "@/components/pages/RelatedWork";
 import { getPortfolioPage, portfolioPages } from "@/content/portfolio";
-import { galleryImageSrc } from "@/lib/portfolio-images";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -43,7 +42,7 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
     { name: "Home", path: "/" },
     { name: page.name, path },
   ];
-  const images = page.gallery.map((g) => ({ src: galleryImageSrc(page.slug, g.src), alt: g.alt }));
+  const images = page.gallery.map((g) => ({ src: g.src, alt: g.alt }));
 
   return (
     <>

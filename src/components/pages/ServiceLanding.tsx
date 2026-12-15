@@ -12,7 +12,7 @@ import { SITE_URL } from "@/lib/site";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
-const WP = "https://professionalneon.ae/wp-content/uploads";
+const WP = "/wp-content/uploads";
 const body = "text-[15px] leading-[1.75] text-muted md:text-[16px]";
 
 export function landingMetadata(page: LandingPage) {

@@ -9,7 +9,7 @@ const path = "/portfolios/video/";
 const title = "Video - Professional Neon";
 const description =
   "Watch Professional Neon at work: a full-service event production and design firm in Sharjah and Dubai, from concepts and site plans to custom scenery, sound, lighting and LED.";
-const videoSrc = "https://professionalneon.ae/wp-content/uploads/2022/10/Event-Setup.mp4";
+const videoSrc = "/wp-content/uploads/2022/10/Event-Setup.mp4";
 const poster = "/images/home/video-event-setup.webp";
 
 export const metadata = pageMetadata({ path, title, description });

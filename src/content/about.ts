@@ -11,10 +11,10 @@ export const aboutPage = {
     text: "Advertising is about communication to persuade and to draw the attention of your targeted customers/clients to the products and services offered by your company. Through advertising , the company creates awareness and information necessary for the people to decide whether they will buy or avail of the products and services they needed. Different kinds of advertising tools have been used all over the world. It is very important to choose the best tools that suite to your company in order to reach your intended customers/clients.",
   },
   downloads: [
-    { label: "EVENTS PROFILE", href: "https://professionalneon.ae/wp-content/uploads/2022/11/Events-Profile.pdf" },
-    { label: "FENCE PROFILE", href: "https://professionalneon.ae/wp-content/uploads/2022/11/Fence-Profile.pdf" },
-    { label: "SIGNAGE PROFILE", href: "https://professionalneon.ae/wp-content/uploads/2022/11/Signage-Profile-Signage-Profile.pdf" },
-    { label: "LOCATION MAP", href: "https://professionalneon.ae/wp-content/uploads/2022/11/Location_Map-scaled.jpg" },
+    { label: "EVENTS PROFILE", href: "/wp-content/uploads/2022/11/EVENT-Profile-updated.pdf" },
+    { label: "FENCE PROFILE", href: "/wp-content/uploads/2022/11/FENCE-Profile-updated.pdf" },
+    { label: "SIGNAGE PROFILE", href: "/wp-content/uploads/2022/11/Signage-Profile-updated.pdf" },
+    { label: "LOCATION MAP", href: "/wp-content/uploads/2022/11/Location_Map-scaled.jpg" },
   ],
   columns: [
     {

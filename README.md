@@ -55,12 +55,14 @@ It is read at build time, so rebuild after setting it. While it is empty the CAP
 
 The checkbox is checked in the browser only: the endpoint's request format has no field for the CAPTCHA token, so the WordPress side doesn't verify it.
 
-## Portfolio images (do this before launch)
+## WordPress uploads
 
-The portfolio galleries still load their photos from the WordPress site (`/wp-content/uploads/…`). Before pointing the domain at this site, copy them here once:
+Every image, PDF and video the site used to load from WordPress is now stored in `public/wp-content/uploads/`, under the same path it had on WordPress. Pages link to `/wp-content/uploads/…` on this site, so old links to those files (from Google Images, backlinks or shared PDFs) keep working after the domain moves here.
+
+If you add content that points at a new `/wp-content/uploads/…` file, copy it in with:
 
 ```bash
-npm run fetch:portfolio
+npm run fetch:wp-uploads
 ```
 
-The pages then use the local copies in `public/images/portfolio/` automatically. Commit them.
+The script finds every `/wp-content/uploads/` path in `src/`, downloads the missing ones from professionalneon.ae and skips files already copied. Commit the new files. It only works while WordPress still serves the domain.
