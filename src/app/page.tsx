@@ -8,7 +8,6 @@ import {
   ReviewsSection,
   ServiceCards,
   SignageSolutions,
-  Strip,
   WhyChoose,
 } from "@/components/home/Sections";
 import { JsonLd } from "@/components/JsonLd";
@@ -88,15 +87,11 @@ export default function HomePage() {
       <OurServices />
       <AboutSection />
       <SignageSolutions />
-      <Strip />
       <WhyChoose />
-      <Strip />
       <ServiceCards />
-      <Strip />
       <FaqSection />
       <ProjectsSection />
       <ReviewsSection />
-      <Strip />
     </>
   );
 }

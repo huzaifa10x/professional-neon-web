@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
-import { ConsultationCard, Strip } from "@/components/home/Sections";
+import { ConsultationCard } from "@/components/home/Sections";
 import { FaqAccordion, VideoFacade } from "@/components/home/Interactive";
 import { PageBanner } from "@/components/pages/PageBanner";
 import { PortfolioGallery } from "@/components/pages/PortfolioGallery";
@@ -118,7 +118,6 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
         </div>
       </section>
 
-      <Strip />
 
       {/* Solutions: project carousel, or category cards on the Signage page */}
       <section className="relative isolate overflow-hidden bg-surface py-16 md:py-24">
@@ -252,7 +251,6 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
         </div>
       </section>
 
-      <Strip />
 
       {/* Why choose us */}
       <section className="relative isolate overflow-hidden bg-ink py-16 text-white md:py-24">
@@ -296,7 +294,6 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
 export function CtaBand({ headingAs = "h2" }: { headingAs?: HeadingTag }) {
   return (
     <>
-      <Strip />
       <section className="relative isolate overflow-hidden bg-navy py-16 text-center text-white md:py-20">
         <Image src="/images/bg/pattern-dark.jpg" alt="" fill sizes="100vw" quality={50} className="-z-10 object-cover opacity-70" />
         <div className="container-site">
