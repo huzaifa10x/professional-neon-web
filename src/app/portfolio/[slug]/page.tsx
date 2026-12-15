@@ -51,7 +51,7 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
       <PageBanner image="/images/pages/portfolio-banner.webp" eyebrow="Portfolio" title={seo.h1} titleAs="h1" crumbs={crumbs} />
 
       <div className="relative isolate overflow-hidden">
-        <Image src="/images/bg/city-light.webp" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover object-top opacity-50" />
+        <Image src="/images/bg/city-light.webp" alt="" fill sizes="100vw" quality={60} loading="eager" className="-z-10 object-cover object-top opacity-50" />
 
         <section className="mx-auto max-w-[1180px] px-6 pt-14 md:px-12 md:pt-20" aria-label={`${page.name} gallery`}>
           <PortfolioGallery images={images} />

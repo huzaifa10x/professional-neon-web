@@ -229,7 +229,7 @@ export function ReviewTrack({ children }: { children: React.ReactNode }) {
     <div className="relative">
       <ul
         ref={track}
-        className="-mx-5 flex snap-x snap-mandatory gap-6 overflow-x-auto scroll-smooth px-5 pb-4 [scrollbar-width:none] md:mx-0 md:px-0"
+        className="-mx-5 flex snap-x snap-mandatory gap-6 overflow-x-auto px-5 pb-4 [scrollbar-width:none] md:mx-0 md:px-0"
       >
         {children}
       </ul>

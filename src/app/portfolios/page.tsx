@@ -77,7 +77,7 @@ export default function PortfoliosPage() {
       <PageBanner image="/images/pages/portfolio-banner.webp" title="Portfolios" titleAs="h1" crumbs={crumbs} />
 
       <section className="relative isolate overflow-hidden py-16 md:py-24">
-        <Image src="/images/bg/city-light.webp" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover object-top opacity-50" />
+        <Image src="/images/bg/city-light.webp" alt="" fill sizes="100vw" quality={60} loading="eager" className="-z-10 object-cover object-top opacity-50" />
         <ul className="container-site grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
           {items.map((it, i) => (
             <li key={it.slug}>

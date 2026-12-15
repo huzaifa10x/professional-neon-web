@@ -3,6 +3,7 @@ import { Archivo, Manrope } from "next/font/google";
 import { TopBar } from "@/components/layout/Bars";
 import { Header } from "@/components/layout/Header";
 import { Footer, WhatsAppButton } from "@/components/layout/Footer";
+import { GoogleTagManager, GoogleTagManagerNoScript } from "@/components/layout/Analytics";
 import { LANGUAGE } from "@/lib/schema";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
@@ -33,6 +34,10 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   },
   formatDetection: { telephone: false },
+  // Google Search Console HTML-tag verification: set the token from Search Console here.
+  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
+    : undefined,
 };
 
 export const viewport: Viewport = {
@@ -43,6 +48,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang={LANGUAGE} className={`${manrope.variable} ${archivo.variable}`}>
       <body>
+        <GoogleTagManagerNoScript />
         <a
           href="#content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-brand focus:px-4 focus:py-2 focus:font-bold"
@@ -54,6 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main id="content">{children}</main>
         <Footer />
         <WhatsAppButton />
+        <GoogleTagManager />
       </body>
     </html>
   );

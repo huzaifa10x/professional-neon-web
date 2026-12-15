@@ -3,8 +3,8 @@ export default {
   "routes": [
     {
       "path": "/",
-      "hash": "28e6627cb0b1a06057e0c646ddfc04fb6d1b7cc0",
-      "lastmod": "2026-12-15T13:45:58.199Z"
+      "hash": "efa8d8aca38afadf8de4dc48f6d58cd88c5277bb",
+      "lastmod": "2026-12-15T13:47:01.258Z"
     },
     {
       "path": "/about-us/",
@@ -43,8 +43,8 @@ export default {
     },
     {
       "path": "/portfolios/video/",
-      "hash": "228c812199f0c48f596e73394b3e6fd0fe721fd4",
-      "lastmod": "2026-12-15T13:41:06.666Z"
+      "hash": "db4421fa8361865f35d47d6c135fad7cb5e6fb58",
+      "lastmod": "2026-12-15T13:46:26.000Z"
     },
     {
       "path": "/products/",

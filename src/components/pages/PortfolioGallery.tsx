@@ -37,7 +37,7 @@ export function PortfolioGallery({ images }: { images: { src: string; alt: strin
     <div className="relative" aria-roledescription="carousel" aria-label="Project gallery">
       <ul
         ref={track}
-        className="flex snap-x snap-mandatory overflow-x-auto scroll-smooth [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        className="flex snap-x snap-mandatory overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
       >
         {images.map((img, i) => (
           <li key={img.src} className="w-full shrink-0 snap-start px-2 md:w-1/2 md:px-3" aria-label={`${i + 1} of ${images.length}`}>

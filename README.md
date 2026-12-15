@@ -29,7 +29,16 @@ npm run build && npm start   # production build
 
 - URLs keep the WordPress trailing slash (`/about-us/`) so existing links and rankings carry over.
 - Each page sets its own `alternates.canonical`; `metadataBase` is `https://professionalneon.ae`.
-- `robots.txt` and `sitemap.xml` are generated from `src/app/robots.ts` and `src/app/sitemap.ts`. Add each page to the sitemap as it is migrated.
+- `robots.txt` and `sitemap.xml` are generated from `src/app/robots.ts` and `src/app/sitemap.ts`. The sitemap's `lastmod` comes from `sitemap.routes.mjs`, which `dynamic-sitemap scan` refreshes on every build: commit it.
+- On `*.vercel.app` (staging) robots.txt disallows everything and every response carries `X-Robots-Tag: noindex`.
+- Old WordPress URLs (pages, feeds, sitemaps, attachment pages) 301 to their new pages: see `redirects()` in `next.config.ts`.
+
+### Google Tag Manager and Search Console
+
+| Variable | What it is |
+| --- | --- |
+| `NEXT_PUBLIC_GTM_ID` | GTM container. Defaults to `GTM-T9P9W9Z9`, the one the WordPress site uses; set it empty to turn GTM off. It never loads on `*.vercel.app`. |
+| `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Search Console HTML-tag token (only needed if the property isn't verified by DNS or GTM). |
 
 ## Hero slider
 
