@@ -132,10 +132,10 @@ export function AboutSection() {
       <Blob className="left-[-214px] top-[-40px] size-[428px]" />
       <div className="container-site grid items-center gap-12 py-8 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
         <div className="order-2 lg:order-none">
-          {/* The live homepage has two h1s: this label and the heading below. */}
-          <h1 className="eyebrow text-ink-2">
+          {/* One h1 per page: this label is plain text, the heading below is the page's h1. */}
+          <p className="eyebrow text-ink-2">
             {about.eyebrowLead} <span className="text-gold-ink">{about.eyebrowBrand}</span>
-          </h1>
+          </p>
           <h1 className="mt-3 max-w-[520px] font-heading text-[26px] font-bold leading-[1.3] tracking-[-0.01em] text-ink-2 md:text-[30px]">
             {about.heading}
           </h1>

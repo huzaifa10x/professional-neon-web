@@ -79,7 +79,7 @@ export const landingPages: LandingPage[] = [
     "bannerImage": "/images/hero/slide-06.webp",
     "crumb": "Exhibition",
     "tags": {
-      "aboutEyebrow": "h1",
+      "aboutEyebrow": "p",
       "introHeading": "h2",
       "consult": "h3",
       "eyebrow": "p",
@@ -240,7 +240,7 @@ export const landingPages: LandingPage[] = [
     "bannerImage": "/images/hero/slide-12.webp",
     "crumb": "Construction Fencing",
     "tags": {
-      "aboutEyebrow": "h1",
+      "aboutEyebrow": "p",
       "introHeading": "h2",
       "consult": "h3",
       "eyebrow": "p",
@@ -413,7 +413,7 @@ export const landingPages: LandingPage[] = [
     "bannerImage": "/images/hero/slide-10.webp",
     "crumb": "Outdoor Signage",
     "tags": {
-      "aboutEyebrow": "h1",
+      "aboutEyebrow": "p",
       "introHeading": "h2",
       "consult": "h3",
       "eyebrow": "p",
@@ -729,11 +729,11 @@ export const landingPages: LandingPage[] = [
     "title": "Signage - Professional Neon",
     "description": "Signage company in Dubai and Sharjah: 3D letters, acrylic, external, building and directory, directional, caution, parking, restaurant, reception and metal signs, made in our own workshop.",
     "banner": "Signage",
-    "bannerAs": "h2",
+    "bannerAs": "h1",
     "bannerImage": "/images/hero/slide-04.webp",
     "crumb": "Signage",
     "tags": {
-      "aboutEyebrow": "h1",
+      "aboutEyebrow": "p",
       "introHeading": "h2",
       "consult": "h3",
       "eyebrow": "h5",
