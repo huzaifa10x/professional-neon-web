@@ -22,7 +22,7 @@ const archivo = Archivo({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Signage Companies in Sharjah | Signage Suppliers in Dubai",
+    default: "Signage Company in Sharjah & Dubai | Professional Neon",
     template: `%s | ${SITE_NAME}`,
   },
   applicationName: SITE_NAME,

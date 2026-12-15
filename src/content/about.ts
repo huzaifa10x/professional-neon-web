@@ -3,9 +3,9 @@
 
 export const aboutPage = {
   path: "/about-us/",
-  title: "About Us - Professional Neon",
+  title: "About Professional Neon | Signage Company Since 2006",
   description:
-    "Professional Neon Advertising is a factory-based signage company in Sharjah, in business since 2006: indoor and outdoor signage, hoardings, exhibition stands and events across the UAE.",
+    "Professional Neon is a Sharjah signage company, founded in 2006, making signs, hoardings, exhibition stands and event setups in our own factory.",
   company: {
     heading: "About The Company",
     text: "Advertising is about communication to persuade and to draw the attention of your targeted customers/clients to the products and services offered by your company. Through advertising , the company creates awareness and information necessary for the people to decide whether they will buy or avail of the products and services they needed. Different kinds of advertising tools have been used all over the world. It is very important to choose the best tools that suite to your company in order to reach your intended customers/clients.",

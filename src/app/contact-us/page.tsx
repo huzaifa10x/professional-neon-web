@@ -8,9 +8,9 @@ import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 const path = "/contact-us/";
-const title = "Contact Us - Professional Neon";
+const title = "Contact Professional Neon | Signage Company in Sharjah";
 const description =
-  "Contact Professional Neon in Emirates Industrial City, Sharjah. Call +97165442282 or email info@professionalneon.com for signage, hoarding, exhibition and event enquiries.";
+  "Visit us in Emirates Industrial City, Sharjah, call +971 6 544 2282 or send us a message for signage, hoarding, exhibition and event quotes.";
 
 export const metadata = pageMetadata({ path, title, description });
 

@@ -90,7 +90,7 @@ function MenuThumb({ src, show, className }: { src: string; show: boolean; class
   );
 }
 
-/** A Portfolios column: the group title (an h3, as on the live site) and its services, each with a picture. */
+/** A Portfolios column: the group title and its services, each with a picture. Not headings: the menu is on every page, before its h1. */
 function MegaGroup({
   group,
   show,
@@ -111,7 +111,7 @@ function MegaGroup({
   const titleCls = "flex items-center gap-3 font-heading text-[15px] font-bold text-ink";
   return (
     <div>
-      <h3>
+      <p>
         {group.href ? (
           <Link href={group.href} prefetch={false} onClick={onNavigate} className={`${titleCls} rounded-lg transition-colors hover:text-brand-dark`}>
             {title}
@@ -119,7 +119,7 @@ function MegaGroup({
         ) : (
           <span className={titleCls}>{title}</span>
         )}
-      </h3>
+      </p>
       {group.links.length > 0 && (
         <ul className={`mt-3 grid gap-x-5 gap-y-1 border-t border-line pt-3 ${twoCols ? "grid-cols-2" : ""}`}>
           {group.links.map((link) => (
@@ -333,7 +333,7 @@ export function Header() {
           >
             <PhoneIcon className="size-4" />
             <div className="leading-tight">
-              <h3 className="block text-[11px] font-semibold opacity-75">Get Consultation</h3>
+              <span className="block text-[11px] font-semibold opacity-75">Get Consultation</span>
               <span className="block text-[13px] font-bold">{contact.phones.landline.display}</span>
             </div>
           </a>

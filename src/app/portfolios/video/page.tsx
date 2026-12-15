@@ -6,9 +6,9 @@ import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 const path = "/portfolios/video/";
-const title = "Video - Professional Neon";
+const title = "Event Production Videos | Professional Neon";
 const description =
-  "Watch Professional Neon at work: a full-service event production and design firm in Sharjah and Dubai, from concepts and site plans to custom scenery, sound, lighting and LED.";
+  "Watch Professional Neon at work: event production in Dubai and Sharjah, from concepts and site plans to custom scenery, sound, lighting and LED.";
 const videoSrc = "/wp-content/uploads/2022/10/Event-Setup.mp4";
 const poster = "/images/home/video-event-setup.webp";
 
@@ -44,7 +44,7 @@ export default function VideoPage() {
           ],
         })}
       />
-      <PageBanner image="/images/pages/portfolio-banner.webp" eyebrow="Video" title="Video" crumbs={crumbs} />
+      <PageBanner image="/images/pages/portfolio-banner.webp" eyebrow="Video" title="Event Production Videos" titleAs="h1" crumbs={crumbs} />
 
       <section className="mx-auto max-w-[1000px] px-5 pt-14 md:px-8 md:pt-20">
         <video
@@ -60,7 +60,7 @@ export default function VideoPage() {
 
       <section className="container-site max-w-[1000px] py-14 md:py-20">
         {/* The live page's h1 is this "Portfolio" label. */}
-        <Eyebrow as="h1" className="!text-brand-dark after:h-[3px] after:max-w-[540px] after:flex-1 after:bg-brand/70 md:!text-[22px]">
+        <Eyebrow as="p" className="!text-brand-dark after:h-[3px] after:max-w-[540px] after:flex-1 after:bg-brand/70 md:!text-[22px]">
           Portfolio
         </Eyebrow>
         <h2 className="mt-4 font-heading text-[26px] font-bold leading-[1.2] tracking-[-0.01em] text-ink md:text-[38px]">

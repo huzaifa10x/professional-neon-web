@@ -110,10 +110,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
               <VideoFacade {...about.video} />
             </div>
-            <ConsultationCard
-              titleAs={page.tags.consult === "h3" ? "h3" : "span"}
-              className="absolute -bottom-1 right-4 sm:right-[-22px]"
-            />
+            <ConsultationCard className="absolute -bottom-1 right-4 sm:right-[-22px]" />
           </div>
         </div>
       </section>

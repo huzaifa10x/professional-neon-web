@@ -5,9 +5,9 @@ import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 const path = "/our-clients/";
-const title = "Our Clients - Professional Neon";
+const title = "Our Clients | Brands We Work With | Professional Neon";
 const description =
-  "Brands that trust Professional Neon for signage, hoardings, exhibition stands and event production in Dubai, Sharjah and across the UAE.";
+  "Leading brands that trust Professional Neon for signage, site hoardings, exhibition stands and event production in Dubai, Sharjah and across the UAE.";
 
 export const metadata = pageMetadata({ path, title, description });
 

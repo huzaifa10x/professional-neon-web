@@ -21,7 +21,7 @@ export function pageMetadata({
     description,
     alternates: { canonical: path },
     openGraph: {
-      type: "article",
+      type: "website",
       locale: "en_US",
       url: path,
       siteName: SITE_NAME,

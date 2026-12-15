@@ -8,10 +8,10 @@ import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 const path = "/portfolios/";
-const title = "Portfolios - Professional Neon";
+const title = "Our Work: Signage, Fencing & Events | Professional Neon";
 // The live page's meta description has been replaced with spam, so this one is written fresh.
 const description =
-  "Browse Professional Neon's portfolio: signage, 3D letters, hoardings and fencing, exhibition stands, event backdrops, vehicle branding and audio visual projects across Dubai, Sharjah and the UAE.";
+  "See our work: signs and 3D letters, site hoardings and fencing, exhibition stands, event backdrops and vehicle branding across Dubai and Sharjah.";
 
 export const metadata = pageMetadata({ path, title, description });
 
@@ -97,7 +97,7 @@ export default function PortfoliosPage() {
                   />
                 </div>
                 <div className="flex items-center justify-between gap-3 px-3 pb-3 pt-4">
-                  <h3 className="font-heading text-[18px] font-bold text-ink md:text-[20px]">{it.name}</h3>
+                  <h2 className="font-heading text-[18px] font-bold text-ink md:text-[20px]">{it.name}</h2>
                   <span className="inline-flex shrink-0 items-center gap-1.5 text-[14px] font-bold text-gold-ink">
                     Read More
                     <svg viewBox="0 0 16 16" className="size-4 transition-transform group-hover:translate-x-1" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

@@ -2,9 +2,9 @@
 
 export const productsPage = {
   path: "/products/",
-  title: "Products - Professional Neon",
+  title: "Signage Products We Make in Sharjah | Professional Neon",
   description:
-    "Signs we fabricate and install in Dubai and Sharjah: light boxes, 3D LED, neon and channelume letters, hoardings, construction, way-finding and hotel signs, large format printing and acrylic works.",
+    "Light boxes, 3D LED and neon letters, hoardings, wayfinding and hotel signs, large format prints and acrylic works, made in our Sharjah factory.",
   heading: "We fabricate and install these signs",
   /** First block, shown in two columns. */
   featured: [

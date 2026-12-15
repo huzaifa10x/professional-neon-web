@@ -72,7 +72,7 @@ export const landingPages: LandingPage[] = [
   {
     "slug": "exhibition-stands-dubai",
     "path": "/exhibition-stands-dubai/",
-    "title": "Exhibition Stand Manufacturers Dubai | Exhibition Stand Contractor in Dubai",
+    "title": "Exhibition Stand Contractor in Dubai | Professional Neon",
     "description": "Professional exhibition stand contractor in Dubai. Custom trade show displays, booth design & construction. Contact us for exhibition solutions.",
     "banner": "Exhibition Stand Design Company in Dubai",
     "bannerAs": "h1",
@@ -81,7 +81,7 @@ export const landingPages: LandingPage[] = [
     "tags": {
       "aboutEyebrow": "p",
       "introHeading": "h2",
-      "consult": "h3",
+      "consult": "p",
       "eyebrow": "p",
       "why": "p",
       "cta": "h2"
@@ -233,7 +233,7 @@ export const landingPages: LandingPage[] = [
   {
     "slug": "construction-fencing-dubai",
     "path": "/construction-fencing-dubai/",
-    "title": "Construction Fencing in Dubai | Temporary Fencing Construction Site",
+    "title": "Construction Fencing in Dubai | Professional Neon",
     "description": "Professional construction fencing in Dubai. Secure temporary fencing for construction sites across UAE. Fast installation & competitive rates.",
     "banner": "Construction Fencing in Dubai",
     "bannerAs": "h1",
@@ -242,7 +242,7 @@ export const landingPages: LandingPage[] = [
     "tags": {
       "aboutEyebrow": "p",
       "introHeading": "h2",
-      "consult": "h3",
+      "consult": "p",
       "eyebrow": "p",
       "why": "p",
       "cta": "h2"
@@ -406,7 +406,7 @@ export const landingPages: LandingPage[] = [
   {
     "slug": "outdoor-signage-dubai",
     "path": "/outdoor-signage-dubai/",
-    "title": "Outdoor Signage Companies in Dubai | External Signs - Professional",
+    "title": "Outdoor Signage Company in Dubai | Professional Neon",
     "description": "Top outdoor signage company in Dubai specializing in external signs, LED displays & building signage. Premium quality & professional installation.",
     "banner": "Outdoor Signage Companies in Dubai",
     "bannerAs": "h1",
@@ -415,7 +415,7 @@ export const landingPages: LandingPage[] = [
     "tags": {
       "aboutEyebrow": "p",
       "introHeading": "h2",
-      "consult": "h3",
+      "consult": "p",
       "eyebrow": "p",
       "why": "p",
       "cta": "h2"
@@ -539,7 +539,7 @@ export const landingPages: LandingPage[] = [
   {
     "slug": "pvc-fencing-dubai",
     "path": "/pvc-fencing-dubai/",
-    "title": "PVC Fence Supplier in Dubai | PVC Fence Dubai | PVC Fence Supplier in UAE",
+    "title": "PVC Fence Supplier in Dubai & UAE | Professional Neon",
     "description": "Leading PVC fence supplier in Dubai & UAE. Quality fencing solutions for residential & commercial properties. Free installation quotes available.",
     "banner": "PVC Fence Supplier in Dubai",
     "bannerAs": "h1",
@@ -726,17 +726,17 @@ export const landingPages: LandingPage[] = [
   {
     "slug": "signage",
     "path": "/signage/",
-    "title": "Signage - Professional Neon",
-    "description": "Signage company in Dubai and Sharjah: 3D letters, acrylic, external, building and directory, directional, caution, parking, restaurant, reception and metal signs, made in our own workshop.",
-    "banner": "Signage",
+    "title": "Signage Company in Dubai | Professional Neon",
+    "description": "Signage company in Dubai and Sharjah: 3D letters, acrylic, external, directory, wayfinding, restaurant and metal signs, all made in our own workshop.",
+    "banner": "Signage Company in Dubai",
     "bannerAs": "h1",
     "bannerImage": "/images/hero/slide-04.webp",
     "crumb": "Signage",
     "tags": {
       "aboutEyebrow": "p",
       "introHeading": "h2",
-      "consult": "h3",
-      "eyebrow": "h5",
+      "consult": "p",
+      "eyebrow": "p",
       "why": "h2",
       "cta": "h2"
     },

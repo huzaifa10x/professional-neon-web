@@ -22,7 +22,7 @@ export default function AboutPage() {
       <JsonLd
         data={pageGraph({ path: page.path, title: page.title, description: page.description, crumbs, type: "AboutPage" })}
       />
-      <PageBanner image="/images/pages/about-banner.webp" title="About Us" crumbs={crumbs} />
+      <PageBanner image="/images/pages/about-banner.webp" title="About Us" titleAs="p" crumbs={crumbs} />
 
       {/* About the company + downloads */}
       <section className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_700px] lg:gap-16">

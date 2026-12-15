@@ -15,7 +15,7 @@ import { faqs } from "@/content/home";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { organizationNode, websiteNode } from "@/lib/schema";
 
-const title = "Signage Companies in Sharjah | Signage Suppliers in Dubai";
+const title = "Signage Company in Sharjah & Dubai | Professional Neon";
 const description =
   "Leading signage company in Dubai & Sharjah. Professional Neon offers custom LED displays, business signs & advertising solutions across UAE.";
 const ogImage = { url: "/images/og-image.jpg", width: 1920, height: 800, alt: "Professional Neon Advertising" };

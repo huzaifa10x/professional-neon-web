@@ -16,7 +16,7 @@ export function PageBanner({
   eyebrow?: string;
   crumbs: Crumb[];
   /** Heading level of the title. Matches the live page, where the banner title is not always the h1. */
-  titleAs?: "h1" | "h2";
+  titleAs?: "h1" | "h2" | "p";
   /** Darken the left side on desktop too, for photos that are not made as banners. */
   overlay?: boolean;
 }) {

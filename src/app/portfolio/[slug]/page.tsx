@@ -1,10 +1,12 @@
 import Image from "next/image";
+import Link from "next/link";
 import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { Eyebrow, PageBanner } from "@/components/pages/PageBanner";
 import { PortfolioGallery } from "@/components/pages/PortfolioGallery";
 import { RelatedWork } from "@/components/pages/RelatedWork";
 import { getPortfolioPage, portfolioPages } from "@/content/portfolio";
+import { portfolioSeo } from "@/content/portfolio-seo";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -12,22 +14,11 @@ export function generateStaticParams() {
   return portfolioPages.map((p) => ({ slug: p.slug }));
 }
 
-/** First sentence(s) of the page text, cut to search-snippet length. */
-function describe(text: string) {
-  if (text.length <= 158) return text;
-  const cut = text.slice(0, 155);
-  return cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:]$/, "") + "…";
-}
-
 export async function generateMetadata({ params }: PageProps<"/portfolio/[slug]">) {
   const page = getPortfolioPage((await params).slug);
   if (!page) return {};
-  const firstParagraph = page.body.find((b) => b.type === "p")?.text ?? page.heading;
-  return pageMetadata({
-    path: `/portfolio/${page.slug}/`,
-    title: page.title,
-    description: describe(firstParagraph),
-  });
+  const seo = portfolioSeo[page.slug];
+  return pageMetadata({ path: `/portfolio/${page.slug}/`, title: seo.title, description: seo.description });
 }
 
 /** ALL-CAPS headings from WordPress read better in sentence case, as in the design. */
@@ -42,6 +33,7 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
     { name: "Home", path: "/" },
     { name: page.name, path },
   ];
+  const seo = portfolioSeo[page.slug];
   const images = page.gallery.map((g) => ({ src: g.src, alt: g.alt }));
 
   return (
@@ -49,13 +41,13 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
       <JsonLd
         data={pageGraph({
           path,
-          title: page.title,
-          description: describe(page.body.find((b) => b.type === "p")?.text ?? page.heading),
+          title: seo.title,
+          description: seo.description,
           crumbs,
           type: "CollectionPage",
         })}
       />
-      <PageBanner image="/images/pages/portfolio-banner.webp" eyebrow={page.name} title={page.name} crumbs={crumbs} />
+      <PageBanner image="/images/pages/portfolio-banner.webp" eyebrow="Portfolio" title={seo.h1} titleAs="h1" crumbs={crumbs} />
 
       <div className="relative isolate overflow-hidden">
         <Image src="/images/bg/city-light.webp" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover object-top opacity-50" />
@@ -65,8 +57,7 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
         </section>
 
         <section className="container-site max-w-[1000px] py-14 md:py-20">
-          {/* The live page's h1 is this "Portfolio" label. */}
-          <Eyebrow as="h1" className="!text-brand-dark after:h-[3px] after:max-w-[540px] after:flex-1 after:bg-brand/70 md:!text-[22px]">
+          <Eyebrow as="p" className="!text-brand-dark after:h-[3px] after:max-w-[540px] after:flex-1 after:bg-brand/70 md:!text-[22px]">
             Portfolio
           </Eyebrow>
           <h2
@@ -87,6 +78,14 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
               ),
             )}
           </div>
+          {seo.service && (
+            <p className="mt-8 text-[15.5px] md:text-[17px]">
+              <Link href={seo.service.href} className="prose-link font-semibold">
+                {seo.service.label}
+              </Link>{" "}
+              covers design, production and installation in detail.
+            </p>
+          )}
         </section>
 
         <RelatedWork />

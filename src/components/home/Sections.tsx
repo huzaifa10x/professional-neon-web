@@ -5,14 +5,7 @@ import { HeroFeatureIcon } from "@/components/icons";
 import { contact } from "@/lib/site";
 import { CountUp, Expandable, FaqAccordion, ReviewTrack, VideoFacade } from "./Interactive";
 
-export function ConsultationCard({
-  className = "",
-  titleAs: Title = "span",
-}: {
-  className?: string;
-  /** Some live pages mark "Get Consultation" up as an h3; it keeps that level here. */
-  titleAs?: "span" | "h3";
-}) {
+export function ConsultationCard({ className = "" }: { className?: string }) {
   return (
     <a
       href={contact.phones.landline.href}
@@ -22,7 +15,7 @@ export function ConsultationCard({
         <Image src="/images/icons/consult-phone.svg" alt="" width={18} height={18} />
       </span>
       <span>
-        <Title className="block text-[14px] font-semibold leading-[17.5px] text-ink-2">Get Consultation</Title>
+        <span className="block text-[14px] font-semibold leading-[17.5px] text-ink-2">Get Consultation</span>
         <span className="block text-[12.5px] font-semibold text-gold-ink">{contact.phones.landline.consult}</span>
       </span>
     </a>
@@ -53,12 +46,12 @@ export function OurServices() {
         </p>
 
         {/* Main Title */}
-        <h2
+        <p
           id="our-services"
           className="mt-2 text-center font-heading text-[24px] font-bold leading-[1.15] tracking-[-0.015em] text-ink md:mt-3 md:text-[50px]"
         >
           Complete Solutions <span className="text-brand">for your Brand</span>
-        </h2>
+        </p>
 
         {/* Subtitle */}
         <p className="mx-auto mt-1.5 max-w-[960px] text-center font-heading text-[13px] font-semibold leading-snug text-muted md:mt-2.5 md:text-[20px]">
@@ -91,9 +84,9 @@ export function OurServices() {
                 </span>
 
                 {/* Card Title */}
-                <h3 className="mt-2 px-2 font-heading text-[15px] font-bold leading-tight text-ink md:mt-2.5 md:px-3 md:text-[20px]">
+                <p className="mt-2 px-2 font-heading text-[15px] font-bold leading-tight text-ink md:mt-2.5 md:px-3 md:text-[20px]">
                   {s.title}
-                </h3>
+                </p>
 
                 {/* Card Description */}
                 <p className="mx-auto mt-1 max-w-[195px] px-2 text-[11px] font-medium leading-[1.4] text-ink-2/85 md:mt-1.5 md:text-[12px] md:leading-[1.55]">
@@ -266,7 +259,7 @@ export function ServiceCards() {
             <span className="grid size-12 place-items-center rounded-lg bg-brand/15">
               <Image src={service.icon} alt="" width={24} height={24} />
             </span>
-            <h3 className="mt-5 font-heading text-[20px] font-bold leading-[30px] tracking-[-0.01em] text-ink-2">{service.title}</h3>
+            <p className="mt-5 font-heading text-[20px] font-bold leading-[30px] tracking-[-0.01em] text-ink-2">{service.title}</p>
             <div className="mt-2">
               <Expandable collapsedHeight={99}>
                 <div className={`space-y-3 ${bodyText}`}>
@@ -320,7 +313,7 @@ export function FaqSection() {
           <p className="eyebrow !text-white/60">
             How <span className="text-brand">We Works</span>
           </p>
-          <h3 className="mt-3 font-heading text-[34px] font-bold leading-[1.2] md:text-[42px]">Objectives</h3>
+          <h2 className="mt-3 font-heading text-[34px] font-bold leading-[1.2] md:text-[42px]">Objectives</h2>
           <Link
             href="/contact-us/"
             className="mt-7 inline-flex h-[46px] items-center gap-3 rounded-lg bg-brand px-5 text-[15px] font-bold text-ink transition hover:brightness-95"
@@ -340,8 +333,8 @@ export function ProjectsSection() {
     <section className="relative isolate">
       <Blob className="left-[-119px] top-[170px] size-[238px]" />
       <div className="container-site py-16 md:py-24">
-        <h5 className="eyebrow">Our Projects</h5>
-        <h3 className="heading-2 mt-2">Project We Have Done</h3>
+        <p className="eyebrow">Our Projects</p>
+        <h2 className="heading-2 mt-2">Project We Have Done</h2>
         <ul className="mt-8 grid gap-6 md:grid-cols-3">
           {projects.map((project) => (
             <li key={project.href}>

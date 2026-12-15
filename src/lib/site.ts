@@ -66,7 +66,6 @@ export const mainNav: NavItem[] = [
           { label: "Exhibition Stands", href: "/exhibition-stands-dubai/", image: "/images/home/services/exhibition-stands.webp" },
         ],
       },
-      // On the live site these three column titles are h3s, like "Signage" and "Events".
       { label: "Fencing Hoardings", href: "/portfolio/fenching-hoardings/", image: "/images/pages/card-hoarding.webp", links: [{ label: "PVC Fence", href: "/portfolio/pvc-fence/", image: "/images/pages/card-pvc-fence.webp" }] },
       { label: "Audio Visuals", href: "/portfolio/audio-visual/", image: "/images/pages/card-audio-visual.webp", links: [] },
       { label: "Video", href: "/portfolios/video/", image: "/images/pages/video-poster.webp", links: [] },
