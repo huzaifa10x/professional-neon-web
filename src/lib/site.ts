@@ -1,13 +1,16 @@
 export const SITE_URL = "https://professionalneon.ae";
 export const SITE_NAME = "Professional Neon";
 
-/** Contact details exactly as published on the current live site. */
+/**
+ * Contact details. Each number has one display format everywhere (NAP consistency):
+ * the keys are kept so components don't change, but they all hold the same text.
+ */
 export const contact = {
   address: "Emirates Industrial City - Alsajaa Industrial - Sharjah - United Arab Emirates",
   mapsUrl: "https://goo.gl/maps/YqdsSfPdi5ri2NWe9",
   phones: {
-    landline: { display: "+971 65442282", spaced: "+971 6 544 2282", consult: "+971 65 442282", href: "tel:+97165442282" },
-    mobile: { display: "+971 506790264", spaced: "+971 50 679 0264", href: "tel:+971506790264" },
+    landline: { display: "+971 6 544 2282", spaced: "+971 6 544 2282", consult: "+971 6 544 2282", href: "tel:+97165442282" },
+    mobile: { display: "+971 50 679 0264", spaced: "+971 50 679 0264", href: "tel:+971506790264" },
   },
   email: "info@professionalneon.com",
   whatsapp: "https://wa.me/+971506790264",

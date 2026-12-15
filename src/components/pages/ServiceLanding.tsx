@@ -9,7 +9,7 @@ import { plainText, RichText } from "@/components/pages/RichText";
 import { about } from "@/content/home";
 import { type HeadingTag, type LandingPage, specialties, whyPoints } from "@/content/landing";
 import { SITE_URL } from "@/lib/site";
-import { pageGraph } from "@/lib/schema";
+import { pageGraph, serviceNode } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 const WP = "/wp-content/uploads";
@@ -64,6 +64,15 @@ function groupBlocks(blocks: LandingPage["article"]) {
   return out;
 }
 
+/** Service names for the Service schema on each landing page. */
+const SERVICE_NAMES: Record<string, string> = {
+  "/signage/": "Signage Design, Manufacture & Installation",
+  "/outdoor-signage-dubai/": "Outdoor Signage",
+  "/exhibition-stands-dubai/": "Exhibition Stand Design & Build",
+  "/construction-fencing-dubai/": "Construction Fencing & Site Hoarding",
+  "/pvc-fencing-dubai/": "PVC Fencing",
+};
+
 export function ServiceLanding({ page }: { page: LandingPage }) {
   const crumbs = [
     { name: "Home", path: "/" },
@@ -84,7 +93,10 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
           title: page.title,
           description: page.description,
           crumbs,
-          extra: faqNode ? [faqNode] : [],
+          extra: [
+            serviceNode({ path: page.path, name: SERVICE_NAMES[page.path] ?? page.crumb, description: page.description }),
+            ...(faqNode ? [faqNode] : []),
+          ],
         })}
       />
       <PageBanner image={page.bannerImage} title={page.banner} titleAs={page.bannerAs} crumbs={crumbs} overlay />

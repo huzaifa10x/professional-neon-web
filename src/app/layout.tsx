@@ -3,6 +3,7 @@ import { Archivo, Manrope } from "next/font/google";
 import { TopBar } from "@/components/layout/Bars";
 import { Header } from "@/components/layout/Header";
 import { Footer, WhatsAppButton } from "@/components/layout/Footer";
+import { LANGUAGE } from "@/lib/schema";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -40,7 +41,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="en-AU" className={`${manrope.variable} ${archivo.variable}`}>
+    <html lang={LANGUAGE} className={`${manrope.variable} ${archivo.variable}`}>
       <body>
         <a
           href="#content"

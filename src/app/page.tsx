@@ -13,7 +13,7 @@ import {
 import { JsonLd } from "@/components/JsonLd";
 import { faqs } from "@/content/home";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
-import { organizationNode, websiteNode } from "@/lib/schema";
+import { LANGUAGE, localBusinessNode, organizationNode, websiteNode } from "@/lib/schema";
 
 const title = "Signage Company in Sharjah & Dubai | Professional Neon";
 const description =
@@ -41,23 +41,24 @@ export const metadata: Metadata = {
   },
 };
 
-/** Structured data carried over from the live homepage (Organization, WebSite, WebPage, Breadcrumb, FAQ). */
+/** Structured data carried over from the live homepage (Organization, LocalBusiness, WebSite, WebPage, Breadcrumb, FAQ). */
 const graph = {
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "BreadcrumbList",
       "@id": `${SITE_URL}/#breadcrumblist`,
-      itemListElement: [{ "@type": "ListItem", "@id": `${SITE_URL}/#listItem`, position: 1, name: "Home" }],
+      itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` }],
     },
     organizationNode,
+    localBusinessNode,
     {
       "@type": "WebPage",
       "@id": `${SITE_URL}/#webpage`,
       url: `${SITE_URL}/`,
       name: title,
       description,
-      inLanguage: "en-AU",
+      inLanguage: LANGUAGE,
       isPartOf: { "@id": `${SITE_URL}/#website` },
       breadcrumb: { "@id": `${SITE_URL}/#breadcrumblist` },
       image: { "@type": "ImageObject", url: `${SITE_URL}${ogImage.url}`, "@id": `${SITE_URL}/#mainImage`, width: 1920, height: 800 },

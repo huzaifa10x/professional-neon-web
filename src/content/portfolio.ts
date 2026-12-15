@@ -39,19 +39,19 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop-rusibo1xasb121esdpj69j7bmhnl9i7uug53lqa4rk.jpg",
-        "alt": "exhibition stand contractor dubai"
+        "alt": "Event Backdrop project 3 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop1-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
-        "alt": "exhibition stand design company in dubai"
+        "alt": "Event Backdrop project 4 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop4-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
-        "alt": "exhibition stand manufacturers dubai"
+        "alt": "Event Backdrop project 5 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop6-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
-        "alt": "exhibition stand suppliers in dubai"
+        "alt": "Event Backdrop project 6 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop7-rusibm68x48gethioopx4joefpwuu40e66u4n6cx40.jpg",
@@ -59,31 +59,31 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop8-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
-        "alt": "exhibition stand contractor dubai"
+        "alt": "Event Backdrop project 8 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop9-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
-        "alt": "exhibition stand contractor in dubai"
+        "alt": "Event Backdrop project 9 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop11-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
-        "alt": "exhibition stand design company in dubai"
+        "alt": "Event Backdrop project 10 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop14-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
-        "alt": "exhibition stand manufacturers dubai"
+        "alt": "Event Backdrop project 11 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop15-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
-        "alt": "exhibition stand suppliers in dubai"
+        "alt": "Event Backdrop project 12 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop16-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
-        "alt": "exhibition stand contractor dubai"
+        "alt": "Event Backdrop project 13 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop17-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
-        "alt": "exhibition stand contractor in dubai"
+        "alt": "Event Backdrop project 14 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/evens-10-q1wuwjz82x8rj8bkiyk8r83zxmpizhokk2te2dyxsw.jpeg",
@@ -430,7 +430,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon has extensive experience providing interior and exterior signage for companies across a diverse range of industries. Make the right choice for your business and get in touch with us today at our Dubai office on +97165 442282 or via email at info@professionalneon.ae."
+        "text": "Professional Neon has extensive experience providing interior and exterior signage for companies across a diverse range of industries. Make the right choice for your business and get in touch with us today at our Dubai office on +971 6 544 2282 or via email at info@professionalneon.com."
       }
     ],
     "gallery": [
@@ -444,27 +444,27 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-1-q1yi10olucy7jilwsi0gdm4t71s3xmjc6zw6pw2q3k.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 3 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-2-q1yi12ka810s6qj6hitpilnqdtiud0qsv975ofzxr4.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 4 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-3-q1yi14fylp3ctygg6jmynl6nkl9ksey9jii4mzx5eo.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 5 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-4-rushw8jb3p6kghtphjentxdwjrpnwdyhq2l4z75sww.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 6 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-5-rushw7lgwv5a4vv2n1019fmfyduaoourdxxnhx7734.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 7 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-8-q1yi1cwib7exqg45t5als11sx23vpovukodhyhkluo.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 8 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-9-q1yi1es6ovhido1fi63ux0kq3tum533b8xogx1hti8.jpeg",
@@ -472,7 +472,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-11-q1yi1jhdn1nxzpulqq4zrhe12r7g7klyxkxwbfaun4.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 10 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-15-rushw6nmq13zt9wfsileoxuzczyxgzr11ta60n8l9c.jpeg",
@@ -480,15 +480,15 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-18-q1yi1ttlq823jffl2clw0ws3lzshk8r0n048lgviqo.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 12 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/banner-q1yi1wn4aq5yi9bhlvtrqe2he5el7c27ne2p1arc80.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "External Signage project 13 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/light-box-signage-rushw1yfruxk7839jyk9uh1oe2m3ei8dd60qm9fk4g.jpeg",
-        "alt": "light box signage"
+        "alt": "External Signage project 14 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/lightbox-signage-rushw10ll0w9vm4mpg5n9za7soqq6t4n11d94zgyao.jpeg",
@@ -563,7 +563,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Building-Dirctory6-1-rusi9yyeyjze3dvjah4f9gmd0g0qd6hay1qjeqsq00.jpg",
-        "alt": "construction fencing in dubai"
+        "alt": "Building & Directory Signs project 10 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Building-Dirctory7-rusi9yyeyjze3dvjah4f9gmd0g0qd6hay1qjeqsq00.jpg",
@@ -683,7 +683,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/indoor-sticker-4-rushw3u45j04ug0j8zdizgklkucttwfu1fbpktcrs0.jpeg",
-        "alt": "outdoor signage companies in dubai"
+        "alt": "Building & Directory Signs project 40 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/siganage-21-rushw3u45j04ug0j8zdizgklkucttwfu1fbpktcrs0.jpeg",
@@ -750,7 +750,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
-        "alt": "construction fencing in dubai"
+        "alt": "Construction Signs project 6 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign2-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
@@ -758,7 +758,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign3-1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
-        "alt": "temporary construction fence"
+        "alt": "Construction Signs project 8 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign5-1-rusia7eyo2ayzvj8x2s2dwhicwv1agevz7lwq8g6g0.jpg",
@@ -766,11 +766,11 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign7-rusia7eyo2ayzvj8x2s2dwhicwv1agevz7lwq8g6g0.jpg",
-        "alt": "construction fencing in dubai"
+        "alt": "Construction Signs project 10 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign8-rusia6h4h89oo9km2kdfteq1rizo2rb5n2yf8yhkm8.jpg",
-        "alt": "temporary fencing construction site"
+        "alt": "Construction Signs project 11 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Directional-Sign18-1-pxejn63p5xua685rwtmh46fq2zhiohfz3oslhkynq8.jpg",
@@ -813,7 +813,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding10-600x380-1-3-rusi9aim0v1xpiv196k4gmsdkfd6t1sa6orwxjsyhs.jpg",
-        "alt": "temporary construction fence"
+        "alt": "Directional Signs project 2 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/3D-Letters12-600x380-2-rusi9om6vdl8joajyunj018ah7fp0ic98mk74p81wg.jpg",
@@ -825,11 +825,11 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Building-Dirctory14-600x380-4-rusi9om6vdl8joajyunj018ah7fp0ic98mk74p81wg.jpg",
-        "alt": "construction fencing in dubai"
+        "alt": "Directional Signs project 5 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign2-600x380-1-2-rusi9nocojjy82bx4c8wfjgtvtkbst8iwhwpnf9g2o.jpg",
-        "alt": "temporary fencing construction site"
+        "alt": "Directional Signs project 6 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Directional-Sign1-rusi9nocojjy82bx4c8wfjgtvtkbst8iwhwpnf9g2o.jpg",
@@ -897,7 +897,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Directional-Sign18-1-2-pxel8aqkjg1nt16ebim6nrg9u1wmi88oag6zj099k0.jpg",
-        "alt": "temporary construction fence"
+        "alt": "Directional Signs project 23 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Directional-Sign19-rusi9ceaej4icqsay7ddlmbar73x8fzquy2vw3q65c.jpg",
@@ -909,7 +909,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Emg-Caution5-600x380-1-3-rusi9bgg7p3814to3oyr14ju5t8k0qw0itfeetrkbk.jpg",
-        "alt": "temporary construction fencing"
+        "alt": "Directional Signs project 26 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Metal-Sign15-600x380-1-3-rusi9bgg7p3814to3oyr14ju5t8k0qw0itfeetrkbk.jpg",
@@ -1098,7 +1098,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Restuarant-Sign13-600x380-3-1-rusi7vrbrt4gakwrhkm9pzlhhmbd9e6rzpjp0lw7ts.jpg",
-        "alt": "construction fencing in dubai"
+        "alt": "Restaurant Sign project 2 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Acrylic-Sign1-1-rusi87z88nl6hif0i7wf4eih7mn51gjade1097e3kw.jpg",
@@ -1154,7 +1154,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Acrylic-Sign13-600x380-1-2-rusi83a1aheqvglu9nva9xp68paayz0moqrkutl2g0.jpg",
-        "alt": "temporary construction fencing"
+        "alt": "Restaurant Sign project 16 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/Acrylic-Sign14-1-rusi83a1aheqvglu9nva9xp68paayz0moqrkutl2g0.jpg",
@@ -1516,7 +1516,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "type": "p",
-        "text": "Start a conversation with the team at Professional Neon and discover why we are the preferred contractors for some of the largest and most respected brands in the region. Call today on +97165 442282 or send us a message either through our contact form via email at info@professionalneon.ae and one of our representatives will be in touch with you as soon as possible."
+        "text": "Start a conversation with the team at Professional Neon and discover why we are the preferred contractors for some of the largest and most respected brands in the region. Call today on +971 6 544 2282 or send us a message either through our contact form via email at info@professionalneon.com and one of our representatives will be in touch with you as soon as possible."
       }
     ],
     "gallery": [
@@ -1697,47 +1697,47 @@ export const portfolioPages: PortfolioPage[] = [
     "gallery": [
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-10-rushuhk4dsscumd6pa6nova0qyc2ko0h5evltnr6hs.jpeg",
-        "alt": "Dubai construction fencing"
+        "alt": "PVC Fence project 1 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-11-rushugma6yr2j0ejurs14dik5kgpcywqta84cdsko0.jpeg",
-        "alt": "pvc fence supplier Abu Dhabi"
+        "alt": "PVC Fence project 2 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-1-rushup2twh2nfi29hdfo8tdpi1b0a8ubug3hnvg140.jpeg",
-        "alt": "pvc fence supplier in Dubai"
+        "alt": "PVC Fence project 3 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-2-rushuo4zpn1d3w3mmv11obm8wnfn2jqlibg06lhfa8.jpeg",
-        "alt": "pvc fence dubai"
+        "alt": "PVC Fence project 4 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-3-rushun75it02sa4zscmf3tusb9k9uumv66sipbitgg.jpeg",
-        "alt": "pvc fence supplier in uae"
+        "alt": "PVC Fence project 5 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-4-rushum9bbyysgo6cxu7sjc3bpvown5j4u25181k7mo.jpeg",
-        "alt": "pvc fence supplier in Dubai"
+        "alt": "PVC Fence project 6 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-5-rushulbh54xi527q3bt5yubv4htjfgfehxhjqrllsw.jpeg",
-        "alt": "Dubai construction fencing"
+        "alt": "PVC Fence project 7 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-6-rcgva2gud7f0i228k8wqxyebsje55bvx7zoquhjjxc.jpeg",
-        "alt": "pvc fence supplier Abu Dhabi"
+        "alt": "PVC Fence project 8 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-7-rushukdmyaw7tg938tejeckej3y67rbo5su29hmzz4.jpeg",
-        "alt": "pvc fence dubai"
+        "alt": "PVC Fence project 9 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-8-rushujfsrguxhuageazwtusxxq2t027xto6ks7oe5c.jpeg",
-        "alt": "pvc fence supplier in uae"
+        "alt": "PVC Fence project 10 by Professional Neon"
       },
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-9-rushuihykmtn68btjsla9d1hcc7fsd47hjj3axpsbk.jpeg",
-        "alt": "pvc fence supplier in Dubai"
+        "alt": "PVC Fence project 11 by Professional Neon"
       }
     ]
   },
@@ -1869,7 +1869,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "type": "p",
-        "text": "Start a conversation with our team today and find out why we are one of the most sought-after manufacturers of advertising in the region. Speak to our team directly on +97165 442282, or send us a message through our contact page or via email at info@professionalneon.ae and one of our staff members will be in touch."
+        "text": "Start a conversation with our team today and find out why we are one of the most sought-after manufacturers of advertising in the region. Speak to our team directly on +971 6 544 2282, or send us a message through our contact page or via email at info@professionalneon.com and one of our staff members will be in touch."
       }
     ],
     "gallery": [
@@ -2091,7 +2091,7 @@ export const portfolioPages: PortfolioPage[] = [
       },
       {
         "type": "p",
-        "text": "Make the right choice for your organisation and raise your profile with help from an experienced signage and promotional material company. Contact us today at our office on +97165 442282, or send us a message via our contact page or through email at info@localhost and we’ll get back to you as soon as possible."
+        "text": "Make the right choice for your organisation and raise your profile with help from an experienced signage and promotional material company. Contact us today at our office on +971 6 544 2282, or send us a message via our contact page or through email at info@professionalneon.com and we’ll get back to you as soon as possible."
       }
     ],
     "gallery": [

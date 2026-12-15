@@ -24,7 +24,7 @@ const mapLink = "https://www.google.com/maps?ll=25.34488,55.619277&z=10&t=m&hl=e
 
 const cards = [
   { title: "Office Location", icon: "pin", text: contact.address, href: mapLink, external: true },
-  { title: "Give us a Call", icon: "phone", text: "+97165442282", href: contact.phones.landline.href },
+  { title: "Give us a Call", icon: "phone", text: contact.phones.landline.display, href: contact.phones.landline.href },
   { title: "Send Us A Message", icon: "mail", text: contact.email, href: `mailto:${contact.email}` },
 ];
 

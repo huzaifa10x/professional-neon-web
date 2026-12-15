@@ -31,6 +31,7 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
   const path = `/portfolio/${page.slug}/`;
   const crumbs = [
     { name: "Home", path: "/" },
+    { name: "Portfolios", path: "/portfolios/" },
     { name: page.name, path },
   ];
   const seo = portfolioSeo[page.slug];

@@ -1,38 +1,105 @@
-import { contact, SITE_NAME, SITE_URL, socials } from "@/lib/site";
+import { contact, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const organizationDescription =
-  "Advertising is about communication to persuade and to draw the attention of your targeted customers/clients to the products and services offered by your company. Through advertising , the company creates awareness and information necessary for the people to decide whether they will buy or avail of the products and services they needed. Different kinds of advertising tools have been used all over the world. It is very important to choose the best tools that suite to your company in order to reach your intended customers/clients.";
+  "Professional Neon is a signage, hoarding and event production company in Sharjah, UAE. Since 2006 we have designed, manufactured and installed signs, construction fencing, exhibition stands and event backdrops across Dubai, Sharjah and Abu Dhabi.";
 
-/** The business itself, as described in the live site's structured data. */
+/** The page language, shared by <html lang> and the schema's inLanguage. */
+export const LANGUAGE = "en-AE";
+
+/** Profiles listed in the SEO team's schema (Instagram uses the URL they supplied). */
+const sameAs = [
+  "https://www.facebook.com/professionalneon",
+  "https://www.instagram.com/proneon.adv?igsh=Mmg5ZXVwOXV5czVl&utm_source=qr",
+  "https://ae.linkedin.com/company/professional-neon-advertising/",
+  "https://www.youtube.com/@ProfessionalNeonAdvertising",
+];
+
+const logo = {
+  "@type": "ImageObject",
+  "@id": `${SITE_URL}/#organizationLogo`,
+  url: `${SITE_URL}/images/logo.png`,
+};
+
+const areaServed = [
+  { "@type": "City", name: "Dubai" },
+  { "@type": "City", name: "Sharjah" },
+  { "@type": "City", name: "Abu Dhabi" },
+  { "@type": "Country", name: "United Arab Emirates" },
+];
+
+/** The company, as specified by the SEO team. */
 export const organizationNode = {
-  "@type": ["Organization", "LocalBusiness"],
+  "@type": "Organization",
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
-  description: organizationDescription,
   url: `${SITE_URL}/`,
-  email: "info@professionalneon.ae",
+  description: organizationDescription,
+  email: contact.email,
   telephone: "+97165442282",
-  numberOfEmployees: { "@type": "QuantitativeValue", minValue: 1, maxValue: 15 },
-  logo: { "@type": "ImageObject", url: `${SITE_URL}/images/logo.png`, "@id": `${SITE_URL}/#organizationLogo` },
-  image: { "@id": `${SITE_URL}/#organizationLogo` },
+  logo,
+  image: { "@id": logo["@id"] },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+97165442282",
+    contactType: "customer service",
+    areaServed: "AE",
+    availableLanguage: "en",
+  },
+  sameAs,
+};
+
+/** The premises in Sharjah, as specified by the SEO team. */
+export const localBusinessNode = {
+  "@type": "LocalBusiness",
+  "@id": `${SITE_URL}/#localbusiness`,
+  name: SITE_NAME,
+  image: logo.url,
+  url: `${SITE_URL}/`,
+  description: organizationDescription,
+  email: contact.email,
+  telephone: "+97165442282",
   address: {
     "@type": "PostalAddress",
-    streetAddress: "Emirates Industrial City - Alsajaa Industrial",
+    streetAddress: "Al Sajaa - Emirates Industrial City",
     addressLocality: "Sharjah",
     addressCountry: "AE",
   },
   hasMap: contact.mapsUrl,
-  sameAs: socials.map((s) => s.href),
+  openingHoursSpecification: [
+    {
+      "@type": "OpeningHoursSpecification",
+      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      opens: "08:00",
+      closes: "18:00",
+    },
+  ],
+  areaServed,
+  parentOrganization: { "@id": `${SITE_URL}/#organization` },
+  sameAs,
 };
 
 export const websiteNode = {
   "@type": "WebSite",
   "@id": `${SITE_URL}/#website`,
-  url: `${SITE_URL}/`,
   name: SITE_NAME,
-  inLanguage: "en-AU",
+  url: `${SITE_URL}/`,
+  inLanguage: LANGUAGE,
   publisher: { "@id": `${SITE_URL}/#organization` },
 };
+
+/** A Service node for a landing page, provided by the local business. */
+export function serviceNode({ path, name, description }: { path: string; name: string; description: string }) {
+  return {
+    "@type": "Service",
+    "@id": `${SITE_URL}${path}#service`,
+    name,
+    serviceType: name,
+    description,
+    url: `${SITE_URL}${path}`,
+    provider: { "@id": `${SITE_URL}/#localbusiness` },
+    areaServed,
+  };
+}
 
 export type Crumb = { name: string; path: string };
 
@@ -67,13 +134,14 @@ export function pageGraph({
         })),
       },
       organizationNode,
+      localBusinessNode,
       {
         "@type": type,
         "@id": `${url}#webpage`,
         url,
         name: title,
         description,
-        inLanguage: "en-AU",
+        inLanguage: LANGUAGE,
         isPartOf: { "@id": `${SITE_URL}/#website` },
         breadcrumb: { "@id": `${url}#breadcrumblist` },
       },

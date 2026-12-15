@@ -3,13 +3,13 @@ export default {
   "routes": [
     {
       "path": "/",
-      "hash": "7c11dc0ef843d6c1d238e6f471372da6b37929e4",
-      "lastmod": "2026-12-09T10:15:20.000Z"
+      "hash": "28e6627cb0b1a06057e0c646ddfc04fb6d1b7cc0",
+      "lastmod": "2026-12-15T13:45:58.199Z"
     },
     {
       "path": "/about-us/",
-      "hash": "b4212965461526f6c14e3e7281d6cb7abb07af7d",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "2fc63a16ecdb49994243314171ff3968d0420d36",
+      "lastmod": "2026-12-15T13:43:06.731Z"
     },
     {
       "path": "/construction-fencing-dubai/",
@@ -18,8 +18,8 @@ export default {
     },
     {
       "path": "/contact-us/",
-      "hash": "a7ac55021f03e2ba962cf72656eb5232785da3fa",
-      "lastmod": "2026-12-10T06:02:32.000Z"
+      "hash": "f0b9f28ef3b93f91d2ec3d7d25bd18df36a44300",
+      "lastmod": "2026-12-15T13:45:58.199Z"
     },
     {
       "path": "/exhibition-stands-dubai/",
@@ -28,8 +28,8 @@ export default {
     },
     {
       "path": "/our-clients/",
-      "hash": "3ce1e32fdf1045ff7d684cf60fbcf4ace4142f89",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "dfea8057766c983010c7514730f9fd91ea77b64f",
+      "lastmod": "2026-12-15T13:41:06.666Z"
     },
     {
       "path": "/outdoor-signage-dubai/",
@@ -38,13 +38,13 @@ export default {
     },
     {
       "path": "/portfolios/",
-      "hash": "7b0ae21f85514b4aab45c7c51d45953b89f687be",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "e3453d0d379aeda86a93141ed4144a3872dc0e2e",
+      "lastmod": "2026-12-15T13:43:06.731Z"
     },
     {
       "path": "/portfolios/video/",
-      "hash": "498e3ba5b548258a3254f49e0443da757145f7db",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "228c812199f0c48f596e73394b3e6fd0fe721fd4",
+      "lastmod": "2026-12-15T13:41:06.666Z"
     },
     {
       "path": "/products/",
@@ -54,11 +54,6 @@ export default {
     {
       "path": "/pvc-fencing-dubai/",
       "hash": "c9b8bcd958dd64127e39539067c869d208914d79",
-      "lastmod": "2026-12-08T14:09:39.000Z"
-    },
-    {
-      "path": "/signage-company-in-dubai/",
-      "hash": "c0d8170fbf6024d0bf50e36d80a6bcf60972245e",
       "lastmod": "2026-12-08T14:09:39.000Z"
     },
     {

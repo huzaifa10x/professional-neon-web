@@ -16,6 +16,7 @@ export const metadata = pageMetadata({ path, title, description });
 
 const crumbs = [
   { name: "Home", path: "/" },
+  { name: "Portfolios", path: "/portfolios/" },
   { name: "Video", path },
 ];
 
