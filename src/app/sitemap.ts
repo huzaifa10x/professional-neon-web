@@ -3,7 +3,7 @@ import { landingPages } from "@/content/landing";
 import { portfolioPages } from "@/content/portfolio";
 import { SITE_URL } from "@/lib/site";
 
-/** Every indexable page. /signage-company-in-dubai/ is left out: its canonical is the homepage. */
+/** Every indexable page. */
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     { url: `${SITE_URL}/`, changeFrequency: "weekly", priority: 1 },

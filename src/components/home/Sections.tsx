@@ -190,7 +190,7 @@ export function SignageSolutions() {
         <h2 className="heading-2 !text-[28px] md:!text-[38px]">Our Signage Solutions</h2>
         <p className={`mt-5 ${bodyText}`}>
           As one of the{" "}
-          <Link href="/signage-company-in-dubai/" className="prose-link">
+          <Link href="/signage/" className="prose-link">
             top signage suppliers Dubai
           </Link>
           , we have an extensive array of signage and branding services for businesses with various needs. Every project is produced
