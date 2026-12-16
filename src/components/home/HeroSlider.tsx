@@ -349,7 +349,7 @@ export function HeroSlider() {
         aria-live="off"
       >
         {strip.style === "venues" ? (
-          <div className="flex h-[160px] items-center justify-center overflow-hidden border-y border-brand/40 bg-[#fdf7e1] px-[4.5vw] py-3 sm:h-[140px] lg:h-[148px] xl:h-[112px]">
+          <div className="flex h-[112px] items-center justify-center overflow-hidden border-y border-brand/40 bg-[#fdf7e1] px-[4.5vw] py-2 sm:h-[100px] lg:h-[80px] xl:h-[68px]">
             <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 lg:gap-x-10">
               <p className="w-full text-center font-heading text-xs font-bold uppercase tracking-[0.06em] text-ink lg:w-auto lg:text-sm">
                 {strip.caption}
@@ -374,13 +374,13 @@ export function HeroSlider() {
             </div>
           </div>
         ) : (
-          <div className="flex h-[160px] flex-col items-center justify-center gap-3 overflow-hidden px-[4.5vw] py-4 sm:h-[140px] lg:h-[148px] xl:h-[112px] lg:gap-3.5">
-            <p className="text-center text-[10px] font-semibold uppercase tracking-[0.08em] text-muted sm:text-[11px] lg:text-xs">
+          <div className="flex h-[112px] flex-col items-center justify-center gap-2 overflow-hidden px-[4.5vw] py-2 sm:h-[100px] lg:h-[80px] xl:h-[68px] xl:flex-row xl:gap-8">
+            <p className="text-center text-[10px] font-semibold uppercase tracking-[0.08em] text-muted sm:text-[11px] lg:text-xs xl:shrink-0 xl:whitespace-nowrap">
               {strip.caption}
             </p>
-            <ul className="flex max-w-[1240px] flex-wrap items-center justify-center gap-x-4 gap-y-3 lg:gap-x-10">
+            <ul className="flex max-w-[1240px] flex-wrap items-center justify-center gap-x-4 gap-y-1.5 lg:flex-nowrap lg:gap-x-8">
               {strip.logos.map((key) => (
-                <li key={key} className="flex h-7 w-[72px] items-center justify-center sm:w-[96px] lg:h-10 lg:w-[124px] 2xl:w-[132px]">
+                <li key={key} className="flex h-6 w-[64px] items-center justify-center sm:w-[84px] lg:h-8 lg:w-[104px] 2xl:w-[120px]">
                   <Image
                     src={`/images/hero/logos/${key}.webp`}
                     alt={clientLogos[key].name}
