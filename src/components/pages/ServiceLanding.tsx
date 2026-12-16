@@ -9,6 +9,8 @@ import { plainText, RichText } from "@/components/pages/RichText";
 import { about } from "@/content/home";
 import { type HeadingTag, type LandingPage, specialties, whyPoints } from "@/content/landing";
 import { SITE_URL } from "@/lib/site";
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
+import { breadcrumbTrail } from "@/lib/breadcrumbs";
 import { pageGraph, serviceNode } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -74,10 +76,7 @@ const SERVICE_NAMES: Record<string, string> = {
 };
 
 export function ServiceLanding({ page }: { page: LandingPage }) {
-  const crumbs = [
-    { name: "Home", path: "/" },
-    { name: page.crumb, path: page.path },
-  ];
+  const crumbs = breadcrumbTrail(page.path, page.crumb);
   const faqNode = page.faqs && {
     "@type": "FAQPage",
     "@id": `${SITE_URL}${page.path}#faq`,
@@ -92,13 +91,13 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
           path: page.path,
           title: page.title,
           description: page.description,
-          crumbs,
           extra: [
             serviceNode({ path: page.path, name: SERVICE_NAMES[page.path] ?? page.crumb, description: page.description }),
             ...(faqNode ? [faqNode] : []),
           ],
         })}
       />
+      <BreadcrumbSchema path={page.path} title={page.crumb} />
       <PageBanner image={page.bannerImage} title={page.banner} titleAs={page.bannerAs} crumbs={crumbs} overlay />
 
       {/* Intro + video */}

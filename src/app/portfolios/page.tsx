@@ -4,6 +4,8 @@ import { JsonLd } from "@/components/JsonLd";
 import { PageBanner } from "@/components/pages/PageBanner";
 import { getPortfolioPage } from "@/content/portfolio";
 import { SITE_URL } from "@/lib/site";
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
+import { breadcrumbTrail } from "@/lib/breadcrumbs";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -15,10 +17,7 @@ const description =
 
 export const metadata = pageMetadata({ path, title, description });
 
-const crumbs = [
-  { name: "Home", path: "/" },
-  { name: "Portfolios", path },
-];
+const crumbs = breadcrumbTrail(path);
 
 /** Same order as the live portfolio grid. */
 const order = [
@@ -57,7 +56,6 @@ export default function PortfoliosPage() {
           path,
           title,
           description,
-          crumbs,
           type: "CollectionPage",
           extra: [
             {
@@ -73,6 +71,7 @@ export default function PortfoliosPage() {
           ],
         })}
       />
+      <BreadcrumbSchema path={path} />
       {/* The live page has no h1, so the banner title is the h1 here. */}
       <PageBanner image="/images/pages/portfolio-banner.webp" title="Portfolios" titleAs="h1" crumbs={crumbs} />
 

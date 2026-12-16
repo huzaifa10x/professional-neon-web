@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import type { Crumb } from "@/lib/schema";
+import type { Crumb } from "@/lib/breadcrumbs";
 
 /** Dark banner at the top of inner pages: eyebrow, title and breadcrumb over a full-width image. */
 export function PageBanner({

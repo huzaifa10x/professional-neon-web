@@ -2,15 +2,14 @@ import Image from "next/image";
 import { JsonLd } from "@/components/JsonLd";
 import { PageBanner } from "@/components/pages/PageBanner";
 import { productsPage as page } from "@/content/products";
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
+import { breadcrumbTrail } from "@/lib/breadcrumbs";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({ path: page.path, title: page.title, description: page.description });
 
-const crumbs = [
-  { name: "Home", path: "/" },
-  { name: "Products", path: page.path },
-];
+const crumbs = breadcrumbTrail(page.path);
 
 const itemText = "text-[14.5px] leading-[1.7] text-muted md:text-[15px]";
 
@@ -40,7 +39,8 @@ function TwoColumnList({ items, icon }: { items: string[]; icon: "chevron" | "ch
 export default function ProductsPage() {
   return (
     <>
-      <JsonLd data={pageGraph({ path: page.path, title: page.title, description: page.description, crumbs })} />
+      <JsonLd data={pageGraph({ path: page.path, title: page.title, description: page.description })} />
+      <BreadcrumbSchema path={page.path} />
       {/* The live page has no h1, so the banner title is the h1 here. */}
       <PageBanner image="/images/pages/portfolio-banner.webp" title="Products" titleAs="h1" crumbs={crumbs} />
 

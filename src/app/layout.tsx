@@ -4,7 +4,8 @@ import { TopBar } from "@/components/layout/Bars";
 import { Header } from "@/components/layout/Header";
 import { Footer, WhatsAppButton } from "@/components/layout/Footer";
 import { GoogleTagManager, GoogleTagManagerNoScript } from "@/components/layout/Analytics";
-import { LANGUAGE } from "@/lib/schema";
+import { JsonLd } from "@/components/JsonLd";
+import { LANGUAGE, siteGraph } from "@/lib/schema";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import "./globals.css";
 
@@ -49,6 +50,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html lang={LANGUAGE} className={`${manrope.variable} ${archivo.variable}`}>
       <body>
         <GoogleTagManagerNoScript />
+        <JsonLd data={siteGraph} />
         <a
           href="#content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:bg-brand focus:px-4 focus:py-2 focus:font-bold"

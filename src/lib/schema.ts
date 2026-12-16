@@ -31,7 +31,8 @@ const areaServed = [
 export const organizationNode = {
   "@type": "Organization",
   "@id": `${SITE_URL}/#organization`,
-  name: SITE_NAME,
+  name: "Professional Neon Advertising",
+  alternateName: SITE_NAME,
   url: `${SITE_URL}/`,
   description: organizationDescription,
   email: contact.email,
@@ -44,6 +45,12 @@ export const organizationNode = {
     contactType: "customer service",
     areaServed: "AE",
     availableLanguage: "en",
+  },
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "Al Sajaa - Emirates Industrial City",
+    addressLocality: "Sharjah",
+    addressCountry: "AE",
   },
   sameAs,
 };
@@ -102,21 +109,27 @@ export function serviceNode({ path, name, description }: { path: string; name: s
   };
 }
 
-export type Crumb = { name: string; path: string };
+/** Site-wide structured data, rendered once in the root layout. */
+export const siteGraph = {
+  "@context": "https://schema.org",
+  "@graph": [organizationNode, localBusinessNode, websiteNode],
+};
 
-/** Structured data for an inner page: breadcrumb, web page, organisation and website. */
+/**
+ * Structured data for one page: its WebPage node plus any extras (Service, FAQ, ...).
+ * The organisation, business and website come from the layout (siteGraph), and the
+ * breadcrumb from <BreadcrumbSchema>, which this node points at by @id.
+ */
 export function pageGraph({
   path,
   title,
   description,
-  crumbs,
   type = "WebPage",
   extra = [],
 }: {
   path: string;
   title: string;
   description: string;
-  crumbs: Crumb[];
   type?: string;
   extra?: object[];
 }) {
@@ -125,18 +138,6 @@ export function pageGraph({
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "BreadcrumbList",
-        "@id": `${url}#breadcrumblist`,
-        itemListElement: crumbs.map((c, i) => ({
-          "@type": "ListItem",
-          position: i + 1,
-          name: c.name,
-          item: `${SITE_URL}${c.path}`,
-        })),
-      },
-      organizationNode,
-      localBusinessNode,
-      {
         "@type": type,
         "@id": `${url}#webpage`,
         url,
@@ -144,9 +145,9 @@ export function pageGraph({
         description,
         inLanguage: LANGUAGE,
         isPartOf: { "@id": `${SITE_URL}/#website` },
+        about: { "@id": `${SITE_URL}/#organization` },
         breadcrumb: { "@id": `${url}#breadcrumblist` },
       },
-      websiteNode,
       ...extra,
     ],
   };

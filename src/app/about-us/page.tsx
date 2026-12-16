@@ -4,15 +4,14 @@ import { ConsultationCard } from "@/components/home/Sections";
 import { Eyebrow, PageBanner } from "@/components/pages/PageBanner";
 import { StatsBand } from "@/components/pages/StatsBand";
 import { aboutPage as page } from "@/content/about";
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
+import { breadcrumbTrail } from "@/lib/breadcrumbs";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({ path: page.path, title: page.title, description: page.description });
 
-const crumbs = [
-  { name: "Home", path: "/" },
-  { name: "About us", path: page.path },
-];
+const crumbs = breadcrumbTrail(page.path);
 
 const body = "text-[15px] leading-[1.75] text-muted md:text-[16px]";
 
@@ -20,8 +19,9 @@ export default function AboutPage() {
   return (
     <>
       <JsonLd
-        data={pageGraph({ path: page.path, title: page.title, description: page.description, crumbs, type: "AboutPage" })}
+        data={pageGraph({ path: page.path, title: page.title, description: page.description, type: "AboutPage" })}
       />
+      <BreadcrumbSchema path={page.path} />
       <PageBanner image="/images/pages/about-banner.webp" title="About Us" titleAs="p" crumbs={crumbs} />
 
       {/* About the company + downloads */}

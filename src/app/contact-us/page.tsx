@@ -4,6 +4,8 @@ import { JsonLd } from "@/components/JsonLd";
 import { InquiryForm } from "@/components/forms/InquiryForm";
 import { Eyebrow } from "@/components/pages/PageBanner";
 import { contact } from "@/lib/site";
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
+import { breadcrumbTrail } from "@/lib/breadcrumbs";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -14,10 +16,7 @@ const description =
 
 export const metadata = pageMetadata({ path, title, description });
 
-const crumbs = [
-  { name: "Home", path: "/" },
-  { name: "Contact Us", path },
-];
+const crumbs = breadcrumbTrail(path);
 
 /** Live page's Google Maps link for the office pin. */
 const mapLink = "https://www.google.com/maps?ll=25.34488,55.619277&z=10&t=m&hl=en-GB&gl=US&mapclient=embed&cid=7123751669701349842";
@@ -31,7 +30,8 @@ const cards = [
 export default function ContactPage() {
   return (
     <>
-      <JsonLd data={pageGraph({ path, title, description, crumbs, type: "ContactPage" })} />
+      <JsonLd data={pageGraph({ path, title, description, type: "ContactPage" })} />
+      <BreadcrumbSchema path={path} />
 
       {/* Banner with the three contact cards sitting on its curved edge */}
       <section className="relative isolate">

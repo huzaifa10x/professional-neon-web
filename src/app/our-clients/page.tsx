@@ -1,6 +1,8 @@
 import Image from "next/image";
 import { JsonLd } from "@/components/JsonLd";
 import { PageBanner } from "@/components/pages/PageBanner";
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
+import { breadcrumbTrail } from "@/lib/breadcrumbs";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -11,10 +13,7 @@ const description =
 
 export const metadata = pageMetadata({ path, title, description });
 
-const crumbs = [
-  { name: "Home", path: "/" },
-  { name: "Our Clients", path },
-];
+const crumbs = breadcrumbTrail(path);
 
 /** Client logos in public/images/our-clients, in the same order as the live page. */
 const logos = [
@@ -78,7 +77,8 @@ const logos = [
 export default function OurClientsPage() {
   return (
     <>
-      <JsonLd data={pageGraph({ path, title, description, crumbs })} />
+      <JsonLd data={pageGraph({ path, title, description })} />
+      <BreadcrumbSchema path={path} />
       {/* The live page has no h1, so the banner title is the h1 here. */}
       <PageBanner image="/images/pages/about-banner.webp" title="Our Clients" titleAs="h1" crumbs={crumbs} />
 

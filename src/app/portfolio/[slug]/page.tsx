@@ -7,6 +7,8 @@ import { PortfolioGallery } from "@/components/pages/PortfolioGallery";
 import { RelatedWork } from "@/components/pages/RelatedWork";
 import { getPortfolioPage, portfolioPages } from "@/content/portfolio";
 import { portfolioSeo } from "@/content/portfolio-seo";
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
+import { breadcrumbTrail } from "@/lib/breadcrumbs";
 import { pageGraph } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
@@ -29,11 +31,7 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
   if (!page) notFound();
 
   const path = `/portfolio/${page.slug}/`;
-  const crumbs = [
-    { name: "Home", path: "/" },
-    { name: "Portfolios", path: "/portfolios/" },
-    { name: page.name, path },
-  ];
+  const crumbs = breadcrumbTrail(path, page.name);
   const seo = portfolioSeo[page.slug];
   const images = page.gallery.map((g) => ({ src: g.src, alt: g.alt }));
 
@@ -44,10 +42,10 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
           path,
           title: seo.title,
           description: seo.description,
-          crumbs,
           type: "CollectionPage",
         })}
       />
+      <BreadcrumbSchema path={path} title={page.name} />
       <PageBanner image="/images/pages/portfolio-banner.webp" eyebrow="Portfolio" title={seo.h1} titleAs="h1" crumbs={crumbs} />
 
       <div className="relative isolate overflow-hidden">

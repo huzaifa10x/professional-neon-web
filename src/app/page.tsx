@@ -13,7 +13,8 @@ import {
 import { JsonLd } from "@/components/JsonLd";
 import { faqPlainText, faqs } from "@/content/home";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
-import { LANGUAGE, localBusinessNode, organizationNode, websiteNode } from "@/lib/schema";
+import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
+import { LANGUAGE } from "@/lib/schema";
 
 const title = "Signage Company in Sharjah & Dubai | Professional Neon";
 const description =
@@ -41,17 +42,10 @@ export const metadata: Metadata = {
   },
 };
 
-/** Structured data carried over from the live homepage (Organization, LocalBusiness, WebSite, WebPage, Breadcrumb, FAQ). */
+/** Homepage structured data: WebPage and FAQ. Organization, LocalBusiness and WebSite come from the layout; the breadcrumb from <BreadcrumbSchema>. */
 const graph = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": "BreadcrumbList",
-      "@id": `${SITE_URL}/#breadcrumblist`,
-      itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${SITE_URL}/` }],
-    },
-    organizationNode,
-    localBusinessNode,
     {
       "@type": "WebPage",
       "@id": `${SITE_URL}/#webpage`,
@@ -60,11 +54,11 @@ const graph = {
       description,
       inLanguage: LANGUAGE,
       isPartOf: { "@id": `${SITE_URL}/#website` },
+      about: { "@id": `${SITE_URL}/#organization` },
       breadcrumb: { "@id": `${SITE_URL}/#breadcrumblist` },
       image: { "@type": "ImageObject", url: `${SITE_URL}${ogImage.url}`, "@id": `${SITE_URL}/#mainImage`, width: 1200, height: 630 },
       primaryImageOfPage: { "@id": `${SITE_URL}/#mainImage` },
     },
-    websiteNode,
     {
       "@type": "FAQPage",
       "@id": `${SITE_URL}/#faq`,
@@ -84,6 +78,7 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={graph} />
+      <BreadcrumbSchema path="/" />
       <HeroSlider />
       <OurServices />
       <AboutSection />
