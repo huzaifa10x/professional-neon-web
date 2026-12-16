@@ -75,11 +75,11 @@ const exhibition: HeroTheme = {
   tagline: ["Award-Winning 3D Design", "In-House Fabrication", "Turnkey Installation"],
   statsStyle: "figures",
   stats: [
-    { value: "15+", label: "Years Experience", icon: "ex-award" },
-    { value: "500+", label: "Stands Delivered", icon: "ex-people" },
+    { value: "20+", label: "Years Experience", icon: "ex-award" },
+    { value: "1000+", label: "Stands Delivered", icon: "ex-people" },
     { value: "100%", label: "In-House Production", icon: "ex-tools" },
   ],
-  cta: { label: "Get Your Free 3D Design", href: "/contact-us/" },
+  cta: { label: "Get Your Quote Now", href: "/contact-us/" },
   secondaryCta: { label: "View Our Portfolio", href: "/exhibition-stands-dubai/" },
   featuresStyle: "cards",
   features: [

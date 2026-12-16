@@ -50,9 +50,9 @@ const TONES = {
 } as const;
 type Tone = (typeof TONES)[keyof typeof TONES];
 
-/** Solid to just past the copy's right edge (--edge), then fading into the photo. */
+/** Solid to just past the copy's right edge (--edge), then a short fade, so it stops before the photo's subject. */
 const fade = (rgb: string) =>
-  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--edge) + 1%), rgba(${rgb},0.85) calc(var(--edge) + 5%), rgba(${rgb},0) calc(var(--edge) + 16%))`;
+  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--edge) + 1%), rgba(${rgb},0.85) calc(var(--edge) + 4%), rgba(${rgb},0) calc(var(--edge) + 10%))`;
 
 /** "static" = first slide on page load: shown at once so it never delays the first paint. */
 type CopyState = "static" | "visible" | "leaving" | "hidden";
@@ -143,7 +143,7 @@ export function HeroSlider() {
       <section
         aria-roledescription="carousel"
         aria-label="Featured work"
-        className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink lg:aspect-auto lg:h-[clamp(500px,34vw,680px)]"
+        className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink lg:aspect-auto lg:h-[max(500px,calc(100vw/3))]"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
@@ -175,7 +175,7 @@ export function HeroSlider() {
                   preload={idx === 0}
                   loading={idx === 0 ? "eager" : "lazy"}
                   fetchPriority={idx === 0 ? "high" : "low"}
-                  className="object-cover object-left lg:object-[22%_50%]"
+                  className="object-cover object-left lg:object-right"
                 />
                 {/* Fade behind the copy (white or dark), so text never sits on the photo. --edge is the copy's right edge. */}
                 <div
