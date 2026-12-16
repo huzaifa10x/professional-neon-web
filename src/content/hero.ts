@@ -160,7 +160,7 @@ const hoarding: HeroTheme = {
   statsStyle: "details",
   stats: [
     { value: "100% In-House Fabrication", label: "Sharjah Facility", icon: "fh-tools" },
-    { value: "Municipality & Safety Compliant", label: "Dubai, Abu Dhabi, Sharjah approved", icon: "fh-shield" },
+    { value: "Municipality Approved", label: "Dubai, Abu Dhabi, Sharjah approved", icon: "fh-shield" },
     { value: "Rapid UAE Mobilization", label: "Fast site delivery", icon: "fh-stopwatch" },
   ],
   cta: { label: "Get a Hoarding Quote", href: "/contact-us/" },
