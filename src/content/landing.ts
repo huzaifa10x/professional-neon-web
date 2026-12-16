@@ -35,7 +35,7 @@ export type LandingPage = {
 export const specialties = [
   {
     "title": "Hoarding & Fencing",
-    "href": "/portfolio/fenching-hoardings/",
+    "href": "/portfolio/fencing-hoardings/",
     "image": "/wp-content/uploads/2022/11/26FH.jpg"
   },
   {

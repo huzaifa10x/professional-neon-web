@@ -38,7 +38,7 @@ npm run build && npm start   # production build
 | Variable | What it is |
 | --- | --- |
 | `NEXT_PUBLIC_GTM_ID` | GTM container. Defaults to `GTM-T9P9W9Z9`, the one the WordPress site uses; set it empty to turn GTM off. It never loads on `*.vercel.app`. |
-| `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Search Console HTML-tag token (only needed if the property isn't verified by DNS or GTM). |
+| `NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION` | Search Console HTML-tag token. Defaults to the site's current token (set in `src/app/layout.tsx`). |
 
 ## Hero slider
 
@@ -48,7 +48,7 @@ On a slide change the current text fades out, the background cross-fades (with a
 
 Every form on the site is the one `InquiryForm` component (`src/components/forms/InquiryForm.tsx`), so they all share the same validation, CAPTCHA and submission. Field rules and the API call are in `src/lib/inquiry.ts`.
 
-Messages are posted from the browser to the WordPress endpoint `https://professionalneon.ae/wp-json/ccf/v1/submit` as JSON: `{ name, email, phone, service: "", message }`.
+Messages are posted from the browser to the WordPress endpoint `https://api.professionalneon.ae/wp-json/ccf/v1/submit` (WordPress moves to the `api.` subdomain when the main domain points here) as JSON: `{ name, email, phone, service: "", message }`.
 
 Use it anywhere with `<InquiryForm />`. Optional props: `variant` (`"default"` card style with icons, `"compact"`, or `"dark"` for dark sections), `title`, `submitLabel` and `className`.
 

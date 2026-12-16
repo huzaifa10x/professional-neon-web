@@ -89,6 +89,9 @@ const nextConfig: NextConfig = {
       moved("/wp-content/uploads/2022/11/Events-Profile.pdf", "/wp-content/uploads/2022/11/EVENT-Profile-updated.pdf"),
       moved("/wp-content/uploads/2022/11/Fence-Profile.pdf", "/wp-content/uploads/2022/11/FENCE-Profile-updated.pdf"),
       moved("/wp-content/uploads/2022/11/Signage-Profile-Signage-Profile.pdf", "/wp-content/uploads/2022/11/Signage-Profile-updated.pdf"),
+      // Portfolio slugs whose WordPress spelling was wrong (and their attachment pages), in one hop.
+      moved("/portfolio/fenching-hoardings/:attachment*", "/portfolio/fencing-hoardings/"),
+      moved("/portfolio/exhibtion-stands-dubai/:attachment*", "/portfolio/exhibition-stands-dubai/"),
       // Media attachment pages: /portfolio/<gallery>/<file>/ -> the gallery, /<section>/<file>/ -> the section
       moved("/portfolio/:slug/:attachment/", "/portfolio/:slug/"),
       ...ATTACHMENT_PARENTS.map((p) => moved(`/${p}/:attachment/`, p === "homepage" ? "/" : `/${p}/`)),

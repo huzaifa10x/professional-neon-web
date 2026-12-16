@@ -24,7 +24,7 @@ const crumbs = [
 const order = [
   "pvc-fence",
   "audio-visual",
-  "fenching-hoardings",
+  "fencing-hoardings",
   "fencing",
   "restaurant-sign",
   "reception-sign",
@@ -38,7 +38,7 @@ const order = [
   "construction-sign",
   "3d-letters",
   "external-signage",
-  "exhibtion-stands-dubai",
+  "exhibition-stands-dubai",
   "3d-mockup",
   "event-backdrop",
 ];

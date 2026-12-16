@@ -136,7 +136,7 @@ const fencing: HeroTheme = {
     { value: "Rapid Site Mobilisation", label: "Across All UAE Emirates", icon: "fh-stopwatch" },
   ],
   cta: { label: "Request a Fencing Quote", href: "/contact-us/" },
-  secondaryCta: { label: "View Hoarding Projects", href: "/portfolio/fenching-hoardings/" },
+  secondaryCta: { label: "View Hoarding Projects", href: "/portfolio/fencing-hoardings/" },
   featuresStyle: "cards",
   features: [
     { label: "Site Hoardings", icon: "fh-site-hoarding" },
@@ -164,7 +164,7 @@ const hoarding: HeroTheme = {
     { value: "Rapid UAE Mobilization", label: "Fast site delivery", icon: "fh-stopwatch" },
   ],
   cta: { label: "Get a Hoarding Quote", href: "/contact-us/" },
-  secondaryCta: { label: "View Hoarding Portfolio", href: "/portfolio/fenching-hoardings/" },
+  secondaryCta: { label: "View Hoarding Portfolio", href: "/portfolio/fencing-hoardings/" },
   featuresStyle: "cards",
   features: [
     { label: "Site Hoardings", icon: "fh-site-hoarding" },

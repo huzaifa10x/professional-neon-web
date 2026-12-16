@@ -34,10 +34,10 @@ export const metadata: Metadata = {
     googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1, "max-video-preview": -1 },
   },
   formatDetection: { telephone: false },
-  // Google Search Console HTML-tag verification: set the token from Search Console here.
-  verification: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
-    ? { google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION }
-    : undefined,
+  // Google Search Console HTML-tag verification (NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION overrides it).
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || "jneK5lAgLOYG9PXpEthpOmuTzE16feAS77-rD4TAeSQ",
+  },
 };
 
 export const viewport: Viewport = {

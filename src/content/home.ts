@@ -57,7 +57,7 @@ export const homeServices = [
     text: "High-impact Branding solutions combining site protection with powerful brand visibility.",
     image: "/images/home/services/hoarding.webp",
     icon: "fence",
-    href: "/portfolio/fenching-hoardings/",
+    href: "/portfolio/fencing-hoardings/",
   },
   {
     title: "Event Production",
@@ -164,7 +164,7 @@ export const faqs = [
 export const projects = [
   { title: "Events & Exhibition", href: "/exhibition-stands-dubai/", image: "/images/projects/events-exhibition.webp", alt: "Events and exhibition stands by Professional Neon" },
   { title: "Outdoor & Indoor Signage", href: "/portfolio/external-signage/", image: "/images/projects/outdoor-indoor-signage.webp", alt: "Outdoor building signage installed by Professional Neon" },
-  { title: "Hoarding & Fencing", href: "/portfolio/fenching-hoardings/", image: "/images/projects/hoarding-fencing.webp", alt: "Printed hoarding and fencing project in the UAE" },
+  { title: "Hoarding & Fencing", href: "/portfolio/fencing-hoardings/", image: "/images/projects/hoarding-fencing.webp", alt: "Printed hoarding and fencing project in the UAE" },
 ];
 
 /** Google reviews as shown on the live homepage. */

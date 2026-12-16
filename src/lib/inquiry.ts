@@ -47,7 +47,7 @@ export function trimmed(values: InquiryValues): InquiryValues {
 export async function submitInquiry(values: InquiryValues): Promise<{ message?: string }> {
   const { name, email, phone, message } = trimmed(values);
 
-  const response = await fetch("https://professionalneon.ae/wp-json/ccf/v1/submit", {
+  const response = await fetch("https://api.professionalneon.ae/wp-json/ccf/v1/submit", {
     method: "POST",
     headers: {
       "Content-Type": "application/json",

@@ -1484,7 +1484,7 @@ export const portfolioPages: PortfolioPage[] = [
     ]
   },
   {
-    "slug": "fenching-hoardings",
+    "slug": "fencing-hoardings",
     "name": "Fencing Hoardings",
     "group": "More",
     "title": "FENCHING HOARDINGS - Professional Neon",
@@ -2059,7 +2059,7 @@ export const portfolioPages: PortfolioPage[] = [
     ]
   },
   {
-    "slug": "exhibtion-stands-dubai",
+    "slug": "exhibition-stands-dubai",
     "name": "Exhibition Stands",
     "group": "Events",
     "title": "EXHIBTION STANDS - Professional Neon",

@@ -5,7 +5,7 @@ import Link from "next/link";
 const related = [
   { title: "PVC Fence", href: "/portfolio/pvc-fence/", image: "/images/pages/card-pvc-fence.webp", icon: "fence" },
   { title: "Audio Visual", href: "/portfolio/audio-visual/", image: "/images/pages/card-audio-visual.webp", icon: "sound" },
-  { title: "Fencing Hoardings", href: "/portfolio/fenching-hoardings/", image: "/images/pages/card-hoarding.webp", icon: "billboard" },
+  { title: "Fencing Hoardings", href: "/portfolio/fencing-hoardings/", image: "/images/pages/card-hoarding.webp", icon: "billboard" },
 ];
 
 export function RelatedWork() {

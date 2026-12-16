@@ -104,7 +104,7 @@ export const portfolioSeo: Record<string, PortfolioSeo> = {
     description:
       "3D mockups and renders of event setups and exhibition stands, so you can see the design before we build it. Designed by Professional Neon in Sharjah.",
   },
-  "fenching-hoardings": {
+  "fencing-hoardings": {
     h1: "Site Hoarding & Fencing Projects",
     title: "Site Hoarding & Fencing Projects | Professional Neon",
     description:
@@ -137,7 +137,7 @@ export const portfolioSeo: Record<string, PortfolioSeo> = {
     description:
       "Vehicle wraps and fleet branding for vans, cars and trucks, printed on our large format printers in Sharjah and applied by our team across the UAE.",
   },
-  "exhibtion-stands-dubai": {
+  "exhibition-stands-dubai": {
     h1: "Exhibition Stand Projects",
     title: "Exhibition Stand Projects in Dubai | Professional Neon",
     description:

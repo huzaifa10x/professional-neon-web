@@ -6,10 +6,10 @@ export const organizationDescription =
 /** The page language, shared by <html lang> and the schema's inLanguage. */
 export const LANGUAGE = "en-AE";
 
-/** Profiles listed in the SEO team's schema (Instagram uses the URL they supplied). */
+/** Social profiles for sameAs. */
 const sameAs = [
   "https://www.facebook.com/professionalneon",
-  "https://www.instagram.com/proneon.adv?igsh=Mmg5ZXVwOXV5czVl&utm_source=qr",
+  "https://www.instagram.com/proneon.adv/",
   "https://ae.linkedin.com/company/professional-neon-advertising/",
   "https://www.youtube.com/@ProfessionalNeonAdvertising",
 ];
@@ -64,6 +64,7 @@ export const localBusinessNode = {
     addressLocality: "Sharjah",
     addressCountry: "AE",
   },
+  geo: { "@type": "GeoCoordinates", latitude: 25.35791093539503, longitude: 55.617903709118806 },
   hasMap: contact.mapsUrl,
   openingHoursSpecification: [
     {
