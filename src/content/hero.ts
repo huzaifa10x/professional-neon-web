@@ -229,11 +229,12 @@ const printing: HeroTheme = {
   clients: { caption: "Approved & trusted by leading UAE brands & venues", style: "logos", logos: VENUES },
 };
 
+/** Slide order: stand, events, signage, fence, hoarding, printing. */
 export const heroSlides: { image: string; alt: string; theme: HeroTheme }[] = [
   { image: "/images/hero/exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition },
+  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
   { image: "/images/hero/signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage },
   { image: "/images/hero/fencing.webp", alt: "Printed site hoarding and steel-braced fencing in the UAE", theme: fencing },
   { image: "/images/hero/hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding },
-  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
   { image: "/images/hero/printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing },
 ];
