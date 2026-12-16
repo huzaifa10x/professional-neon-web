@@ -135,7 +135,7 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
     setStatus("submitting");
     setFeedback("");
     try {
-      // Real POST to the WordPress endpoint; success is only shown when the server accepts it.
+      // Real POST to the CMS form; success is only shown when the server accepts it.
       const data = await submitInquiry(values);
       setValues(emptyInquiry);
       setErrors({});

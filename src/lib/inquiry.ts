@@ -1,7 +1,13 @@
 /**
  * Everything the site's contact / inquiry form shares: the fields, validation and the
- * submission to the WordPress endpoint. The form UI lives in components/forms/InquiryForm.tsx.
+ * submission to the CMS form "contact-form". The form UI lives in components/forms/InquiryForm.tsx.
  */
+
+/** The 10X CMS API for this company (NEXT_PUBLIC_CMS_API in .env.local / the host's settings). */
+export const CMS_API = (process.env.NEXT_PUBLIC_CMS_API || "https://cms.10xksa.com/company/57492545/api").replace(/\/+$/, "");
+const SUBMIT_URL = `${CMS_API}/forms/contact-form/submit`;
+/** The CMS form's own success message, used if the response carries none. */
+const CMS_SUCCESS = "Thank you! We will get back to you shortly.";
 
 /** Google reCAPTCHA v2 ("I'm not a robot") site key. Empty = CAPTCHA turned off. */
 export const RECAPTCHA_SITE_KEY = process.env.NEXT_PUBLIC_RECAPTCHA_SITE_KEY || "";
@@ -39,36 +45,31 @@ export function trimmed(values: InquiryValues): InquiryValues {
 }
 
 /**
- * Posts an inquiry to the WordPress endpoint. Always a real network request: nothing here
- * fakes a response. The live site sends no service, so `service` is always "".
- * Resolves with the server's JSON on success; throws an Error with the server's message
- * (or "Failed to submit form") when the server rejects it.
+ * Posts an inquiry to the CMS (fields: name, email, phone, message). Always a real network
+ * request: nothing here fakes a response. Resolves with the server's message on success;
+ * throws an Error with the server's message (its first field error when it lists them, e.g.
+ * 422 "The Email field is required.") or "Failed to submit form".
  */
 export async function submitInquiry(values: InquiryValues): Promise<{ message?: string }> {
   const { name, email, phone, message } = trimmed(values);
 
-  const response = await fetch("https://api.professionalneon.ae/wp-json/ccf/v1/submit", {
+  const response = await fetch(SUBMIT_URL, {
     method: "POST",
-    headers: {
-      "Content-Type": "application/json",
-    },
-    body: JSON.stringify({
-      name,
-      email,
-      phone,
-      // service: "",
-      message,
-    }),
+    headers: { "Content-Type": "application/json", Accept: "application/json" },
+    body: JSON.stringify({ name, email, phone, message }),
   });
 
-  const data = await response.json();
-  if (!response.ok) {
-    throw new Error(data?.message || "Failed to submit form");
+  const data: { success?: boolean; message?: string; errors?: Record<string, string[]> } | null = await response
+    .json()
+    .catch(() => null);
+  if (!response.ok || data?.success === false) {
+    const fieldError = data?.errors && Object.values(data.errors).flat()[0];
+    throw new Error(fieldError || data?.message || "Failed to submit form");
   }
-  return data ?? {};
+  return { message: data?.message || CMS_SUCCESS };
 }
 
-/** WordPress messages can contain markup; show them as plain text. */
+/** Server messages can contain markup; show them as plain text. */
 export function plainMessage(text: unknown) {
   return typeof text === "string" ? text.replace(/<[^>]*>/g, "").trim() : "";
 }

@@ -48,7 +48,11 @@ On a slide change the current text fades out, the background cross-fades (with a
 
 Every form on the site is the one `InquiryForm` component (`src/components/forms/InquiryForm.tsx`), so they all share the same validation, CAPTCHA and submission. Field rules and the API call are in `src/lib/inquiry.ts`.
 
-Messages are posted from the browser to the WordPress endpoint `https://api.professionalneon.ae/wp-json/ccf/v1/submit` (WordPress moves to the `api.` subdomain when the main domain points here) as JSON: `{ name, email, phone, service: "", message }`.
+Messages are posted from the browser to the 10X CMS form `contact-form`: `POST ${NEXT_PUBLIC_CMS_API}/forms/contact-form/submit` with JSON `{ name, email, phone, message }`. A 422 answer lists field errors (`{ success: false, message, errors: { field: [..] } }`); the form shows the first one. The CMS only accepts requests from the origins allowed in its CORS settings (currently `https://professionalneon.ae` and `http://localhost:3000`).
+
+| Variable | What it is |
+| --- | --- |
+| `NEXT_PUBLIC_CMS_API` | `https://cms.10xksa.com/company/57492545/api` (also the default in `src/lib/inquiry.ts`). Put it in `.env.local` and in the host's environment settings. |
 
 Use it anywhere with `<InquiryForm />`. Optional props: `variant` (`"default"` card style with icons, `"compact"`, or `"dark"` for dark sections), `title`, `submitLabel` and `className`.
 
