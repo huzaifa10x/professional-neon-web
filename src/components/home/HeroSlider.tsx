@@ -112,7 +112,7 @@ export function HeroSlider() {
           if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));
         }}
       >
-        {/* Backgrounds: the photos already carry a clean white left side, so no overlay. */}
+        {/* Backgrounds: photos with a white left side, plus the fade below. */}
         <div className="absolute inset-0 -z-10">
           {heroSlides.map((s, idx) =>
             mounted.has(idx) ? (
@@ -136,13 +136,22 @@ export function HeroSlider() {
               </div>
             ) : null,
           )}
+          {/* White fade behind the copy, so text never sits on the photo. --edge is the copy's right edge. */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none absolute inset-0 [--edge:calc(4.5vw+52%)] lg:[--edge:calc(6.5vw+min(42vw,680px))]"
+            style={{
+              background:
+                "linear-gradient(90deg, #fff 0%, #fff calc(var(--edge) + 1%), rgba(255,255,255,0.85) calc(var(--edge) + 5%), rgba(255,255,255,0) calc(var(--edge) + 16%))",
+            }}
+          />
         </div>
 
-        {/* Copy: kept inside the white left part of each banner. */}
+        {/* Copy: kept inside the white fade on the left of each banner. */}
         <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-2">
           <div
             key={textIndex}
-            className="hero-copy max-w-[52%] lg:max-w-[min(44vw,700px)]"
+            className="hero-copy max-w-[52%] lg:max-w-[min(42vw,680px)]"
             data-state={copyState}
           >
             <p
