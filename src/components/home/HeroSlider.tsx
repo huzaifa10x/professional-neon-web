@@ -54,6 +54,13 @@ type Tone = (typeof TONES)[keyof typeof TONES];
 const fade = (rgb: string) =>
   `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--edge) + 1%), rgba(${rgb},0.85) calc(var(--edge) + 4%), rgba(${rgb},0) calc(var(--edge) + 10%))`;
 
+/** Blend on the left edge of a cropped photo (lg, slides with photoAt). A slanted blend
+ *  (angle < 90) follows a curved edge baked into the banner. */
+const edgeFade = (rgb: string, blend?: { angle: number; solid: string; clear: string }) =>
+  blend
+    ? `linear-gradient(${blend.angle}deg, rgb(${rgb}) 0%, rgb(${rgb}) ${blend.solid}, rgba(${rgb},0) ${blend.clear})`
+    : `linear-gradient(90deg, rgb(${rgb}) 0%, rgba(${rgb},0.8) 40px, rgba(${rgb},0) 110px)`;
+
 /** "static" = first slide on page load: shown at once so it never delays the first paint. */
 type CopyState = "static" | "visible" | "leaving" | "hidden";
 
@@ -162,25 +169,49 @@ export function HeroSlider() {
             mounted.has(idx) ? (
               <div
                 key={s.image}
-                className="hero-bg absolute inset-0"
+                className="hero-bg absolute inset-0 [--edge:calc(4.5vw+52%)] lg:[--edge:calc(6.5vw+min(42vw,680px))]"
                 data-active={idx === bgIndex}
                 aria-hidden={idx !== bgIndex}
+                style={
+                  s.photoAt
+                    ? ({
+                        "--at": s.photoAt,
+                        "--iw": `calc(${s.ratio ?? 3} * max(500px, 100vw / 3))`,
+                        backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
+                      } as React.CSSProperties)
+                    : undefined
+                }
               >
-                <Image
-                  src={s.image}
-                  alt={idx === bgIndex ? s.alt : ""}
-                  fill
-                  sizes="100vw"
-                  quality={80}
-                  preload={idx === 0}
-                  loading={idx === 0 ? "eager" : "lazy"}
-                  fetchPriority={idx === 0 ? "high" : "low"}
-                  className="object-cover object-left lg:object-right"
-                />
+                {/* With photoAt, on lg the photo layer starts just after the copy (or later, so the
+                    banner's white side never shows) instead of behind it: no empty band before the picture. */}
+                <div
+                  className={`absolute inset-0 ${
+                    s.photoAt ? "lg:left-[max(calc(var(--edge)-4vw),calc(100%-(1-var(--at))*var(--iw)))]" : ""
+                  }`}
+                >
+                  <Image
+                    src={s.image}
+                    alt={idx === bgIndex ? s.alt : ""}
+                    fill
+                    sizes="100vw"
+                    quality={80}
+                    preload={idx === 0}
+                    loading={idx === 0 ? "eager" : "lazy"}
+                    fetchPriority={idx === 0 ? "high" : "low"}
+                    className="object-cover object-left lg:object-right"
+                  />
+                  {s.photoAt ? (
+                    <div
+                      aria-hidden="true"
+                      className="pointer-events-none absolute inset-0 hidden lg:block"
+                      style={{ background: edgeFade(s.dark ? TONES.dark.fade : TONES.light.fade, s.blend) }}
+                    />
+                  ) : null}
+                </div>
                 {/* Fade behind the copy (white or dark), so text never sits on the photo. --edge is the copy's right edge. */}
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0 [--edge:calc(4.5vw+52%)] lg:[--edge:calc(6.5vw+min(42vw,680px))]"
+                  className={`pointer-events-none absolute inset-0 ${s.photoAt ? "lg:hidden" : ""}`}
                   style={{ background: fade(s.dark ? TONES.dark.fade : TONES.light.fade) }}
                 />
               </div>
@@ -355,7 +386,7 @@ export function HeroSlider() {
                     alt={clientLogos[key].name}
                     width={clientLogos[key].width}
                     height={96}
-                    className="h-auto max-h-full w-auto max-w-full object-contain opacity-75 transition-opacity hover:opacity-100"
+                    className="h-auto max-h-full w-auto max-w-full object-contain"
                   />
                 </li>
               ))}

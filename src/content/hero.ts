@@ -188,19 +188,24 @@ const events: HeroTheme = {
   tagline: ["Creative Concepts", "Stage & AV Solutions", "Seamless Execution"],
   statsStyle: "figures",
   stats: [
-    { value: "15+", label: "Years Experience", icon: "ev-award" },
+    { value: "20+", label: "Years Experience", icon: "ev-award" },
     { value: "1,200+", label: "Events Delivered", icon: "ev-events" },
     { value: "100%", label: "In-House Fabrication", icon: "ev-facility" },
   ],
-  cta: { label: "Let's Plan Your Event", href: "/contact-us/" },
+  cta: { label: "Get Your Quote Now", href: "/contact-us/" },
   secondaryCta: { label: "View Event Portfolio", href: "/portfolio/event-backdrop/" },
   featuresStyle: "inline",
   features: [
-    { label: "Stages", icon: "ev-stage" },
+    { label: "Stage", icon: "ev-stage" },
     { label: "Backdrops", icon: "ev-backdrop" },
-    { label: "LED Screens", icon: "ev-led" },
+    { label: "LED Screen", icon: "ev-led" },
     { label: "Audio Visuals", icon: "ev-audio" },
-    { label: "3D Designs", icon: "ev-3d" },
+    { label: "Event Setup", icon: "ev-events" },
+    { label: "Flags", icon: "ev-flags" },
+    { label: "Popup Stand", icon: "ex-custom-stands" },
+    { label: "Roll Up Stand", icon: "ev-rollup" },
+    { label: "Lighting", icon: "ev-lighting" },
+    { label: "Props", icon: "ev-props" },
   ],
   clients: { caption: "Approved & trusted at major UAE venues & events", style: "logos", logos: VENUES },
 };
@@ -230,11 +235,24 @@ const printing: HeroTheme = {
 };
 
 /** Slide order: stand, events, signage, fence, hoarding, printing. */
-/** dark: the copy sits on a dark fade (white text) instead of the white one. */
-export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean }[] = [
-  { image: "/images/hero/exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true },
-  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events, dark: true },
-  { image: "/images/hero/signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, dark: true },
+/**
+ * dark: the copy sits on a dark fade (white text) instead of the white one.
+ * photoAt: where the photo starts in the banner (share of its width, past the baked-in white side);
+ * on desktop the banner is cropped there and placed right after the copy. ratio: width / height.
+ * blend: a slanted edge blend, for a banner whose photo has a curved edge.
+ */
+export const heroSlides: {
+  image: string;
+  alt: string;
+  theme: HeroTheme;
+  dark?: boolean;
+  photoAt?: number;
+  ratio?: number;
+  blend?: { angle: number; solid: string; clear: string };
+}[] = [
+  { image: "/images/hero/exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, photoAt: 0.43 },
+  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events, dark: true, photoAt: 0.45, ratio: 1920 / 621, blend: { angle: 66, solid: "14%", clear: "30%" } },
+  { image: "/images/hero/signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, dark: true, photoAt: 0.43 },
   { image: "/images/hero/fencing.webp", alt: "Printed site hoarding and steel-braced fencing in the UAE", theme: fencing },
   { image: "/images/hero/hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, dark: true },
   { image: "/images/hero/printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing },
