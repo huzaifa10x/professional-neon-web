@@ -230,11 +230,12 @@ const printing: HeroTheme = {
 };
 
 /** Slide order: stand, events, signage, fence, hoarding, printing. */
-export const heroSlides: { image: string; alt: string; theme: HeroTheme }[] = [
-  { image: "/images/hero/exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition },
-  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events },
-  { image: "/images/hero/signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage },
+/** dark: the copy sits on a dark fade (white text) instead of the white one. */
+export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean }[] = [
+  { image: "/images/hero/exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true },
+  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events, dark: true },
+  { image: "/images/hero/signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, dark: true },
   { image: "/images/hero/fencing.webp", alt: "Printed site hoarding and steel-braced fencing in the UAE", theme: fencing },
-  { image: "/images/hero/hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding },
+  { image: "/images/hero/hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, dark: true },
   { image: "/images/hero/printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing },
 ];

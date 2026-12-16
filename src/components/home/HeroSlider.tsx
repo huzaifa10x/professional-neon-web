@@ -11,6 +11,49 @@ const TEXT_OUT_MS = 350;
 /** …then the background cross-fades, and the new copy starts this long after it. */
 const TEXT_IN_DELAY_MS = 700;
 
+/** Colours for the copy on a dark or a white banner. */
+const TONES = {
+  light: {
+    fade: "255,255,255",
+    badge: "border-brand/70 bg-brand/12 text-gold-ink",
+    title: "text-ink",
+    accent: "text-[#c0920a]",
+    tagline: "text-ink-2",
+    dot: "text-[#a67c00]",
+    secondary: "border-[#cfd6dc] bg-white text-ink hover:border-ink",
+    icon: "text-[#a67c00]",
+    value: "text-ink",
+    plainValue: "text-[#a67c00]",
+    label: "text-muted",
+    rule: "border-line",
+    card: "border-line bg-white/85 text-ink-2 shadow-[0_1px_2px_rgba(13,23,29,0.05)]",
+    inline: "text-ink-2",
+    inlineIcon: "text-ink-2",
+  },
+  dark: {
+    fade: "13,20,24",
+    badge: "border-brand/60 bg-brand/15 text-brand",
+    title: "text-white",
+    accent: "text-brand",
+    tagline: "text-white/85",
+    dot: "text-brand",
+    secondary: "border-white/45 bg-white/5 text-white hover:border-white hover:bg-white/10",
+    icon: "text-brand",
+    value: "text-white",
+    plainValue: "text-brand",
+    label: "text-white/70",
+    rule: "border-white/15",
+    card: "border-white/15 bg-white/[0.06] text-white/90",
+    inline: "text-white/85",
+    inlineIcon: "text-brand",
+  },
+} as const;
+type Tone = (typeof TONES)[keyof typeof TONES];
+
+/** Solid to just past the copy's right edge (--edge), then fading into the photo. */
+const fade = (rgb: string) =>
+  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--edge) + 1%), rgba(${rgb},0.85) calc(var(--edge) + 5%), rgba(${rgb},0) calc(var(--edge) + 16%))`;
+
 /** "static" = first slide on page load: shown at once so it never delays the first paint. */
 type CopyState = "static" | "visible" | "leaving" | "hidden";
 
@@ -89,6 +132,7 @@ export function HeroSlider() {
   }, [paused, goTo]);
 
   const slide = heroSlides[textIndex].theme;
+  const tone: Tone = heroSlides[textIndex].dark ? TONES.dark : TONES.light;
   let i = 0; // stagger index for .reveal items
 
   const strip = slide.clients;
@@ -112,7 +156,7 @@ export function HeroSlider() {
           if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));
         }}
       >
-        {/* Backgrounds: photos with a white left side, plus the fade below. */}
+        {/* Backgrounds: each photo with its own fade (white or dark) behind the copy. */}
         <div className="absolute inset-0 -z-10">
           {heroSlides.map((s, idx) =>
             mounted.has(idx) ? (
@@ -133,18 +177,15 @@ export function HeroSlider() {
                   fetchPriority={idx === 0 ? "high" : "low"}
                   className="object-cover object-left lg:object-[22%_50%]"
                 />
+                {/* Fade behind the copy (white or dark), so text never sits on the photo. --edge is the copy's right edge. */}
+                <div
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-0 [--edge:calc(4.5vw+52%)] lg:[--edge:calc(6.5vw+min(42vw,680px))]"
+                  style={{ background: fade(s.dark ? TONES.dark.fade : TONES.light.fade) }}
+                />
               </div>
             ) : null,
           )}
-          {/* White fade behind the copy, so text never sits on the photo. --edge is the copy's right edge. */}
-          <div
-            aria-hidden="true"
-            className="pointer-events-none absolute inset-0 [--edge:calc(4.5vw+52%)] lg:[--edge:calc(6.5vw+min(42vw,680px))]"
-            style={{
-              background:
-                "linear-gradient(90deg, #fff 0%, #fff calc(var(--edge) + 1%), rgba(255,255,255,0.85) calc(var(--edge) + 5%), rgba(255,255,255,0) calc(var(--edge) + 16%))",
-            }}
-          />
         </div>
 
         {/* Copy: kept inside the white fade on the left of each banner. */}
@@ -155,13 +196,13 @@ export function HeroSlider() {
             data-state={copyState}
           >
             <p
-              className="reveal inline-flex items-center gap-[1vw] rounded-full border border-brand/70 bg-brand/12 px-[1.8vw] py-[0.6vw] text-[min(1.6vw,12px)] font-semibold uppercase leading-none tracking-[0.05em] text-gold-ink lg:gap-1.5 lg:px-3 lg:py-1.5 lg:text-[11px] lg:tracking-[0.08em] xl:text-xs"
+              className={`reveal inline-flex items-center gap-[1vw] rounded-full border px-[1.8vw] py-[0.6vw] text-[min(1.6vw,12px)] font-semibold uppercase leading-none tracking-[0.05em] ${tone.badge} lg:gap-1.5 lg:px-3 lg:py-1.5 lg:text-[11px] lg:tracking-[0.08em] xl:text-xs`}
               style={{ "--i": i++ } as React.CSSProperties}
             >
               <BadgeIcon name={slide.badge.icon} />
               {slide.badge.text}
             </p>
-            <p className="mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] text-ink lg:mt-3.5 lg:text-[clamp(26px,2.4vw,44px)]">
+            <p className={`mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] ${tone.title} lg:mt-3.5 lg:text-[clamp(26px,2.4vw,44px)]`}>
               <span
                 className="reveal block"
                 style={{ "--i": i++ } as React.CSSProperties}
@@ -169,20 +210,20 @@ export function HeroSlider() {
                 {slide.title[0]}
               </span>
               <span
-                className={`reveal block ${slide.accent ? "text-[#c0920a]" : ""}`}
+                className={`reveal block ${slide.accent ? tone.accent : ""}`}
                 style={{ "--i": i++ } as React.CSSProperties}
               >
                 {slide.title[1]}
               </span>
             </p>
             <p
-              className="reveal mt-[1vw] flex flex-wrap items-center gap-x-[1vw] text-[min(1.9vw,14px)] font-medium leading-snug text-ink-2 lg:mt-3 lg:gap-x-2 lg:text-[clamp(13px,1vw,16px)]"
+              className={`reveal mt-[1vw] flex flex-wrap items-center gap-x-[1vw] text-[min(1.9vw,14px)] font-medium leading-snug ${tone.tagline} lg:mt-3 lg:gap-x-2 lg:text-[clamp(13px,1vw,16px)]`}
               style={{ "--i": i++ } as React.CSSProperties}
             >
               {slide.tagline.map((t, idx) => (
                 <Fragment key={t}>
                   {idx > 0 && (
-                    <span className="text-[#a67c00]" aria-hidden="true">
+                    <span className={tone.dot} aria-hidden="true">
                       •
                     </span>
                   )}
@@ -193,6 +234,7 @@ export function HeroSlider() {
 
             <Stats
               theme={slide}
+              tone={tone}
               style={{ "--i": i++ } as React.CSSProperties}
             />
 
@@ -220,7 +262,7 @@ export function HeroSlider() {
               </Link>
               <Link
                 href={slide.secondaryCta.href}
-                className="hidden h-11 items-center whitespace-nowrap rounded-md border border-[#cfd6dc] bg-white px-3.5 font-heading text-[13px] xl:px-5 xl:text-[15px] font-semibold text-ink transition-colors duration-300 hover:border-ink lg:inline-flex"
+                className={`hidden h-11 items-center whitespace-nowrap rounded-md border px-3.5 font-heading text-[13px] font-semibold transition-colors duration-300 xl:px-5 xl:text-[15px] lg:inline-flex ${tone.secondary}`}
               >
                 {slide.secondaryCta.label}
               </Link>
@@ -228,6 +270,7 @@ export function HeroSlider() {
 
             <Features
               theme={slide}
+              tone={tone}
               style={{ "--i": i++ } as React.CSSProperties}
             />
           </div>
@@ -389,9 +432,11 @@ function BadgeIcon({ name }: { name: HeroTheme["badge"]["icon"] }) {
 
 function Stats({
   theme,
+  tone,
   style,
 }: {
   theme: HeroTheme;
+  tone: Tone;
   style: React.CSSProperties;
 }) {
   if (theme.statsStyle === "plain")
@@ -400,12 +445,12 @@ function Stats({
         {theme.stats.map((st) => (
           <li
             key={st.label}
-            className="border-line px-6 leading-tight first:pl-0 [&:not(:first-child)]:border-l"
+            className={`${tone.rule} px-6 leading-tight first:pl-0 [&:not(:first-child)]:border-l`}
           >
-            <span className="block font-heading text-xl font-bold text-[#a67c00] xl:text-[22px]">
+            <span className={`block font-heading text-xl font-bold ${tone.plainValue} xl:text-[22px]`}>
               {st.value}
             </span>
-            <span className="mt-0.5 block text-xs text-muted xl:text-[13px]">
+            <span className={`mt-0.5 block text-xs ${tone.label} xl:text-[13px]`}>
               {st.label}
             </span>
           </li>
@@ -423,17 +468,17 @@ function Stats({
           {st.icon && (
             <HeroIcon
               name={st.icon}
-              className={`text-[#a67c00] ${details ? "size-5 xl:size-6" : "size-8 xl:size-9"}`}
+              className={`${tone.icon} ${details ? "size-5 xl:size-6" : "size-8 xl:size-9"}`}
             />
           )}
           <span className="leading-tight">
             <span
-              className={`block font-heading font-bold text-ink ${details ? "text-xs xl:text-[13px]" : "text-lg xl:text-xl"}`}
+              className={`block font-heading font-bold ${tone.value} ${details ? "text-xs xl:text-[13px]" : "text-lg xl:text-xl"}`}
             >
               {st.value}
             </span>
             <span
-              className={`block text-muted ${details ? "text-[11px]" : "text-xs xl:text-[13px]"}`}
+              className={`block ${tone.label} ${details ? "text-[11px]" : "text-xs xl:text-[13px]"}`}
             >
               {st.label}
             </span>
@@ -446,9 +491,11 @@ function Stats({
 
 function Features({
   theme,
+  tone,
   style,
 }: {
   theme: HeroTheme;
+  tone: Tone;
   style: React.CSSProperties;
 }) {
   if (theme.featuresStyle === "cards")
@@ -457,11 +504,11 @@ function Features({
         {theme.features.map((f) => (
           <li
             key={f.label}
-            className="flex h-[76px] w-[92px] flex-col items-center justify-center gap-1.5 rounded-lg border border-line bg-white/85 px-1.5 text-center text-[11px] font-medium leading-tight text-ink-2 shadow-[0_1px_2px_rgba(13,23,29,0.05)] xl:h-[84px] xl:w-[104px] xl:text-xs"
+            className={`flex h-[76px] w-[92px] flex-col items-center justify-center gap-1.5 rounded-lg border px-1.5 text-center text-[11px] font-medium leading-tight xl:h-[84px] xl:w-[104px] xl:text-xs ${tone.card}`}
           >
             <HeroIcon
               name={f.icon}
-              className="size-6 text-[#a67c00] xl:size-7"
+              className={`size-6 xl:size-7 ${tone.icon}`}
             />
             {f.label}
           </li>
@@ -470,18 +517,18 @@ function Features({
     );
   return (
     <div
-      className="reveal mt-5 hidden border-t border-line pt-4 lg:block"
+      className={`reveal mt-5 hidden border-t pt-4 lg:block ${tone.rule}`}
       style={style}
     >
       <ul className="flex flex-wrap gap-x-4 gap-y-2 xl:gap-x-5 2xl:gap-x-6">
         {theme.features.map((f) => (
           <li
             key={f.label}
-            className="flex items-center gap-1.5 text-[10px] font-medium text-ink-2 2xl:text-sm"
+            className={`flex items-center gap-1.5 text-[10px] font-medium 2xl:text-sm ${tone.inline}`}
           >
             <HeroIcon
               name={f.icon}
-              className="size-[18px] text-ink-2 2xl:size-5"
+              className={`size-[18px] 2xl:size-5 ${tone.inlineIcon}`}
             />
             {f.label}
           </li>

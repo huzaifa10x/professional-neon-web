@@ -9,7 +9,7 @@ import { ChevronDown, MenuIcon, PhoneIcon } from "@/components/icons";
 
 /** Nav links on the dark header: white, yellow on hover/focus, yellow with an underline when current. */
 const linkCls =
-  "relative rounded-md px-3.5 py-2 text-[14px] font-semibold leading-[21px] text-white/85 outline-none transition-colors hover:text-brand focus-visible:text-brand focus-visible:ring-2 focus-visible:ring-brand/60 after:pointer-events-none after:absolute after:inset-x-3.5 after:bottom-0 after:h-0.5 after:rounded-full after:bg-brand after:opacity-0 after:transition-opacity";
+  "relative whitespace-nowrap rounded-md px-2.5 py-2 text-[13px] font-semibold leading-[21px] text-white/85 xl:px-3.5 xl:text-[14px] outline-none transition-colors hover:text-brand focus-visible:text-brand focus-visible:ring-2 focus-visible:ring-brand/60 after:pointer-events-none after:absolute after:inset-x-2.5 after:bottom-0 xl:after:inset-x-3.5 after:h-0.5 after:rounded-full after:bg-brand after:opacity-0 after:transition-opacity";
 const activeCls = "text-brand! after:opacity-100";
 
 /** Whether a nav item points at the current page (or, for a dropdown, one of its pages). */
@@ -322,13 +322,13 @@ export function Header() {
       <div className="container-site flex h-[64px] items-center justify-between gap-4 lg:h-[73px]">
         <Link href="/" className="shrink-0">
           <Image
-            src="/images/logo-light.png"
-            alt="Professional Neon Advertising"
-            width={489}
-            height={139}
-            sizes="229px"
+            src="/images/logo-header.png"
+            alt="Professional Neon Advertising & Production"
+            width={764}
+            height={110}
+            sizes="(min-width: 1280px) 306px, 250px"
             loading="eager"
-            className="h-[52px] w-auto lg:h-[65px]"
+            className="h-9 w-auto lg:h-8 xl:h-11"
           />
         </Link>
 
@@ -343,10 +343,11 @@ export function Header() {
         <div className="flex items-center gap-2">
           <a
             href={contact.phones.landline.href}
+            aria-label={`Get consultation: call ${contact.phones.landline.display}`}
             className="hidden items-center gap-2.5 rounded-lg bg-brand px-3 py-1.5 text-ink transition hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:flex"
           >
             <PhoneIcon className="size-4" />
-            <div className="leading-tight">
+            <div className="whitespace-nowrap leading-tight lg:max-xl:hidden">
               <span className="block text-[11px] font-semibold opacity-75">Get Consultation</span>
               <span className="block text-[13px] font-bold">{contact.phones.landline.display}</span>
             </div>

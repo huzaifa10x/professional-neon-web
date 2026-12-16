@@ -4,20 +4,6 @@ import { contact, footerLinks, socials } from "@/lib/site";
 import { footerAbout } from "@/content/home";
 import { SocialIcon } from "@/components/icons";
 
-function BrandMark({ dark = false }: { dark?: boolean }) {
-  return (
-    <span className="flex items-center gap-2.5">
-      <span className="grid size-10 place-items-center rounded-md bg-brand font-display text-[18px] font-extrabold text-ink">P</span>
-      <span>
-        <span className={`block font-display text-[15px] font-bold tracking-[0.025em] ${dark ? "text-ink" : "text-white"}`}>
-          PROFESSIONAL NEON
-        </span>
-        <span className="block text-[9.5px] font-bold leading-[12px] tracking-[0.16em] text-brand-dark">ADVERTISING &amp; PRODUCTION</span>
-      </span>
-    </span>
-  );
-}
-
 const headingCls = "mb-4 font-display text-[11.5px] font-bold uppercase tracking-[0.14em] text-white";
 
 export function Footer() {
@@ -33,8 +19,15 @@ export function Footer() {
       />
       <div className="container-site grid gap-10 pb-10 pt-16 sm:grid-cols-2 lg:grid-cols-[1.35fr_0.75fr_1fr_1fr] lg:gap-12">
         <div>
-          <Link href="/">
-            <BrandMark />
+          <Link href="/" className="inline-block">
+            <Image
+              src="/images/logo-header.png"
+              alt="Professional Neon Advertising & Production"
+              width={764}
+              height={110}
+              sizes="300px"
+              className="h-10 w-auto"
+            />
           </Link>
           <p className="mt-5 max-w-[360px] leading-[24.5px]">{footerAbout}</p>
         </div>
