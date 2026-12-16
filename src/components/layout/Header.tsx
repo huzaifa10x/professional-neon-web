@@ -326,9 +326,9 @@ export function Header() {
             alt="Professional Neon Advertising & Production"
             width={764}
             height={110}
-            sizes="(min-width: 1280px) 306px, 250px"
+            sizes="(min-width: 1280px) 250px, 210px"
             loading="eager"
-            className="h-9 w-auto lg:h-8 xl:h-11"
+            className="h-[30px] w-auto xl:h-9"
           />
         </Link>
 
