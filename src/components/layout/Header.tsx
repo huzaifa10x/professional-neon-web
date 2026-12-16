@@ -7,8 +7,21 @@ import { usePathname } from "next/navigation";
 import { contact, mainNav, type NavGroup, type NavItem } from "@/lib/site";
 import { ChevronDown, MenuIcon, PhoneIcon } from "@/components/icons";
 
+/** Nav links on the dark header: white, yellow on hover/focus, yellow with an underline when current. */
 const linkCls =
-  "rounded-full px-3.5 py-2 text-[14px] font-semibold leading-[21px] text-ink-2 transition-colors hover:text-brand-dark";
+  "relative rounded-md px-3.5 py-2 text-[14px] font-semibold leading-[21px] text-white/85 outline-none transition-colors hover:text-brand focus-visible:text-brand focus-visible:ring-2 focus-visible:ring-brand/60 after:pointer-events-none after:absolute after:inset-x-3.5 after:bottom-0 after:h-0.5 after:rounded-full after:bg-brand after:opacity-0 after:transition-opacity";
+const activeCls = "text-brand! after:opacity-100";
+
+/** Whether a nav item points at the current page (or, for a dropdown, one of its pages). */
+function isCurrent(item: NavItem, pathname: string) {
+  const hrefs =
+    "href" in item
+      ? [item.href]
+      : "groups" in item
+        ? item.groups.flatMap((g) => [...(g.href ? [g.href] : []), ...g.links.map((l) => l.href)])
+        : [];
+  return hrefs.some((href) => href === pathname);
+}
 
 /**
  * Desktop dropdowns open on hover and focus (pure CSS). This adds a "closed" override so a
@@ -141,7 +154,7 @@ function MegaGroup({
   );
 }
 
-function MegaMenu({ item }: { item: Extract<NavItem, { groups: NavGroup[] }> }) {
+function MegaMenu({ item, active }: { item: Extract<NavItem, { groups: NavGroup[] }>; active: boolean }) {
   // Thumbnails load the first time the menu opens, not with every page.
   const [show, setShow] = useState(false);
   const dd = useDropdown();
@@ -158,7 +171,7 @@ function MegaMenu({ item }: { item: Extract<NavItem, { groups: NavGroup[] }> }) 
     >
       <button
         type="button"
-        className={`${linkCls} inline-flex items-center gap-1`}
+        className={`${linkCls} inline-flex items-center gap-1 group-hover:text-brand ${active ? activeCls : ""}`}
         aria-haspopup="true"
         aria-expanded={!dd.closed}
         onClick={dd.open}
@@ -167,7 +180,7 @@ function MegaMenu({ item }: { item: Extract<NavItem, { groups: NavGroup[] }> }) 
         <ChevronDown className={`size-4 transition-transform group-hover:rotate-180 group-focus-within:rotate-180 ${dd.chevronCls}`} />
       </button>
       {/* Spans the header; the top padding bridges the gap between the button and the panel. */}
-      <div data-dropdown-panel className={`invisible absolute inset-x-0 top-[calc(100%-18px)] z-50 pt-[18px] opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 ${dd.panelCls}`}>
+      <div data-dropdown-panel className={`invisible absolute inset-x-0 top-[calc(100%-16px)] z-50 pt-[18px] opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 ${dd.panelCls}`}>
         <div className="border-y border-line bg-white shadow-[0_24px_48px_-24px_rgba(13,23,29,0.35)]">
           <div className="container-site grid grid-cols-12 gap-8 py-7">
             <div className="col-span-6">
@@ -188,18 +201,19 @@ function MegaMenu({ item }: { item: Extract<NavItem, { groups: NavGroup[] }> }) 
   );
 }
 
-function DesktopItem({ item }: { item: NavItem }) {
+function DesktopItem({ item, pathname }: { item: NavItem; pathname: string }) {
+  const active = isCurrent(item, pathname);
   if ("href" in item) {
     return (
       <li>
-        <Link href={item.href} className={linkCls}>
+        <Link href={item.href} className={`${linkCls} ${active ? activeCls : ""}`} aria-current={active ? "page" : undefined}>
           {item.label}
         </Link>
       </li>
     );
   }
 
-  if ("groups" in item) return <MegaMenu item={item} />;
+  if ("groups" in item) return <MegaMenu item={item} active={active} />;
   return <LinksDropdown item={item} />;
 }
 
@@ -209,7 +223,7 @@ function LinksDropdown({ item }: { item: Extract<NavItem, { links: unknown }> })
     <li className="group relative" {...dd.itemProps}>
       <button
         type="button"
-        className={`${linkCls} inline-flex items-center gap-1`}
+        className={`${linkCls} inline-flex items-center gap-1 group-hover:text-brand`}
         aria-haspopup="true"
         aria-expanded={!dd.closed}
         onClick={dd.open}
@@ -246,8 +260,8 @@ function LinksDropdown({ item }: { item: Extract<NavItem, { links: unknown }> })
 function MobileItem({ item, onNavigate }: { item: NavItem; onNavigate: () => void }) {
   if ("href" in item) {
     return (
-      <li className="border-b border-line">
-        <Link href={item.href} prefetch={false} onClick={onNavigate} className="block py-3.5 font-semibold text-ink-2">
+      <li className="border-b border-white/10">
+        <Link href={item.href} prefetch={false} onClick={onNavigate} className="block py-3.5 font-semibold text-white/90 hover:text-brand">
           {item.label}
         </Link>
       </li>
@@ -255,16 +269,16 @@ function MobileItem({ item, onNavigate }: { item: NavItem; onNavigate: () => voi
   }
   const links = "groups" in item ? item.groups.flatMap((g) => (g.href ? [{ label: g.label, href: g.href }, ...g.links] : g.links)) : item.links;
   return (
-    <li className="border-b border-line">
+    <li className="border-b border-white/10">
       <details className="group">
-        <summary className="flex cursor-pointer list-none items-center justify-between py-3.5 font-semibold text-ink-2">
+        <summary className="flex cursor-pointer list-none items-center justify-between py-3.5 font-semibold text-white/90 group-open:text-brand">
           {item.label}
           <ChevronDown className="size-4 transition-transform group-open:rotate-180" />
         </summary>
         <ul className="grid grid-cols-2 gap-x-4 pb-3">
           {links.map((link) => (
             <li key={link.href}>
-              <a href={link.href} onClick={onNavigate} className="block py-1.5 text-[14px] text-muted">
+              <a href={link.href} onClick={onNavigate} className="block py-1.5 text-[14px] text-white/65 hover:text-brand">
                 {link.label}
               </a>
             </li>
@@ -301,14 +315,14 @@ export function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-40 border-b border-transparent bg-white backdrop-blur-md transition-shadow ${
-        scrolled ? "shadow-[0_10px_30px_-20px_rgba(13,23,29,0.45)]" : ""
+      className={`sticky top-0 z-40 border-b-2 border-brand bg-[#111a20] transition-shadow ${
+        scrolled ? "shadow-[0_12px_30px_-18px_rgba(0,0,0,0.6)]" : ""
       }`}
     >
       <div className="container-site flex h-[64px] items-center justify-between gap-4 lg:h-[73px]">
         <Link href="/" className="shrink-0">
           <Image
-            src="/images/logo.png"
+            src="/images/logo-light.png"
             alt="Professional Neon Advertising"
             width={489}
             height={139}
@@ -321,7 +335,7 @@ export function Header() {
         <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center">
             {mainNav.map((item) => (
-              <DesktopItem key={item.label} item={item} />
+              <DesktopItem key={item.label} item={item} pathname={pathname} />
             ))}
           </ul>
         </nav>
@@ -329,7 +343,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <a
             href={contact.phones.landline.href}
-            className="hidden items-center gap-2.5 rounded-lg bg-brand px-3 py-1.5 text-ink transition hover:brightness-95 sm:flex"
+            className="hidden items-center gap-2.5 rounded-lg bg-brand px-3 py-1.5 text-ink transition hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:flex"
           >
             <PhoneIcon className="size-4" />
             <div className="leading-tight">
@@ -339,7 +353,7 @@ export function Header() {
           </a>
           <button
             type="button"
-            className="grid size-11 place-items-center rounded-lg text-ink lg:hidden"
+            className="grid size-11 place-items-center rounded-lg text-white hover:text-brand lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -353,7 +367,7 @@ export function Header() {
       <div
         id="mobile-menu"
         hidden={!open}
-        className="max-h-[calc(100dvh-64px)] overflow-y-auto border-t border-line bg-white px-5 pb-8 lg:hidden"
+        className="max-h-[calc(100dvh-64px)] overflow-y-auto border-t border-white/10 bg-[#111a20] px-5 pb-8 lg:hidden"
       >
         <nav aria-label="Mobile">
           <ul>
