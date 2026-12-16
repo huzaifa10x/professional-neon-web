@@ -477,7 +477,7 @@ function Features({
         {theme.features.map((f) => (
           <li
             key={f.label}
-            className="flex items-center gap-1.5 text-[13px] font-medium text-ink-2 2xl:text-sm"
+            className="flex items-center gap-1.5 text-[10px] font-medium text-ink-2 2xl:text-sm"
           >
             <HeroIcon
               name={f.icon}
