@@ -54,19 +54,14 @@ const nextConfig: NextConfig = {
         ],
       },
       {
-        // Keep staging copies out of search results; only professionalneon.ae is indexed.
+        // Keep staging copies out of search results; only professionalneon.ae is indexed. Staging's
+        // robots.txt still allows crawling, so Google sees this header and its testing tools
+        // (Rich Results Test, URL Inspection) can fetch staging pages.
         source: "/:path*",
         has: STAGING_HOST,
         headers: [{ key: "X-Robots-Tag", value: "noindex, nofollow" }],
       },
     ];
-  },
-  async rewrites() {
-    return {
-      beforeFiles: [{ source: "/robots.txt", has: STAGING_HOST, destination: "/staging-robots.txt" }],
-      afterFiles: [],
-      fallback: [],
-    };
   },
   /** 301s from the old WordPress URLs that have no page of their own here. */
   async redirects() {

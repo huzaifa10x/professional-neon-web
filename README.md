@@ -30,7 +30,7 @@ npm run build && npm start   # production build
 - URLs keep the WordPress trailing slash (`/about-us/`) so existing links and rankings carry over.
 - Each page sets its own `alternates.canonical`; `metadataBase` is `https://professionalneon.ae`.
 - `robots.txt` and `sitemap.xml` are generated from `src/app/robots.ts` and `src/app/sitemap.ts`. The sitemap's `lastmod` comes from `sitemap.routes.mjs`, which `dynamic-sitemap scan` refreshes on every build: commit it.
-- On `*.vercel.app` (staging) robots.txt disallows everything and every response carries `X-Robots-Tag: noindex`.
+- On `*.vercel.app` (staging) every response carries `X-Robots-Tag: noindex, nofollow`. robots.txt does not block staging, so Google can see that header and its testing tools (Rich Results Test, URL Inspection) can fetch staging pages.
 - Old WordPress URLs (pages, feeds, sitemaps, attachment pages) 301 to their new pages: see `redirects()` in `next.config.ts`.
 
 ### Google Tag Manager and Search Console
