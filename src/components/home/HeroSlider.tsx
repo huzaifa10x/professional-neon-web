@@ -37,7 +37,8 @@ const TONES = {
     accent: "text-brand",
     tagline: "text-white/85",
     dot: "text-brand",
-    secondary: "border-white/45 bg-white/5 text-white hover:border-white hover:bg-white/10",
+    secondary:
+      "border-white/45 bg-white/5 text-white hover:border-white hover:bg-white/10",
     icon: "text-brand",
     value: "text-white",
     plainValue: "text-brand",
@@ -56,7 +57,10 @@ const fade = (rgb: string) =>
 
 /** Blend on the left edge of a cropped photo (lg, slides with photoAt). A slanted blend
  *  (angle < 90) follows a curved edge baked into the banner. */
-const edgeFade = (rgb: string, blend?: { angle: number; solid: string; clear: string }) =>
+const edgeFade = (
+  rgb: string,
+  blend?: { angle: number; solid: string; clear: string },
+) =>
   blend
     ? `linear-gradient(${blend.angle}deg, rgb(${rgb}) 0%, rgb(${rgb}) ${blend.solid}, rgba(${rgb},0) ${blend.clear})`
     : `linear-gradient(90deg, rgb(${rgb}) 0%, rgba(${rgb},0.8) 40px, rgba(${rgb},0) 110px)`;
@@ -169,7 +173,7 @@ export function HeroSlider() {
             mounted.has(idx) ? (
               <div
                 key={s.image}
-                className="hero-bg absolute inset-0 [--edge:calc(4.5vw+52%)] lg:[--edge:calc(6.5vw+min(42vw,680px))]"
+                className="hero-bg absolute inset-0 [--edge:calc(4.5vw+52%)] lg:[--edge:calc(6.5vw+min(42vw,680px))] lg:[--photo-left:calc(7.5vw+min(42vw,580px))]"
                 data-active={idx === bgIndex}
                 aria-hidden={idx !== bgIndex}
                 style={
@@ -177,34 +181,47 @@ export function HeroSlider() {
                     ? ({
                         "--at": s.photoAt,
                         "--iw": `calc(${s.ratio ?? 3} * max(500px, 100vw / 3))`,
+                        "--ratio": s.ratio ?? 3,
                         backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
                       } as React.CSSProperties)
                     : undefined
                 }
               >
-                {/* With photoAt, on lg the photo layer starts just after the copy (or later, so the
-                    banner's white side never shows) instead of behind it: no empty band before the picture. */}
+                {/* With photoAt, on lg the photo layer starts right after the (narrower) copy, and the
+                    banner is scaled up when needed so only its photo part (from --at) fills the layer:
+                    no empty band between the text and the picture, and the baked-in white side never shows. */}
                 <div
-                  className={`absolute inset-0 ${
-                    s.photoAt ? "lg:left-[max(calc(var(--edge)-4vw),calc(100%-(1-var(--at))*var(--iw)))]" : ""
-                  }`}
+                  className={`absolute inset-0 ${s.photoAt ? "overflow-hidden lg:left-[var(--photo-left)]" : ""}`}
                 >
-                  <Image
-                    src={s.image}
-                    alt={idx === bgIndex ? s.alt : ""}
-                    fill
-                    sizes="100vw"
-                    quality={80}
-                    preload={idx === 0}
-                    loading={idx === 0 ? "eager" : "lazy"}
-                    fetchPriority={idx === 0 ? "high" : "low"}
-                    className="object-cover object-left lg:object-right"
-                  />
+                  <div
+                    className={`absolute inset-0 ${
+                      s.photoAt
+                        ? "lg:inset-auto lg:top-1/2 lg:right-0 lg:aspect-[var(--ratio)] lg:w-[max(var(--iw),calc(100%/(1-var(--at))))] lg:-translate-y-1/2"
+                        : ""
+                    }`}
+                  >
+                    <Image
+                      src={s.image}
+                      alt={idx === bgIndex ? s.alt : ""}
+                      fill
+                      sizes="100vw"
+                      quality={80}
+                      preload={idx === 0}
+                      loading={idx === 0 ? "eager" : "lazy"}
+                      fetchPriority={idx === 0 ? "high" : "low"}
+                      className="object-cover object-left lg:object-right"
+                    />
+                  </div>
                   {s.photoAt ? (
                     <div
                       aria-hidden="true"
                       className="pointer-events-none absolute inset-0 hidden lg:block"
-                      style={{ background: edgeFade(s.dark ? TONES.dark.fade : TONES.light.fade, s.blend) }}
+                      style={{
+                        background: edgeFade(
+                          s.dark ? TONES.dark.fade : TONES.light.fade,
+                          s.blend,
+                        ),
+                      }}
                     />
                   ) : null}
                 </div>
@@ -212,7 +229,11 @@ export function HeroSlider() {
                 <div
                   aria-hidden="true"
                   className={`pointer-events-none absolute inset-0 ${s.photoAt ? "lg:hidden" : ""}`}
-                  style={{ background: fade(s.dark ? TONES.dark.fade : TONES.light.fade) }}
+                  style={{
+                    background: fade(
+                      s.dark ? TONES.dark.fade : TONES.light.fade,
+                    ),
+                  }}
                 />
               </div>
             ) : null,
@@ -223,7 +244,7 @@ export function HeroSlider() {
         <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-2">
           <div
             key={textIndex}
-            className="hero-copy max-w-[52%] lg:max-w-[min(42vw,680px)]"
+            className={`hero-copy max-w-[52%] ${heroSlides[textIndex].photoAt ? "lg:max-w-[min(42vw,580px)]" : "lg:max-w-[min(42vw,680px)]"}`}
             data-state={copyState}
           >
             <p
@@ -233,7 +254,9 @@ export function HeroSlider() {
               <BadgeIcon name={slide.badge.icon} />
               {slide.badge.text}
             </p>
-            <p className={`mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] ${tone.title} lg:mt-3.5 lg:text-[clamp(26px,2.4vw,44px)]`}>
+            <p
+              className={`mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] ${tone.title} lg:mt-3.5 lg:text-[clamp(26px,2.4vw,44px)]`}
+            >
               <span
                 className="reveal block"
                 style={{ "--i": i++ } as React.CSSProperties}
@@ -380,7 +403,10 @@ export function HeroSlider() {
             </p>
             <ul className="flex max-w-[1240px] flex-wrap items-center justify-center gap-x-4 gap-y-1.5 lg:flex-nowrap lg:gap-x-8">
               {strip.logos.map((key) => (
-                <li key={key} className="flex h-6 w-[64px] items-center justify-center sm:w-[84px] lg:h-8 lg:w-[104px] 2xl:w-[120px]">
+                <li
+                  key={key}
+                  className="flex h-6 w-[64px] items-center justify-center sm:w-[84px] lg:h-8 lg:w-[104px] 2xl:w-[120px]"
+                >
                   <Image
                     src={`/images/hero/logos/${key}.webp`}
                     alt={clientLogos[key].name}
@@ -478,10 +504,14 @@ function Stats({
             key={st.label}
             className={`${tone.rule} px-6 leading-tight first:pl-0 [&:not(:first-child)]:border-l`}
           >
-            <span className={`block font-heading text-xl font-bold ${tone.plainValue} xl:text-[22px]`}>
+            <span
+              className={`block font-heading text-xl font-bold ${tone.plainValue} xl:text-[22px]`}
+            >
               {st.value}
             </span>
-            <span className={`mt-0.5 block text-xs ${tone.label} xl:text-[13px]`}>
+            <span
+              className={`mt-0.5 block text-xs ${tone.label} xl:text-[13px]`}
+            >
               {st.label}
             </span>
           </li>
@@ -495,7 +525,10 @@ function Stats({
       style={style}
     >
       {theme.stats.map((st) => (
-        <li key={st.label} className={`flex items-center ${details ? "gap-2" : "gap-2.5"}`}>
+        <li
+          key={st.label}
+          className={`flex items-center ${details ? "gap-2" : "gap-2.5"}`}
+        >
           {st.icon && (
             <HeroIcon
               name={st.icon}
