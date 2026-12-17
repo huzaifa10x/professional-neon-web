@@ -43,7 +43,7 @@ export default function VideoPage() {
         })}
       />
       <BreadcrumbSchema path={path} />
-      <PageBanner image="/images/pages/portfolio-banner.webp" eyebrow="Video" title="Event Production Videos" titleAs="h1" crumbs={crumbs} />
+      <PageBanner image="/images/pages/portfolio-stage.webp" photo eyebrow="Video" title="Event Production Videos" titleAs="h1" crumbs={crumbs} />
 
       <section className="mx-auto max-w-[1000px] px-5 pt-14 md:px-8 md:pt-20">
         <video

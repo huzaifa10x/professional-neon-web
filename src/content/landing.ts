@@ -730,7 +730,7 @@ export const landingPages: LandingPage[] = [
     "description": "Signage company in Dubai and Sharjah: 3D letters, acrylic, external, directory, wayfinding, restaurant and metal signs, all made in our own workshop.",
     "banner": "Signage Company in Dubai",
     "bannerAs": "h1",
-    "bannerImage": "/images/hero/slide-04.webp",
+    "bannerImage": "/images/hero/banner-signage.webp",
     "crumb": "Signage",
     "tags": {
       "aboutEyebrow": "p",

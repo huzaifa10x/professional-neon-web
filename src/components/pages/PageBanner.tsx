@@ -10,6 +10,7 @@ export function PageBanner({
   crumbs,
   titleAs: Title = "h2",
   overlay = false,
+  photo = false,
 }: {
   image: string;
   title: string;
@@ -19,7 +20,51 @@ export function PageBanner({
   titleAs?: "h1" | "h2" | "p";
   /** Darken the left side on desktop too, for photos that are not made as banners. */
   overlay?: boolean;
+  /** A plain photo (not a designed banner): placed on the right, with a solid dark area for the
+   *  text on the left and a soft fade between them, like the home hero. */
+  photo?: boolean;
 }) {
+  if (photo)
+    return (
+      <section className="relative isolate overflow-hidden bg-[#0d1418] text-white">
+        <div className="absolute inset-0 -z-10 md:left-[34%]">
+          <Image
+            src={image}
+            alt=""
+            fill
+            preload
+            loading="eager"
+            fetchPriority="high"
+            sizes="(min-width: 768px) 66vw, 100vw"
+            quality={80}
+            className="object-cover object-[60%_center]"
+          />
+        </div>
+        {/* Mobile: an even dark wash. Desktop: solid behind the text, then a soft fade into the photo. */}
+        <div
+          aria-hidden="true"
+          className="absolute inset-0 -z-10 bg-[rgba(13,20,24,0.78)] md:bg-transparent md:bg-[linear-gradient(90deg,rgb(13,20,24)_0%,rgb(13,20,24)_34%,rgba(13,20,24,0.85)_44%,rgba(13,20,24,0.45)_58%,rgba(13,20,24,0.12)_74%,rgba(13,20,24,0)_88%)]"
+        />
+        <div
+          aria-hidden="true"
+          className="absolute inset-x-0 bottom-0 -z-10 h-2/5 bg-[linear-gradient(0deg,rgba(13,20,24,0.4),rgba(13,20,24,0))]"
+        />
+        <div className="container-site flex min-h-[230px] flex-col justify-center py-12 md:min-h-[clamp(280px,19.8vw,380px)]">
+          {eyebrow ? (
+            <p className="flex items-center gap-3 font-heading text-[13px] font-semibold uppercase tracking-[0.12em] text-brand md:text-[15px]">
+              <span className="h-[2px] w-10 bg-brand md:w-12" aria-hidden="true" />
+              {eyebrow}
+            </p>
+          ) : (
+            <span className="block h-[2px] w-10 bg-brand md:w-12" aria-hidden="true" />
+          )}
+          <Title className="mt-3 max-w-[22ch] font-heading text-[32px] font-bold leading-[1.1] tracking-[-0.015em] [text-shadow:0_2px_16px_rgba(0,0,0,0.35)] md:text-[48px]">
+            {title}
+          </Title>
+          <Breadcrumbs crumbs={crumbs} />
+        </div>
+      </section>
+    );
   return (
     <>
       <section className="relative isolate overflow-hidden bg-ink text-white">

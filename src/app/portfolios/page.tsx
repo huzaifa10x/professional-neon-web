@@ -73,7 +73,7 @@ export default function PortfoliosPage() {
       />
       <BreadcrumbSchema path={path} />
       {/* The live page has no h1, so the banner title is the h1 here. */}
-      <PageBanner image="/images/pages/portfolio-banner.webp" title="Portfolios" titleAs="h1" crumbs={crumbs} />
+      <PageBanner image="/images/pages/portfolio-stage.webp" photo title="Portfolios" titleAs="h1" crumbs={crumbs} />
 
       <section className="relative isolate overflow-hidden py-16 md:py-24">
         <Image src="/images/bg/city-light.webp" alt="" fill sizes="100vw" quality={60} loading="eager" className="-z-10 object-cover object-top opacity-50" />

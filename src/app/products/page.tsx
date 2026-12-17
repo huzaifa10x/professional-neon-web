@@ -42,7 +42,7 @@ export default function ProductsPage() {
       <JsonLd data={pageGraph({ path: page.path, title: page.title, description: page.description })} />
       <BreadcrumbSchema path={page.path} />
       {/* The live page has no h1, so the banner title is the h1 here. */}
-      <PageBanner image="/images/pages/portfolio-banner.webp" title="Products" titleAs="h1" crumbs={crumbs} />
+      <PageBanner image="/images/pages/portfolio-stage.webp" photo title="Products" titleAs="h1" crumbs={crumbs} />
 
       <section className="relative isolate overflow-hidden">
         <span aria-hidden="true" className="absolute right-[-150px] top-24 -z-10 hidden size-[300px] rounded-full bg-[#fef6da] lg:block" />

@@ -46,7 +46,7 @@ export default async function PortfolioPage({ params }: PageProps<"/portfolio/[s
         })}
       />
       <BreadcrumbSchema path={path} title={page.name} />
-      <PageBanner image="/images/pages/portfolio-banner.webp" eyebrow="Portfolio" title={seo.h1} titleAs="h1" crumbs={crumbs} />
+      <PageBanner image="/images/pages/portfolio-stage.webp" photo eyebrow="Portfolio" title={seo.h1} titleAs="h1" crumbs={crumbs} />
 
       <div className="relative isolate overflow-hidden">
         <Image src="/images/bg/city-light.webp" alt="" fill sizes="100vw" quality={60} loading="eager" className="-z-10 object-cover object-top opacity-50" />
