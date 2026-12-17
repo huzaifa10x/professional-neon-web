@@ -51,10 +51,10 @@ const TONES = {
 } as const;
 type Tone = (typeof TONES)[keyof typeof TONES];
 
-/** Soft overlay in the banner's own colour (white or dark): solid up to where the photo starts
- *  (--pl, just before the copy ends), then a gentle, short fade into the photo. */
+/** Soft, tight overlay in the banner's own colour: solid behind the copy, then a short fade
+ *  (about 13vw) from where the copy ends (--pl), so the photo shows right beside the text. */
 const overlay = (rgb: string) =>
-  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) var(--pl), rgba(${rgb},0.82) calc(var(--pl) + 3vw), rgba(${rgb},0.45) calc(var(--pl) + 8vw), rgba(${rgb},0.15) calc(var(--pl) + 13vw), rgba(${rgb},0) calc(var(--pl) + 18vw))`;
+  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--pl) - 2vw), rgba(${rgb},0.85) calc(var(--pl) + 1vw), rgba(${rgb},0.45) calc(var(--pl) + 5vw), rgba(${rgb},0.12) calc(var(--pl) + 9vw), rgba(${rgb},0) calc(var(--pl) + 11vw))`;
 
 /** "static" = first slide on page load: shown at once so it never delays the first paint. */
 type CopyState = "static" | "visible" | "leaving" | "hidden";
@@ -145,7 +145,7 @@ export function HeroSlider() {
       <section
         aria-roledescription="carousel"
         aria-label="Featured work"
-        className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink [--pl:calc(4.5vw+44%)] lg:aspect-auto lg:h-[max(500px,calc(100vw/3))] lg:[--pl:calc(6.5vw+min(40vw,600px))]"
+        className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink [--pl:calc(4.5vw+44%)] lg:aspect-auto lg:h-[max(500px,calc(100vw/3))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
@@ -158,7 +158,7 @@ export function HeroSlider() {
           if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));
         }}
       >
-        {/* Backgrounds: each photo from --pl to the right edge, under a soft white or dark overlay. */}
+        {/* Backgrounds: each photo from just behind the copy's end to the right edge, under a soft white or dark overlay. */}
         <div className="absolute inset-0 -z-10">
           {heroSlides.map((s, idx) =>
             mounted.has(idx) ? (
@@ -171,12 +171,12 @@ export function HeroSlider() {
                   backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
                 }}
               >
-                <div className="absolute inset-y-0 right-0 left-[var(--pl)]">
+                <div className="absolute inset-y-0 right-0 left-[calc(var(--pl)-6vw)]">
                   <Image
                     src={s.image}
                     alt={idx === bgIndex ? s.alt : ""}
                     fill
-                    sizes="(min-width: 1024px) 65vw, 60vw"
+                    sizes="(min-width: 1024px) 70vw, 65vw"
                     quality={85}
                     preload={idx === 0}
                     loading={idx === 0 ? "eager" : "lazy"}
