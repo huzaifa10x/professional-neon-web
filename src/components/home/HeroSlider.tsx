@@ -51,19 +51,10 @@ const TONES = {
 } as const;
 type Tone = (typeof TONES)[keyof typeof TONES];
 
-/** Solid to just past the copy's right edge (--edge), then a short fade, so it stops before the photo's subject. */
-const fade = (rgb: string) =>
-  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--edge) + 1%), rgba(${rgb},0.85) calc(var(--edge) + 4%), rgba(${rgb},0) calc(var(--edge) + 10%))`;
-
-/** Blend on the left edge of a cropped photo (lg, slides with photoAt). A slanted blend
- *  (angle < 90) follows a curved edge baked into the banner. */
-const edgeFade = (
-  rgb: string,
-  blend?: { angle: number; solid: string; clear: string },
-) =>
-  blend
-    ? `linear-gradient(${blend.angle}deg, rgb(${rgb}) 0%, rgb(${rgb}) ${blend.solid}, rgba(${rgb},0) ${blend.clear})`
-    : `linear-gradient(90deg, rgb(${rgb}) 0%, rgba(${rgb},0.8) 40px, rgba(${rgb},0) 110px)`;
+/** Soft overlay in the banner's own colour (white or dark): solid up to where the photo starts
+ *  (--pl, just before the copy ends), then a gentle, short fade into the photo. */
+const overlay = (rgb: string) =>
+  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) var(--pl), rgba(${rgb},0.82) calc(var(--pl) + 3vw), rgba(${rgb},0.45) calc(var(--pl) + 8vw), rgba(${rgb},0.15) calc(var(--pl) + 13vw), rgba(${rgb},0) calc(var(--pl) + 18vw))`;
 
 /** "static" = first slide on page load: shown at once so it never delays the first paint. */
 type CopyState = "static" | "visible" | "leaving" | "hidden";
@@ -154,7 +145,7 @@ export function HeroSlider() {
       <section
         aria-roledescription="carousel"
         aria-label="Featured work"
-        className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink lg:aspect-auto lg:h-[max(500px,calc(100vw/3))]"
+        className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink [--pl:calc(4.5vw+44%)] lg:aspect-auto lg:h-[max(500px,calc(100vw/3))] lg:[--pl:calc(6.5vw+min(40vw,600px))]"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
@@ -167,70 +158,38 @@ export function HeroSlider() {
           if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));
         }}
       >
-        {/* Backgrounds: each photo with its own fade (white or dark) behind the copy. */}
+        {/* Backgrounds: each photo from --pl to the right edge, under a soft white or dark overlay. */}
         <div className="absolute inset-0 -z-10">
           {heroSlides.map((s, idx) =>
             mounted.has(idx) ? (
               <div
                 key={s.image}
-                className="hero-bg absolute inset-0 [--edge:calc(4.5vw+52%)] lg:[--edge:calc(6.5vw+min(42vw,680px))] lg:[--photo-left:calc(7.5vw+min(42vw,580px))]"
+                className="hero-bg absolute inset-0"
                 data-active={idx === bgIndex}
                 aria-hidden={idx !== bgIndex}
-                style={
-                  s.photoAt
-                    ? ({
-                        "--at": s.photoAt,
-                        "--iw": `calc(${s.ratio ?? 3} * max(500px, 100vw / 3))`,
-                        "--ratio": s.ratio ?? 3,
-                        backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
-                      } as React.CSSProperties)
-                    : undefined
-                }
+                style={{
+                  backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
+                }}
               >
-                {/* With photoAt, on lg the photo layer starts right after the (narrower) copy, and the
-                    banner is scaled up when needed so only its photo part (from --at) fills the layer:
-                    no empty band between the text and the picture, and the baked-in white side never shows. */}
-                <div
-                  className={`absolute inset-0 ${s.photoAt ? "overflow-hidden lg:left-[var(--photo-left)]" : ""}`}
-                >
-                  <div
-                    className={`absolute inset-0 ${
-                      s.photoAt
-                        ? "lg:inset-auto lg:top-1/2 lg:right-0 lg:aspect-[var(--ratio)] lg:w-[max(var(--iw),calc(100%/(1-var(--at))))] lg:-translate-y-1/2"
-                        : ""
-                    }`}
-                  >
-                    <Image
-                      src={s.image}
-                      alt={idx === bgIndex ? s.alt : ""}
-                      fill
-                      sizes="100vw"
-                      quality={80}
-                      preload={idx === 0}
-                      loading={idx === 0 ? "eager" : "lazy"}
-                      fetchPriority={idx === 0 ? "high" : "low"}
-                      className="object-cover object-left lg:object-right"
-                    />
-                  </div>
-                  {s.photoAt ? (
-                    <div
-                      aria-hidden="true"
-                      className="pointer-events-none absolute inset-0 hidden lg:block"
-                      style={{
-                        background: edgeFade(
-                          s.dark ? TONES.dark.fade : TONES.light.fade,
-                          s.blend,
-                        ),
-                      }}
-                    />
-                  ) : null}
+                <div className="absolute inset-y-0 right-0 left-[var(--pl)]">
+                  <Image
+                    src={s.image}
+                    alt={idx === bgIndex ? s.alt : ""}
+                    fill
+                    sizes="(min-width: 1024px) 65vw, 60vw"
+                    quality={85}
+                    preload={idx === 0}
+                    loading={idx === 0 ? "eager" : "lazy"}
+                    fetchPriority={idx === 0 ? "high" : "low"}
+                    className="object-cover"
+                    style={{ objectPosition: s.focus ?? "50% 50%" }}
+                  />
                 </div>
-                {/* Fade behind the copy (white or dark), so text never sits on the photo. --edge is the copy's right edge. */}
                 <div
                   aria-hidden="true"
-                  className={`pointer-events-none absolute inset-0 ${s.photoAt ? "lg:hidden" : ""}`}
+                  className="pointer-events-none absolute inset-0"
                   style={{
-                    background: fade(
+                    background: overlay(
                       s.dark ? TONES.dark.fade : TONES.light.fade,
                     ),
                   }}
@@ -240,11 +199,11 @@ export function HeroSlider() {
           )}
         </div>
 
-        {/* Copy: kept inside the white fade on the left of each banner. */}
+        {/* Copy: on the solid white or dark area, left of the photo. */}
         <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-2">
           <div
             key={textIndex}
-            className={`hero-copy max-w-[52%] ${heroSlides[textIndex].photoAt ? "lg:max-w-[min(42vw,580px)]" : "lg:max-w-[min(42vw,680px)]"}`}
+            className="hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)]"
             data-state={copyState}
           >
             <p
@@ -255,7 +214,7 @@ export function HeroSlider() {
               {slide.badge.text}
             </p>
             <p
-              className={`mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] ${tone.title} lg:mt-3.5 lg:text-[clamp(26px,2.4vw,44px)]`}
+              className={`mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] ${tone.title} lg:mt-3.5 lg:text-[clamp(26px,2.3vw,40px)]`}
             >
               <span
                 className="reveal block"
@@ -372,7 +331,7 @@ export function HeroSlider() {
         aria-live="off"
       >
         {strip.style === "venues" ? (
-          <div className="flex h-[112px] items-center justify-center overflow-hidden border-y border-brand/40 bg-[#fdf7e1] px-[4.5vw] py-2 sm:h-[100px] lg:h-[80px] xl:h-[68px]">
+          <div className="flex h-[112px] items-center justify-center overflow-hidden border-y border-brand/40 bg-[#fdf7e1] px-[4.5vw] py-2 sm:h-[100px] lg:h-[80px] 2xl:h-[68px]">
             <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 lg:gap-x-10">
               <p className="w-full text-center font-heading text-xs font-bold uppercase tracking-[0.06em] text-ink lg:w-auto lg:text-sm">
                 {strip.caption}
@@ -397,15 +356,15 @@ export function HeroSlider() {
             </div>
           </div>
         ) : (
-          <div className="flex h-[112px] flex-col items-center justify-center gap-2 overflow-hidden px-[4.5vw] py-2 sm:h-[100px] lg:h-[80px] xl:h-[68px] xl:flex-row xl:gap-8">
-            <p className="text-center text-[10px] font-semibold uppercase tracking-[0.08em] text-muted sm:text-[11px] lg:text-xs xl:shrink-0 xl:whitespace-nowrap">
+          <div className="flex h-[112px] flex-col items-center justify-center gap-2 overflow-hidden px-[4.5vw] py-2 sm:h-[100px] lg:h-[80px] 2xl:h-[68px] 2xl:flex-row 2xl:gap-8">
+            <p className="text-center text-[10px] font-semibold uppercase tracking-[0.08em] text-muted sm:text-[11px] lg:text-xs 2xl:shrink-0 2xl:whitespace-nowrap">
               {strip.caption}
             </p>
             <ul className="flex max-w-[1240px] flex-wrap items-center justify-center gap-x-4 gap-y-1.5 lg:flex-nowrap lg:gap-x-8">
               {strip.logos.map((key) => (
                 <li
                   key={key}
-                  className="flex h-6 w-[64px] items-center justify-center sm:w-[84px] lg:h-8 lg:w-[104px] 2xl:w-[120px]"
+                  className="flex h-6 w-[64px] items-center justify-center sm:w-[84px] lg:h-8 lg:w-[104px]"
                 >
                   <Image
                     src={`/images/hero/logos/${key}.webp`}

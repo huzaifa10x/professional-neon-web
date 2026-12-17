@@ -241,24 +241,15 @@ const printing: HeroTheme = {
 
 /** Slide order: stand, events, signage, fence, hoarding, printing. */
 /**
- * dark: the copy sits on a dark fade (white text) instead of the white one.
- * photoAt: where the photo starts in the banner (share of its width, past the baked-in white side);
- * on desktop the banner is cropped there and placed right after the copy. ratio: width / height.
- * blend: a slanted edge blend, for a banner whose photo has a curved edge.
+ * Each banner: the photo (cropped to the photo alone, no baked-in white side or swoosh) starts
+ * just before the copy ends, and a soft overlay blends it into the solid area behind the text.
+ * dark: dark area and white text instead of white. focus: CSS object-position for the photo.
  */
-export const heroSlides: {
-  image: string;
-  alt: string;
-  theme: HeroTheme;
-  dark?: boolean;
-  photoAt?: number;
-  ratio?: number;
-  blend?: { angle: number; solid: string; clear: string };
-}[] = [
-  { image: "/images/hero/exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, photoAt: 0.43 },
-  { image: "/images/hero/slide-11.webp", alt: "Event venue production and staging by Professional Neon", theme: events, dark: true, photoAt: 0.45, ratio: 1920 / 621, blend: { angle: 66, solid: "14%", clear: "30%" } },
-  { image: "/images/hero/signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, dark: true, photoAt: 0.43 },
-  { image: "/images/hero/fencing.webp", alt: "Printed site hoarding and steel-braced fencing in the UAE", theme: fencing },
-  { image: "/images/hero/hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, dark: true },
-  { image: "/images/hero/printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing },
+export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string }[] = [
+  { image: "/images/hero/photo-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "30% 50%" },
+  { image: "/images/hero/photo-events.webp", alt: "Event venue production and staging by Professional Neon", theme: events, dark: true },
+  { image: "/images/hero/photo-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, dark: true, focus: "70% 50%" },
+  { image: "/images/hero/photo-fencing.webp", alt: "Continuous corrugated boundary fencing installed by Professional Neon", theme: fencing, focus: "40% 50%" },
+  { image: "/images/hero/photo-hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, dark: true },
+  { image: "/images/hero/photo-printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing },
 ];
