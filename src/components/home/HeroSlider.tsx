@@ -214,7 +214,7 @@ export function HeroSlider() {
             data-state={copyState}
           >
             <p
-              className={`reveal inline-flex items-center gap-[1vw] rounded-full border px-[1.8vw] py-[0.6vw] text-[min(1.6vw,12px)] font-semibold uppercase leading-none tracking-[0.05em] ${tone.badge} lg:gap-1.5 lg:px-3 lg:py-1.5 lg:text-[11px] lg:tracking-[0.08em] xl:text-xs`}
+              className={`reveal inline-flex items-center gap-[1vw] rounded-full border px-[1.5vw] py-[0.5vw] text-[min(1.4vw,11px)] font-semibold uppercase leading-none tracking-[0.05em] ${tone.badge} lg:gap-1.5 lg:px-2.5 lg:py-1 lg:text-[10px] lg:tracking-[0.06em] 2xl:text-[11px]`}
               style={{ "--i": i++ } as React.CSSProperties}
             >
               <BadgeIcon name={slide.badge.icon} />
@@ -410,7 +410,7 @@ function HeroIcon({
 }
 
 function BadgeIcon({ name }: { name: HeroTheme["badge"]["icon"] }) {
-  const cls = "size-[min(2vw,14px)] shrink-0 lg:size-3.5";
+  const cls = "size-[min(1.8vw,12px)] shrink-0 lg:size-3";
   if (name === "star")
     return (
       <svg
