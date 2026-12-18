@@ -27,10 +27,7 @@ export type ClientLogo =
   | "arabtec"
   | "adnoc"
   | "jumeirah"
-  | "qatar-airways"
   | "doubletree"
-  | "xerox"
-  | "petrofac"
   | "azizi"
   | "deyaar";
 
@@ -52,10 +49,7 @@ export const clientLogos: Record<ClientLogo, { name: string; width: number }> = 
   arabtec: { name: "Arabtec", width: 551 },
   adnoc: { name: "ADNOC", width: 139 },
   jumeirah: { name: "Jumeirah", width: 197 },
-  "qatar-airways": { name: "Qatar Airways", width: 342 },
   doubletree: { name: "DoubleTree by Hilton", width: 147 },
-  xerox: { name: "Xerox", width: 335 },
-  petrofac: { name: "Petrofac", width: 353 },
   azizi: { name: "Azizi Developments", width: 253 },
   deyaar: { name: "Deyaar", width: 95 },
 };
@@ -83,8 +77,8 @@ export type HeroTheme = {
 };
 
 /** Full-colour client logos only (the grey venue files stay unused until colour artwork arrives). */
-const EVENT_CLIENTS: ClientLogo[] = ["dwtc", "jumeirah", "doubletree", "adnoc", "qatar-airways", "emaar-mark", "xerox"];
-const BRAND_CLIENTS: ClientLogo[] = ["damac", "emaar-mark", "adnoc", "azizi", "jumeirah", "xerox", "petrofac"];
+const EVENT_CLIENTS: ClientLogo[] = ["dwtc", "jumeirah", "doubletree", "adnoc", "emaar-mark"];
+const BRAND_CLIENTS: ClientLogo[] = ["damac", "emaar-mark", "adnoc", "azizi", "jumeirah"];
 const DEVELOPERS: ClientLogo[] = ["damac", "emaar-mark", "nakheel", "majid-al-futtaim", "sobha", "azizi", "deyaar"];
 
 const exhibition: HeroTheme = {
@@ -111,7 +105,7 @@ const exhibition: HeroTheme = {
   clients: {
     caption: "Trusted contractor at major UAE venues & brands",
     style: "logos",
-    logos: ["dwtc", "adnoc", "emaar-mark", "jumeirah", "qatar-airways", "xerox", "petrofac"],
+    logos: ["dwtc", "adnoc", "emaar-mark", "jumeirah"],
   },
 };
 
