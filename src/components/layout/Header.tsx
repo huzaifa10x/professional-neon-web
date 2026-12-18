@@ -380,6 +380,7 @@ export function Header() {
 
       <div
         id="mobile-menu"
+        data-lenis-prevent
         hidden={!open}
         className="max-h-[calc(100dvh-64px)] overflow-y-auto border-t border-white/10 bg-[#111a20] px-5 pb-8 lg:hidden"
       >

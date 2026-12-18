@@ -11,10 +11,11 @@
     "sitemap:sync": "dynamic-sitemap sync"
   },
   "dependencies": {
+    "@huzaifa10x/dynamic-sitemap-service": "file:./vendor/dynamic-sitemap-service",
+    "lenis": "^1.3.31",
     "next": "16.5.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1",
-    "@huzaifa10x/dynamic-sitemap-service": "file:./vendor/dynamic-sitemap-service"
+    "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/turbopack": "4.3.3",

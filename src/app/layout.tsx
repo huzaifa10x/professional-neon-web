@@ -3,6 +3,7 @@ import { Archivo, Manrope } from "next/font/google";
 import { TopBar } from "@/components/layout/Bars";
 import { Header } from "@/components/layout/Header";
 import { Footer, WhatsAppButton } from "@/components/layout/Footer";
+import { SmoothScroll } from "@/components/layout/SmoothScroll";
 import { GoogleTagManager, GoogleTagManagerNoScript } from "@/components/layout/Analytics";
 import { JsonLd } from "@/components/JsonLd";
 import { LANGUAGE, siteGraph } from "@/lib/schema";
@@ -63,6 +64,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <Footer />
         <WhatsAppButton />
         <GoogleTagManager />
+        <SmoothScroll />
       </body>
     </html>
   );
