@@ -172,7 +172,13 @@ export function HeroSlider() {
                   backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
                 }}
               >
-                <div className="absolute inset-y-0 right-0 aspect-[1865/544] min-w-[calc(100%-var(--il))]">
+                <div
+                  className="absolute inset-y-0 aspect-[1865/544]"
+                  style={{
+                    right: `-${s.shift ?? 0}%`,
+                    minWidth: `calc(100% - var(--il) + ${s.shift ?? 0}%)`,
+                  }}
+                >
                   <Image
                     src={s.image}
                     alt={idx === bgIndex ? s.alt : ""}

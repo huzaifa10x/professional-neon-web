@@ -262,14 +262,15 @@ const printing: HeroTheme = {
 /**
  * Each banner: the clean full photo fills the banner, and a soft, short overlay in the banner's
  * own colour keeps the copy on the left readable.
- * dark: dark area and white text instead of white. focus: CSS object-position for the photo
+ * dark: dark area and white text instead of white. shift: how far (% of the banner width) the photo slides right, past the right edge,
+ * so its centre clears the fade behind the copy. focus: CSS object-position for the photo
  * (which part stays in view when the screen is narrower than the photo).
  */
-export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string }[] = [
+export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string; shift?: number }[] = [
   { image: "/images/hero/banner-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "70% 50%" },
-  { image: "/images/hero/banner-events.webp", alt: "Event venue production and staging by Professional Neon", theme: events, dark: true, focus: "60% 50%" },
-  { image: "/images/hero/banner-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, dark: true, focus: "70% 50%" },
-  { image: "/images/hero/banner-fencing.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, focus: "60% 50%" },
-  { image: "/images/hero/banner-hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, dark: true, focus: "62% 50%" },
-  { image: "/images/hero/banner-printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing, focus: "62% 50%" },
+  { image: "/images/hero/banner-events.webp", alt: "Event venue production and staging by Professional Neon", theme: events, shift: 12, dark: true, focus: "60% 50%" },
+  { image: "/images/hero/banner-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, shift: 10, dark: true, focus: "70% 50%" },
+  { image: "/images/hero/banner-fencing.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, shift: 12, focus: "60% 50%" },
+  { image: "/images/hero/banner-hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, shift: 12, dark: true, focus: "62% 50%" },
+  { image: "/images/hero/banner-printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing, shift: 14, focus: "62% 50%" },
 ];
