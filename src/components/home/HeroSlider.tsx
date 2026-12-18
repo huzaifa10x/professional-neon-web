@@ -54,7 +54,7 @@ type Tone = (typeof TONES)[keyof typeof TONES];
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
 const overlay = (rgb: string) =>
-  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) var(--il), rgba(${rgb},0.9) calc(var(--il) + var(--fw) * 0.25), rgba(${rgb},0.45) calc(var(--il) + var(--fw) * 0.55), rgba(${rgb},0.02) calc(var(--il) + var(--fw)), rgba(${rgb},0.02) 100%)`;
+  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) var(--il), rgba(${rgb},0.9) calc(var(--il) + var(--fw) * 0.25), rgba(${rgb},0.6) calc(var(--il) + var(--fw) * 0.5), rgba(${rgb},0.25) calc(var(--il) + var(--fw) * 0.75), rgba(${rgb},0.02) calc(var(--il) + var(--fw)), rgba(${rgb},0.02) 100%)`;
 
 /** "static" = first slide on page load: shown at once so it never delays the first paint. */
 type CopyState = "static" | "visible" | "leaving" | "hidden";
@@ -145,7 +145,7 @@ export function HeroSlider() {
       <section
         aria-roledescription="carousel"
         aria-label="Featured work"
-        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] [--il:calc(var(--pl)-20vw)] [--fw:26vw] lg:[--il:calc(var(--pl)-5vw)] lg:[--fw:15vw] lg:aspect-auto lg:h-[440px] xl:h-[clamp(440px,25vw,480px)] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
+        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] [--il:calc(var(--pl)-20vw)] [--fw:26vw] lg:[--il:calc(var(--pl)-12vw)] lg:[--fw:18vw] lg:aspect-auto lg:h-[max(428px,calc(100vw*544/1865))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
