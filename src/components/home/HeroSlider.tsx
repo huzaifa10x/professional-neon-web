@@ -51,10 +51,10 @@ const TONES = {
 } as const;
 type Tone = (typeof TONES)[keyof typeof TONES];
 
-/** Soft, tight overlay in the banner's own colour over the full-width photo: solid behind most
- *  of the copy, then a gentle fade around where the copy ends (--pl), like the reference. */
+/** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
+ *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
 const overlay = (rgb: string) =>
-  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--pl) - 12vw), rgba(${rgb},0.88) calc(var(--pl) - 5vw), rgba(${rgb},0.6) var(--pl), rgba(${rgb},0.25) calc(var(--pl) + 7vw), rgba(${rgb},0) calc(var(--pl) + 15vw))`;
+  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) var(--il), rgba(${rgb},0.9) calc(var(--il) + var(--fw) * 0.25), rgba(${rgb},0.45) calc(var(--il) + var(--fw) * 0.55), rgba(${rgb},0.02) calc(var(--il) + var(--fw)), rgba(${rgb},0.02) 100%)`;
 
 /** "static" = first slide on page load: shown at once so it never delays the first paint. */
 type CopyState = "static" | "visible" | "leaving" | "hidden";
@@ -145,7 +145,7 @@ export function HeroSlider() {
       <section
         aria-roledescription="carousel"
         aria-label="Featured work"
-        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] lg:aspect-auto lg:h-[440px] xl:h-[max(420px,calc(100vw*544/1865))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
+        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] [--il:calc(var(--pl)-20vw)] [--fw:26vw] lg:[--il:calc(var(--pl)-5vw)] lg:[--fw:15vw] lg:aspect-auto lg:h-[440px] xl:h-[clamp(440px,25vw,480px)] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
@@ -158,7 +158,8 @@ export function HeroSlider() {
           if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));
         }}
       >
-        {/* Backgrounds: each photo full width (zoomed out, as supplied), under a soft white or dark overlay. */}
+        {/* Backgrounds: each photo at its own proportions against the right edge (uncropped where the
+            screen allows); only its leftmost part sits under the fade behind the copy. */}
         <div className="absolute inset-0 -z-10">
           {heroSlides.map((s, idx) =>
             mounted.has(idx) ? (
@@ -171,7 +172,7 @@ export function HeroSlider() {
                   backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
                 }}
               >
-                <div className="absolute inset-0">
+                <div className="absolute inset-y-0 right-0 aspect-[1865/544] min-w-[calc(100%-var(--il))]">
                   <Image
                     src={s.image}
                     alt={idx === bgIndex ? s.alt : ""}
@@ -328,11 +329,11 @@ export function HeroSlider() {
       {/* Client line for the banner on show: one style for every banner, a cream bar sitting on
           the banner's yellow line (the "Trusted contractor at major UAE venues" look). */}
       <div
-        className="relative z-10 -mt-[22px] px-[4.5vw] pb-2 lg:px-[6.5vw]"
+        className="relative z-10 -mt-[18px] px-[4.5vw] pb-2 lg:px-[6.5vw]"
         aria-live="off"
       >
         <div
-          className={`flex min-h-10 flex-wrap items-center justify-center gap-x-6 gap-y-1.5 rounded-md border border-brand/50 bg-[#fdf7e1] px-4 py-2 shadow-[0_2px_10px_rgba(13,20,24,0.12)] transition-opacity duration-300 lg:h-11 lg:flex-nowrap lg:gap-x-8 lg:py-0 ${stripHidden ? "opacity-0" : "opacity-100"}`}
+          className={`flex min-h-8 flex-wrap items-center justify-center gap-x-6 gap-y-1 rounded-md border border-brand/50 bg-[#fdf7e1] px-4 py-1.5 shadow-[0_2px_8px_rgba(13,20,24,0.1)] transition-opacity duration-300 lg:gap-x-8 xl:h-9 xl:flex-nowrap xl:py-0 ${stripHidden ? "opacity-0" : "opacity-100"}`}
         >
           <p className="w-full shrink-0 text-center font-heading text-[10px] font-bold uppercase tracking-[0.04em] text-ink sm:text-[11px] lg:w-auto lg:text-[11px] xl:text-xs 2xl:text-[13px]">
             {strip.caption}
@@ -357,14 +358,14 @@ export function HeroSlider() {
               : strip.logos.map((key) => (
                   <li
                     key={key}
-                    className="flex h-5 w-[52px] items-center justify-center sm:w-[64px] lg:h-6 lg:w-[58px] xl:w-[68px] 2xl:w-[84px]"
+                    className="flex h-5 items-center lg:h-6"
                   >
                     <Image
                       src={`/images/hero/logos/${key}.webp`}
                       alt={clientLogos[key].name}
                       width={clientLogos[key].width}
                       height={96}
-                      className="h-auto max-h-full w-auto max-w-full object-contain"
+                      className="h-full w-auto max-w-[56px] object-contain sm:max-w-[64px] lg:max-w-[60px] xl:max-w-[80px] 2xl:max-w-[96px]"
                     />
                   </li>
                 ))}

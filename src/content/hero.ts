@@ -24,7 +24,15 @@ export type ClientLogo =
   | "sobha"
   | "dewa"
   | "al-habtoor"
-  | "arabtec";
+  | "arabtec"
+  | "adnoc"
+  | "jumeirah"
+  | "qatar-airways"
+  | "doubletree"
+  | "xerox"
+  | "petrofac"
+  | "azizi"
+  | "deyaar";
 
 export const clientLogos: Record<ClientLogo, { name: string; width: number }> = {
   dwtc: { name: "Dubai World Trade Centre (DWTC)", width: 272 },
@@ -42,6 +50,14 @@ export const clientLogos: Record<ClientLogo, { name: string; width: number }> = 
   dewa: { name: "DEWA", width: 288 },
   "al-habtoor": { name: "Al Habtoor", width: 791 },
   arabtec: { name: "Arabtec", width: 551 },
+  adnoc: { name: "ADNOC", width: 139 },
+  jumeirah: { name: "Jumeirah", width: 197 },
+  "qatar-airways": { name: "Qatar Airways", width: 342 },
+  doubletree: { name: "DoubleTree by Hilton", width: 147 },
+  xerox: { name: "Xerox", width: 335 },
+  petrofac: { name: "Petrofac", width: 353 },
+  azizi: { name: "Azizi Developments", width: 253 },
+  deyaar: { name: "Deyaar", width: 95 },
 };
 
 export type HeroTheme = {
@@ -66,7 +82,10 @@ export type HeroTheme = {
   clients: { caption: string; style: "venues" | "logos"; logos: ClientLogo[] };
 };
 
-const VENUES: ClientLogo[] = ["dwtc", "adnec", "expo-city-dubai", "sharjah-expo-centre", "gitex-global", "gulfood"];
+/** Full-colour client logos only (the grey venue files stay unused until colour artwork arrives). */
+const EVENT_CLIENTS: ClientLogo[] = ["dwtc", "jumeirah", "doubletree", "adnoc", "qatar-airways", "emaar-mark", "xerox"];
+const BRAND_CLIENTS: ClientLogo[] = ["damac", "emaar-mark", "adnoc", "azizi", "jumeirah", "xerox", "petrofac"];
+const DEVELOPERS: ClientLogo[] = ["damac", "emaar-mark", "nakheel", "majid-al-futtaim", "sobha", "azizi", "deyaar"];
 
 const exhibition: HeroTheme = {
   badge: { text: "Designed to make your brand stand out", icon: "star" },
@@ -90,9 +109,9 @@ const exhibition: HeroTheme = {
     { label: "On-Site Installation", icon: "ex-installation" },
   ],
   clients: {
-    caption: "Trusted contractor at major UAE venues",
-    style: "venues",
-    logos: ["dwtc", "adnec", "expo-city-dubai", "sharjah-expo-centre"],
+    caption: "Trusted contractor at major UAE venues & brands",
+    style: "logos",
+    logos: ["dwtc", "adnoc", "emaar-mark", "jumeirah", "qatar-airways", "xerox", "petrofac"],
   },
 };
 
@@ -153,7 +172,7 @@ const fencing: HeroTheme = {
   clients: {
     caption: "Approved & trusted on major UAE infrastructure & construction sites",
     style: "logos",
-    logos: ["damac", "nakheel", "emaar", "sobha", "dewa", "al-habtoor", "arabtec"],
+    logos: DEVELOPERS,
   },
 };
 
@@ -182,7 +201,7 @@ const hoarding: HeroTheme = {
     caption: "Approved & trusted by leading UAE developers & contractors",
     style: "logos",
     // The reference also shows Shapoorji Pallonji; that logo was not supplied.
-    logos: ["damac", "nakheel", "emaar", "sobha", "dewa", "al-habtoor", "arabtec"],
+    logos: DEVELOPERS,
   },
 };
 
@@ -212,7 +231,7 @@ const events: HeroTheme = {
     { label: "Lighting", icon: "ev-lighting" },
     { label: "Props", icon: "ev-props" },
   ],
-  clients: { caption: "Approved & trusted at major UAE venues & events", style: "logos", logos: VENUES },
+  clients: { caption: "Approved & trusted at major UAE venues & events", style: "logos", logos: EVENT_CLIENTS },
 };
 
 const printing: HeroTheme = {
@@ -236,7 +255,7 @@ const printing: HeroTheme = {
     { label: "Roll Labels", icon: "pr-roll" },
     { label: "Window Graphics", icon: "pr-window" },
   ],
-  clients: { caption: "Approved & trusted by leading UAE brands & venues", style: "logos", logos: VENUES },
+  clients: { caption: "Approved & trusted by leading UAE brands", style: "logos", logos: BRAND_CLIENTS },
 };
 
 /** Slide order: stand, events, signage, fence, hoarding, printing. */
