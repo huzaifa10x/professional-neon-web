@@ -60,7 +60,7 @@ export type HeroTheme = {
   cta: Link;
   secondaryCta: Link;
   /** inline: small icon + label row under a divider. cards: boxed icon tiles. */
-  featuresStyle: "inline" | "cards";
+  featuresStyle: "inline" | "cards" | "chips";
   features: { label: string; icon: HeroIconFile }[];
   /** Strip under the banner. venues: one-line bar with marks and names; logos: caption + logo row. */
   clients: { caption: string; style: "venues" | "logos"; logos: ClientLogo[] };
@@ -109,18 +109,18 @@ const signage: HeroTheme = {
   ],
   cta: { label: "Request a Quote Now", href: "/contact-us/" },
   secondaryCta: { label: "View Project Portfolio", href: "/signage/" },
-  featuresStyle: "inline",
+  featuresStyle: "chips",
   features: [
     { label: "3D Illuminated Letters", icon: "sg-letters" },
     { label: "LED Display Signage", icon: "sg-digital" },
     { label: "Rooftop & Facade Signs", icon: "sg-facade" },
-    { label: "Traffic & Wayfinding Signs", icon: "sg-wayfinding" },
+    { label: "Traffic & Wayfinding", icon: "sg-wayfinding" },
     { label: "Acrylic Signage", icon: "sg-acrylic" },
-    { label: "Stainless Steel Signage", icon: "sg-stainless" },
+    { label: "Stainless Steel", icon: "sg-stainless" },
     { label: "Bronze Signage", icon: "sg-bronze" },
     { label: "Aluminum Signage", icon: "sg-aluminum" },
     { label: "Neon Signage", icon: "sg-neon" },
-    { label: "Internal & External Signs", icon: "sg-inout" },
+    { label: "Internal & External", icon: "sg-inout" },
   ],
   clients: {
     caption: "Trusted by leading brands & developers across the UAE",
@@ -241,16 +241,16 @@ const printing: HeroTheme = {
 
 /** Slide order: stand, events, signage, fence, hoarding, printing. */
 /**
- * Each banner: the clean full photo starts a little before the copy ends, and a soft, short
- * overlay in the banner's own colour blends it into the solid area behind the text.
+ * Each banner: the clean full photo fills the banner, and a soft, short overlay in the banner's
+ * own colour keeps the copy on the left readable.
  * dark: dark area and white text instead of white. focus: CSS object-position for the photo
- * (which part of the 3:1 photo stays in view beside the copy).
+ * (which part stays in view when the screen is narrower than the photo).
  */
 export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string }[] = [
-  { image: "/images/hero/banner-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "58% 50%" },
-  { image: "/images/hero/banner-events.webp", alt: "Event venue production and staging by Professional Neon", theme: events, dark: true, focus: "52% 50%" },
-  { image: "/images/hero/banner-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, dark: true, focus: "62% 50%" },
-  { image: "/images/hero/banner-fencing.webp", alt: "Continuous corrugated boundary fencing installed by Professional Neon", theme: fencing, focus: "30% 50%" },
-  { image: "/images/hero/banner-hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, dark: true, focus: "38% 50%" },
-  { image: "/images/hero/banner-printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing, focus: "30% 50%" },
+  { image: "/images/hero/banner-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "70% 50%" },
+  { image: "/images/hero/banner-events.webp", alt: "Event venue production and staging by Professional Neon", theme: events, dark: true, focus: "60% 50%" },
+  { image: "/images/hero/banner-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, dark: true, focus: "70% 50%" },
+  { image: "/images/hero/banner-fencing.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, focus: "60% 50%" },
+  { image: "/images/hero/banner-hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, dark: true, focus: "62% 50%" },
+  { image: "/images/hero/banner-printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing, focus: "62% 50%" },
 ];

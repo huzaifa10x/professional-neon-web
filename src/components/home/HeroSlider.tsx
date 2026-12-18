@@ -51,10 +51,10 @@ const TONES = {
 } as const;
 type Tone = (typeof TONES)[keyof typeof TONES];
 
-/** Soft, tight overlay in the banner's own colour: solid behind the copy, then a short fade
- *  (about 13vw) from where the copy ends (--pl), so the photo shows right beside the text. */
+/** Soft, tight overlay in the banner's own colour over the full-width photo: solid behind most
+ *  of the copy, then a gentle fade around where the copy ends (--pl), like the reference. */
 const overlay = (rgb: string) =>
-  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--pl) - 2vw), rgba(${rgb},0.85) calc(var(--pl) + 1vw), rgba(${rgb},0.45) calc(var(--pl) + 5vw), rgba(${rgb},0.12) calc(var(--pl) + 9vw), rgba(${rgb},0) calc(var(--pl) + 11vw))`;
+  `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) calc(var(--pl) - 12vw), rgba(${rgb},0.88) calc(var(--pl) - 5vw), rgba(${rgb},0.6) var(--pl), rgba(${rgb},0.25) calc(var(--pl) + 7vw), rgba(${rgb},0) calc(var(--pl) + 15vw))`;
 
 /** "static" = first slide on page load: shown at once so it never delays the first paint. */
 type CopyState = "static" | "visible" | "leaving" | "hidden";
@@ -145,7 +145,7 @@ export function HeroSlider() {
       <section
         aria-roledescription="carousel"
         aria-label="Featured work"
-        className="relative isolate aspect-[11/5] overflow-hidden bg-white text-ink [--pl:calc(4.5vw+44%)] lg:aspect-auto lg:h-[max(500px,calc(100vw/3))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
+        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] lg:aspect-auto lg:h-[440px] xl:h-[max(420px,calc(100vw*544/1865))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
@@ -158,7 +158,7 @@ export function HeroSlider() {
           if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));
         }}
       >
-        {/* Backgrounds: each photo from just behind the copy's end to the right edge, under a soft white or dark overlay. */}
+        {/* Backgrounds: each photo full width (zoomed out, as supplied), under a soft white or dark overlay. */}
         <div className="absolute inset-0 -z-10">
           {heroSlides.map((s, idx) =>
             mounted.has(idx) ? (
@@ -171,12 +171,12 @@ export function HeroSlider() {
                   backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
                 }}
               >
-                <div className="absolute inset-y-0 right-0 left-[calc(var(--pl)-6vw)]">
+                <div className="absolute inset-0">
                   <Image
                     src={s.image}
                     alt={idx === bgIndex ? s.alt : ""}
                     fill
-                    sizes="(min-width: 1024px) 70vw, 65vw"
+                    sizes="100vw"
                     quality={85}
                     preload={idx === 0}
                     loading={idx === 0 ? "eager" : "lazy"}
@@ -200,7 +200,7 @@ export function HeroSlider() {
         </div>
 
         {/* Copy: on the solid white or dark area, left of the photo. */}
-        <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-2">
+        <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-6">
           <div
             key={textIndex}
             className="hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)]"
@@ -214,7 +214,7 @@ export function HeroSlider() {
               {slide.badge.text}
             </p>
             <p
-              className={`mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] ${tone.title} lg:mt-3.5 lg:text-[clamp(26px,2.3vw,40px)]`}
+              className={`mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] ${tone.title} lg:mt-2.5 lg:text-[clamp(26px,2.3vw,40px)]`}
             >
               <span
                 className="reveal block"
@@ -230,7 +230,7 @@ export function HeroSlider() {
               </span>
             </p>
             <p
-              className={`reveal mt-[1vw] flex flex-wrap items-center gap-x-[1vw] text-[min(1.9vw,14px)] font-medium leading-snug ${tone.tagline} lg:mt-3 lg:gap-x-2 lg:text-[clamp(13px,1vw,16px)]`}
+              className={`reveal mt-[1vw] flex flex-wrap items-center gap-x-[1vw] text-[min(1.9vw,14px)] font-medium leading-snug ${tone.tagline} lg:mt-2 lg:gap-x-2 lg:text-[clamp(13px,1vw,16px)]`}
               style={{ "--i": i++ } as React.CSSProperties}
             >
               {slide.tagline.map((t, idx) => (
@@ -252,7 +252,7 @@ export function HeroSlider() {
             />
 
             <div
-              className="reveal mt-[1.8vw] flex items-center gap-3 lg:mt-5"
+              className="reveal mt-[1.8vw] flex items-center gap-3 lg:mt-4"
               style={{ "--i": i++ } as React.CSSProperties}
             >
               <Link
@@ -325,59 +325,51 @@ export function HeroSlider() {
         </div>
       </section>
 
-      {/* Client logos for the banner on show. */}
+      {/* Client line for the banner on show: one style for every banner, a cream bar sitting on
+          the banner's yellow line (the "Trusted contractor at major UAE venues" look). */}
       <div
-        className={`border-b border-line bg-white transition-opacity duration-300 ${stripHidden ? "opacity-0" : "opacity-100"}`}
+        className="relative z-10 -mt-[22px] px-[4.5vw] pb-2 lg:px-[6.5vw]"
         aria-live="off"
       >
-        {strip.style === "venues" ? (
-          <div className="flex h-[112px] items-center justify-center overflow-hidden border-y border-brand/40 bg-[#fdf7e1] px-[4.5vw] py-2 sm:h-[100px] lg:h-[80px] 2xl:h-[68px]">
-            <div className="flex flex-wrap items-center justify-center gap-x-8 gap-y-3 lg:gap-x-10">
-              <p className="w-full text-center font-heading text-xs font-bold uppercase tracking-[0.06em] text-ink lg:w-auto lg:text-sm">
-                {strip.caption}
-              </p>
-              <ul className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2 lg:gap-x-8">
-                {strip.logos.map((key) => (
+        <div
+          className={`flex min-h-10 flex-wrap items-center justify-center gap-x-6 gap-y-1.5 rounded-md border border-brand/50 bg-[#fdf7e1] px-4 py-2 shadow-[0_2px_10px_rgba(13,20,24,0.12)] transition-opacity duration-300 lg:h-11 lg:flex-nowrap lg:gap-x-8 lg:py-0 ${stripHidden ? "opacity-0" : "opacity-100"}`}
+        >
+          <p className="w-full shrink-0 text-center font-heading text-[10px] font-bold uppercase tracking-[0.04em] text-ink sm:text-[11px] lg:w-auto lg:text-[11px] xl:text-xs 2xl:text-[13px]">
+            {strip.caption}
+          </p>
+          <ul className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 lg:flex-nowrap lg:gap-x-5 2xl:gap-x-7">
+            {strip.style === "venues"
+              ? strip.logos.map((key) => (
                   <li
                     key={key}
-                    className="flex items-center gap-2 text-xs font-medium text-ink-2 lg:text-sm"
+                    className="flex items-center gap-1.5 whitespace-nowrap text-[11px] font-medium text-ink-2 lg:gap-2 lg:text-[13px]"
                   >
                     <Image
                       src={`/images/hero/logos/mark-${key}.webp`}
                       alt=""
                       width={64}
                       height={64}
-                      className="h-4 w-auto lg:h-6"
+                      className="h-3.5 w-auto lg:h-5"
                     />
                     {clientLogos[key].name}
                   </li>
+                ))
+              : strip.logos.map((key) => (
+                  <li
+                    key={key}
+                    className="flex h-5 w-[52px] items-center justify-center sm:w-[64px] lg:h-6 lg:w-[58px] xl:w-[68px] 2xl:w-[84px]"
+                  >
+                    <Image
+                      src={`/images/hero/logos/${key}.webp`}
+                      alt={clientLogos[key].name}
+                      width={clientLogos[key].width}
+                      height={96}
+                      className="h-auto max-h-full w-auto max-w-full object-contain"
+                    />
+                  </li>
                 ))}
-              </ul>
-            </div>
-          </div>
-        ) : (
-          <div className="flex h-[112px] flex-col items-center justify-center gap-2 overflow-hidden px-[4.5vw] py-2 sm:h-[100px] lg:h-[80px] 2xl:h-[68px] 2xl:flex-row 2xl:gap-8">
-            <p className="text-center text-[10px] font-semibold uppercase tracking-[0.08em] text-muted sm:text-[11px] lg:text-xs 2xl:shrink-0 2xl:whitespace-nowrap">
-              {strip.caption}
-            </p>
-            <ul className="flex max-w-[1240px] flex-wrap items-center justify-center gap-x-4 gap-y-1.5 lg:flex-nowrap lg:gap-x-8">
-              {strip.logos.map((key) => (
-                <li
-                  key={key}
-                  className="flex h-6 w-[64px] items-center justify-center sm:w-[84px] lg:h-8 lg:w-[104px]"
-                >
-                  <Image
-                    src={`/images/hero/logos/${key}.webp`}
-                    alt={clientLogos[key].name}
-                    width={clientLogos[key].width}
-                    height={96}
-                    className="h-auto max-h-full w-auto max-w-full object-contain"
-                  />
-                </li>
-              ))}
-            </ul>
-          </div>
-        )}
+          </ul>
+        </div>
       </div>
     </>
   );
@@ -457,7 +449,7 @@ function Stats({
 }) {
   if (theme.statsStyle === "plain")
     return (
-      <ul className="reveal mt-5 hidden items-stretch lg:flex" style={style}>
+      <ul className="reveal mt-4 hidden items-stretch lg:flex" style={style}>
         {theme.stats.map((st) => (
           <li
             key={st.label}
@@ -480,7 +472,7 @@ function Stats({
   const details = theme.statsStyle === "details";
   return (
     <ul
-      className={`reveal mt-5 hidden flex-wrap gap-y-3 lg:flex ${details ? "gap-x-4 xl:gap-x-5" : "gap-x-6 xl:gap-x-8"}`}
+      className={`reveal mt-4 hidden flex-wrap gap-y-2 lg:flex ${details ? "gap-x-4 xl:gap-x-5" : "gap-x-6 xl:gap-x-8"}`}
       style={style}
     >
       {theme.stats.map((st) => (
@@ -523,11 +515,11 @@ function Features({
 }) {
   if (theme.featuresStyle === "cards")
     return (
-      <ul className="reveal mt-5 hidden gap-2.5 lg:flex xl:gap-3" style={style}>
+      <ul className="reveal mt-4 hidden gap-2.5 lg:flex xl:gap-3" style={style}>
         {theme.features.map((f) => (
           <li
             key={f.label}
-            className={`flex h-[76px] w-[92px] flex-col items-center justify-center gap-1.5 rounded-lg border px-1.5 text-center text-[11px] font-medium leading-tight xl:h-[84px] xl:w-[104px] xl:text-xs ${tone.card}`}
+            className={`flex h-[70px] w-[92px] flex-col items-center justify-center gap-1.5 rounded-lg border px-1.5 text-center text-[11px] font-medium leading-tight xl:h-[76px] xl:w-[104px] xl:text-xs ${tone.card}`}
           >
             <HeroIcon
               name={f.icon}
@@ -538,12 +530,26 @@ function Features({
         ))}
       </ul>
     );
+  if (theme.featuresStyle === "chips")
+    return (
+      <ul className="reveal mt-4 hidden w-[min(54vw,640px)] flex-wrap gap-1.5 lg:flex xl:w-[600px] 2xl:w-[640px]" style={style}>
+        {theme.features.map((f) => (
+          <li
+            key={f.label}
+            className={`flex h-6 items-center gap-1.5 whitespace-nowrap rounded-md border px-2 text-[10px] font-medium xl:h-7 xl:text-[11px] 2xl:gap-2 2xl:px-2.5 2xl:text-xs ${tone.card}`}
+          >
+            <HeroIcon name={f.icon} className={`size-3 xl:size-3.5 ${tone.icon}`} />
+            {f.label}
+          </li>
+        ))}
+      </ul>
+    );
   return (
     <div
-      className={`reveal mt-5 hidden border-t pt-4 lg:block ${tone.rule}`}
+      className={`reveal mt-4 hidden border-t pt-3 lg:block ${tone.rule}`}
       style={style}
     >
-      <ul className="flex flex-wrap gap-x-4 gap-y-2 xl:gap-x-5 2xl:gap-x-6">
+      <ul className="flex flex-wrap gap-x-4 gap-y-1.5 xl:gap-x-5 2xl:gap-x-6">
         {theme.features.map((f) => (
           <li
             key={f.label}
