@@ -49,7 +49,7 @@ const TONES = {
     inlineIcon: "text-brand",
   },
 } as const;
-type Tone = (typeof TONES)[keyof typeof TONES];
+type Tone = Record<keyof (typeof TONES)["light"], string>;
 
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
@@ -134,7 +134,17 @@ export function HeroSlider() {
   }, [paused, goTo]);
 
   const slide = heroSlides[textIndex].theme;
-  const tone: Tone = heroSlides[textIndex].dark ? TONES.dark : TONES.light;
+  const baseTone: Tone = heroSlides[textIndex].dark ? TONES.dark : TONES.light;
+  // Copy straight on a photo: plain black text throughout, no gold.
+  const tone: Tone = heroSlides[textIndex].bleed
+    ? {
+        ...baseTone,
+        badge: "border-ink/35 bg-white/75 text-ink",
+        accent: "text-ink",
+        tagline: "text-ink",
+        dot: "text-ink",
+      }
+    : baseTone;
   let i = 0; // stagger index for .reveal items
 
   const strip = slide.clients;
