@@ -165,16 +165,20 @@ export function HeroSlider() {
             mounted.has(idx) ? (
               <div
                 key={s.image}
-                className="hero-bg absolute inset-0"
+                className="hero-bg absolute inset-0 [container-type:size]"
                 data-active={idx === bgIndex}
                 aria-hidden={idx !== bgIndex}
-                style={{
-                  backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
-                }}
+                style={
+                  {
+                    backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
+                    "--r": s.full,
+                  } as React.CSSProperties
+                }
               >
                 <div
-                  className="absolute inset-y-0 aspect-[1865/544]"
+                  className="absolute inset-y-0"
                   style={{
+                    aspectRatio: s.full ?? 1865 / 544,
                     right: `-${s.shift ?? 0}%`,
                     minWidth: `calc(100% - var(--il) + ${s.shift ?? 0}%)`,
                   }}
@@ -194,7 +198,7 @@ export function HeroSlider() {
                 </div>
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0"
+                  className={`pointer-events-none absolute inset-0 ${s.full ? "lg:[--il:max(calc(100cqw-100cqh*var(--r)),calc(var(--pl)-21.4vw))] lg:[--fw:calc(100cqh*var(--r)*0.3)]" : ""}`}
                   style={{
                     background: overlay(
                       s.dark ? TONES.dark.fade : TONES.light.fade,
