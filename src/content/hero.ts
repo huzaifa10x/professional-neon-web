@@ -59,6 +59,8 @@ export type HeroTheme = {
   title: [string, string];
   /** Second title line in gold. */
   accent: boolean;
+  /** Second title line set smaller, for a long line that would otherwise wrap and overflow the banner. */
+  smallAccent?: boolean;
   tagline: string[];
   /**
    * figures: big number + small label, with icon.
@@ -233,24 +235,29 @@ const events: HeroTheme = {
 
 const printing: HeroTheme = {
   badge: { text: "Premium large format & sticker printing in the UAE", icon: "star" },
-  title: ["High-Impact Large Format &", "Custom Sticker Printing in UAE"],
+  title: ["High-Impact Branding", "Large Format Banner & Sticker Printing in UAE"],
   accent: true,
-  tagline: ["In-House Production", "Outdoor Banners & Vehicle Graphics", "Custom Die-Cut Stickers & Labels"],
+  smallAccent: true,
+  tagline: ["In-House Printing", "Outdoor Stickers & Banners", "Vehicle Graphics", "Flex Printing", "Sticker Cutting"],
   statsStyle: "figures",
   stats: [
-    { value: "15+", label: "Years Experience", icon: "pr-award" },
+    { value: "20+", label: "Years Experience", icon: "pr-award" },
     { value: "10,000+", label: "Completed Projects", icon: "pr-box" },
     { value: "100%", label: "In-House Sharjah Facility", icon: "pr-facility" },
   ],
-  cta: { label: "Request Print Quote", href: "/contact-us/" },
-  secondaryCta: { label: "View Print Portfolio", href: "/portfolios/" },
+  cta: { label: "Request for Quote Now", href: "/contact-us/" },
+  secondaryCta: { label: "View Branding Projects", href: "/portfolios/" },
   featuresStyle: "inline",
   features: [
-    { label: "Banners & Flex", icon: "pr-banner" },
-    { label: "Vinyl Wraps", icon: "pr-vinyl" },
-    { label: "Die-Cut Stickers", icon: "pr-sticker" },
-    { label: "Roll Labels", icon: "pr-roll" },
+    { label: "Sticker Printing", icon: "pr-sticker" },
+    { label: "Banner Printing", icon: "pr-banner" },
+    { label: "Flex Printing", icon: "fh-printer" },
+    { label: "Vehicle Branding", icon: "pr-vinyl" },
+    { label: "Sticker Cutting", icon: "pr-cutting" },
     { label: "Window Graphics", icon: "pr-window" },
+    { label: "Flag Printing", icon: "ev-flags" },
+    { label: "Canvas Printing", icon: "pr-canvas" },
+    { label: "UV Printing", icon: "pr-uv" },
   ],
   clients: { caption: "Approved & trusted by leading UAE brands", style: "logos", logos: BRAND_CLIENTS },
 };

@@ -230,7 +230,7 @@ export function HeroSlider() {
                 {slide.title[0]}
               </span>
               <span
-                className={`reveal block ${slide.accent ? tone.accent : ""}`}
+                className={`reveal block ${slide.accent ? tone.accent : ""} ${slide.smallAccent ? "mt-[0.15em] text-[0.62em] leading-[1.25] tracking-normal" : ""}`}
                 style={{ "--i": i++ } as React.CSSProperties}
               >
                 {slide.title[1]}
