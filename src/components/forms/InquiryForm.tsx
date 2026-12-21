@@ -50,6 +50,22 @@ type Status = "idle" | "submitting" | "success" | "error";
 const FALLBACK_ERROR = `Sorry, your message could not be sent. Please try again, or email ${contact.email} or call ${contact.phones.landline.display}.`;
 const SUCCESS = "Thank you! Your message has been sent. Our team will get back to you as soon as possible.";
 
+// Accept UAE mobile and landline numbers only; the country code is shown separately in the field.
+function normalizeUAEPhone(value: string): string | null {
+  let digits = value.replace(/\D/g, "");
+
+  if (digits.startsWith("00971")) digits = digits.slice(5);
+  else if (digits.startsWith("971")) digits = digits.slice(3);
+
+  if (digits.startsWith("0")) digits = digits.slice(1);
+
+  const mobile = /^5[024568]\d{7}$/;
+  const landline = /^[234679]\d{7}$/;
+
+  return mobile.test(digits) || landline.test(digits) ? `+971${digits}` : null;
+}
+
+
 const styles = {
   default: {
     input:
@@ -104,6 +120,9 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
   };
 
   function update(name: InquiryField, value: string) {
+    if (name === "phone") {
+      value = value.replace(/[^\d+\s()-]/g, "").slice(0, 24);
+    }
     setValues((v) => ({ ...v, [name]: value }));
     if (status === "success" || status === "error") {
       setStatus("idle");
@@ -117,6 +136,10 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
     setAttempted(true);
 
     const found = validateInquiry(values);
+    const normalizedPhone = values.phone.trim() ? normalizeUAEPhone(values.phone) : "";
+    if (values.phone.trim() && !normalizedPhone) {
+      found.phone = "Please enter a valid UAE phone number (e.g. 50 123 4567). Only UAE numbers are accepted.";
+    }
     if (captchaOn && !captchaToken) {
       found.captcha =
         captchaStatus === "failed"
@@ -136,7 +159,7 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
     setFeedback("");
     try {
       // Real POST to the CMS form; success is only shown when the server accepts it.
-      const data = await submitInquiry(values);
+      const data = await submitInquiry({ ...values, phone: normalizedPhone || "" });
       setValues(emptyInquiry);
       setErrors({});
       setAttempted(false);
@@ -179,21 +202,52 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
                 {f.label}
                 {f.required ? "" : " (optional)"}
               </label>
-              <input
-                id={fid(f.name)}
-                name={f.name}
-                type={f.type}
-                inputMode={f.type === "tel" ? "tel" : undefined}
-                placeholder={f.label}
-                autoComplete={f.autoComplete}
-                required={f.required}
-                maxLength={f.name === "name" ? 200 : 254}
-                value={values[f.name]}
-                onChange={(e) => update(f.name, e.target.value)}
-                aria-invalid={!!visibleErrors[f.name]}
-                aria-describedby={describe(f.name)}
-                className={s.input}
-              />
+              {f.name === "phone" ? (
+                <div className="relative min-w-0 flex-1">
+                  <div
+                    className={`absolute inset-y-0 left-0 z-10 flex items-center gap-2 rounded-l-lg border-r px-3.5 ${
+                      variant === "dark"
+                        ? "border-white/20 bg-white/10 text-white"
+                        : "border-line bg-gray-100 text-ink"
+                    }`}
+                    aria-label="Selected country: United Arab Emirates"
+                    title="United Arab Emirates only"
+                  >
+                    <Image src="/images/icons/uae-flag.png" alt="UAE flag" width={20} height={14} className="size-[20px] object-contain" />
+                    <span className="text-sm font-semibold">+971</span>
+                  </div>
+                  <input
+                    id={fid(f.name)}
+                    name={f.name}
+                    type="tel"
+                    inputMode="tel"
+                    placeholder="50 123 4567"
+                    autoComplete="tel-national"
+                    required={f.required}
+                    maxLength={24}
+                    value={values[f.name]}
+                    onChange={(e) => update(f.name, e.target.value)}
+                    aria-invalid={!!visibleErrors[f.name]}
+                    aria-describedby={describe(f.name)}
+                    className={`${s.input} pl-[112px]`}
+                  />
+                </div>
+              ) : (
+                <input
+                  id={fid(f.name)}
+                  name={f.name}
+                  type={f.type}
+                  placeholder={f.label}
+                  autoComplete={f.autoComplete}
+                  required={f.required}
+                  maxLength={f.name === "name" ? 200 : 254}
+                  value={values[f.name]}
+                  onChange={(e) => update(f.name, e.target.value)}
+                  aria-invalid={!!visibleErrors[f.name]}
+                  aria-describedby={describe(f.name)}
+                  className={s.input}
+                />
+              )}
             </div>
             {errorText(f.name, withIcons ? "ml-16" : "")}
           </div>
