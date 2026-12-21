@@ -271,13 +271,13 @@ const printing: HeroTheme = {
  * dark: dark area and white text instead of white. shift: how far (% of the banner width) the photo slides right, past the right edge,
  * so its centre clears the fade behind the copy. focus: CSS object-position for the photo
  * (which part stays in view when the screen is narrower than the photo).
- * bleed: the photo fills the whole banner, behind the copy too, under a light veil on the copy's side.
+ * bleed: the photo fills the whole banner, behind the copy too, with no fade over it.
  */
 export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string; shift?: number; bleed?: boolean }[] = [
   { image: "/images/hero/banner-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "70% 50%" },
   { image: "/images/hero/banner-events.webp", alt: "Event venue production and staging by Professional Neon", theme: events, shift: 12, dark: true, focus: "60% 50%" },
   { image: "/images/hero/banner-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, shift: 10, dark: true, focus: "70% 50%" },
-  { image: "/images/hero/banner-fence.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, bleed: true, focus: "50% 62%" },
+  { image: "/images/hero/banner-fence.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, bleed: true, focus: "50% 0%" },
   { image: "/images/hero/banner-hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, shift: 12, dark: true, focus: "62% 50%" },
   { image: "/images/hero/banner-printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing, shift: 14, focus: "62% 50%" },
 ];

@@ -53,10 +53,6 @@ type Tone = (typeof TONES)[keyof typeof TONES];
 
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
-/** Full-bleed banners: the photo runs behind the copy, so only a veil sits over the copy's side. */
-const veil = (rgb: string) =>
-  `linear-gradient(90deg, rgba(${rgb},0.9) 0%, rgba(${rgb},0.86) calc(var(--pl) - 14vw), rgba(${rgb},0.55) calc(var(--pl) - 2vw), rgba(${rgb},0.15) calc(var(--pl) + 8vw), rgba(${rgb},0) calc(var(--pl) + 16vw))`;
-
 const overlay = (rgb: string) =>
   `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) var(--il), rgba(${rgb},0.9) calc(var(--il) + var(--fw) * 0.25), rgba(${rgb},0.6) calc(var(--il) + var(--fw) * 0.5), rgba(${rgb},0.25) calc(var(--il) + var(--fw) * 0.75), rgba(${rgb},0.02) calc(var(--il) + var(--fw)), rgba(${rgb},0.02) 100%)`;
 
@@ -200,11 +196,13 @@ export function HeroSlider() {
                     style={{ objectPosition: s.focus ?? "50% 50%" }}
                   />
                 </div>
+                {/* Full-bleed photos carry no fade on desktop; phones and tablets keep one, as the
+                    copy there sits straight on the photo. */}
                 <div
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-0"
+                  className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
                   style={{
-                    background: (s.bleed ? veil : overlay)(
+                    background: overlay(
                       s.dark ? TONES.dark.fade : TONES.light.fade,
                     ),
                   }}
@@ -218,7 +216,7 @@ export function HeroSlider() {
         <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-6">
           <div
             key={textIndex}
-            className="hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)]"
+            className={`hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : ""}`}
             data-state={copyState}
           >
             <p
@@ -263,11 +261,12 @@ export function HeroSlider() {
             <Stats
               theme={slide}
               tone={tone}
+              boxed={heroSlides[textIndex].bleed}
               style={{ "--i": i++ } as React.CSSProperties}
             />
 
             <div
-              className="reveal mt-[1.8vw] flex items-center gap-3 lg:mt-4"
+              className="reveal mt-[1.8vw] flex items-center gap-3 [text-shadow:none] lg:mt-4"
               style={{ "--i": i++ } as React.CSSProperties}
             >
               <Link
@@ -456,10 +455,13 @@ function BadgeIcon({ name }: { name: HeroTheme["badge"]["icon"] }) {
 function Stats({
   theme,
   tone,
+  boxed,
   style,
 }: {
   theme: HeroTheme;
   tone: Tone;
+  /** Solid white backing, for copy that sits straight on a photo. */
+  boxed?: boolean;
   style: React.CSSProperties;
 }) {
   if (theme.statsStyle === "plain")
@@ -487,7 +489,7 @@ function Stats({
   const details = theme.statsStyle === "details";
   return (
     <ul
-      className={`reveal mt-4 hidden flex-wrap gap-y-2 lg:flex ${details ? "gap-x-4 xl:gap-x-5" : "gap-x-6 xl:gap-x-8"}`}
+      className={`reveal mt-4 hidden flex-wrap gap-y-2 lg:flex ${details ? "gap-x-4 xl:gap-x-5" : "gap-x-6 xl:gap-x-8"} ${boxed ? "w-fit rounded-lg bg-white px-2.5 py-1.5 shadow-[0_2px_6px_rgba(13,23,29,0.12)] [text-shadow:none] !gap-x-3" : ""}`}
       style={style}
     >
       {theme.stats.map((st) => (
@@ -547,7 +549,7 @@ function Features({
     );
   if (theme.featuresStyle === "badges")
     return (
-      <ul className="reveal mt-4 hidden gap-2.5 lg:flex xl:gap-3" style={style}>
+      <ul className="reveal mt-4 hidden gap-2.5 [text-shadow:none] lg:flex xl:gap-3" style={style}>
         {theme.features.map((f) => (
           <li
             key={f.label}
