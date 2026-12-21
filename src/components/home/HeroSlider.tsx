@@ -3,7 +3,9 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Fragment, useCallback, useEffect, useRef, useState } from "react";
+import { SocialIcon } from "@/components/icons";
 import { clientLogos, heroSlides, type HeroTheme } from "@/content/hero";
+import { contact } from "@/lib/site";
 
 const AUTOPLAY_MS = 7000;
 /** Outgoing copy fades out first… */
@@ -303,6 +305,16 @@ export function HeroSlider() {
               >
                 {slide.secondaryCta.label}
               </Link>
+              <a
+                href={contact.whatsapp}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Chat with us on WhatsApp"
+                className="inline-flex h-[min(6vw,44px)] shrink-0 items-center gap-2 whitespace-nowrap rounded-[min(0.8vw,6px)] bg-[#25D366] px-[min(1.6vw,12px)] font-heading text-[13px] font-semibold text-white shadow-sm transition duration-300 hover:brightness-105 lg:h-11 lg:rounded-md lg:px-3 xl:px-5 xl:text-[15px]"
+              >
+                <SocialIcon name="whatsapp" className="size-[min(3.2vw,20px)] lg:size-5" />
+                <span className="hidden xl:inline">WhatsApp</span>
+              </a>
             </div>
 
             <Features
