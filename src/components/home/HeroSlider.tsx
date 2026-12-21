@@ -541,6 +541,26 @@ function Features({
         ))}
       </ul>
     );
+  if (theme.featuresStyle === "badges")
+    return (
+      <ul className="reveal mt-4 hidden gap-2.5 lg:flex xl:gap-3" style={style}>
+        {theme.features.map((f) => (
+          <li
+            key={f.label}
+            className="relative flex h-[74px] w-[92px] flex-col items-center overflow-hidden rounded-lg border border-black/10 bg-white px-1 text-center text-[11px] font-semibold leading-[1.15] text-ink shadow-[0_2px_6px_rgba(13,23,29,0.12)] xl:h-[82px] xl:w-[106px] xl:text-xs xl:leading-[1.15]"
+          >
+            <span
+              aria-hidden="true"
+              className="absolute inset-x-0 top-0 h-[26px] bg-brand xl:h-[30px]"
+            />
+            <span className="relative mt-1.5 grid size-9 shrink-0 place-items-center rounded-full border-2 border-brand bg-white xl:size-10">
+              <HeroIcon name={f.icon} className="size-5 text-ink xl:size-6" />
+            </span>
+            <span className="flex flex-1 items-center">{f.label}</span>
+          </li>
+        ))}
+      </ul>
+    );
   if (theme.featuresStyle === "chips")
     return (
       <ul className="reveal mt-4 hidden w-[min(54vw,640px)] flex-wrap gap-1.5 lg:flex xl:w-[600px] 2xl:w-[640px]" style={style}>

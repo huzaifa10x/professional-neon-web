@@ -71,8 +71,9 @@ export type HeroTheme = {
   stats: { value: string; label: string; icon?: HeroIconFile }[];
   cta: Link;
   secondaryCta: Link;
-  /** inline: small icon + label row under a divider. cards: boxed icon tiles. */
-  featuresStyle: "inline" | "cards" | "chips";
+  /** inline: small icon + label row under a divider. cards: boxed icon tiles.
+   *  badges: white tiles with a solid yellow top band and the icon in a round badge on it. */
+  featuresStyle: "inline" | "cards" | "chips" | "badges";
   features: { label: string; icon: HeroIconFile }[];
   /** Strip under the banner. venues: one-line bar with marks and names; logos: caption + logo row. */
   clients: { caption: string; style: "venues" | "logos"; logos: ClientLogo[] };
@@ -157,7 +158,7 @@ const fencing: HeroTheme = {
   ],
   cta: { label: "Request for Quote Now", href: "/contact-us/" },
   secondaryCta: { label: "View Fence Projects", href: "/portfolio/fencing-hoardings/" },
-  featuresStyle: "cards",
+  featuresStyle: "badges",
   features: [
     { label: "Site Hoardings", icon: "pr-banner" },
     { label: "PVC Eco Fence", icon: "fh-pvc-fence" },
