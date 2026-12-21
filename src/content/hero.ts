@@ -72,9 +72,10 @@ export type HeroTheme = {
   cta: Link;
   secondaryCta: Link;
   /** inline: small icon + label row under a divider. cards: boxed icon tiles.
-   *  badges: white tiles with a solid yellow top band and the icon in a round badge on it. */
-  featuresStyle: "inline" | "cards" | "chips" | "badges";
-  features: { label: string; icon: HeroIconFile }[];
+   *  badges: white tiles with a solid yellow top band and the icon in a round badge on it.
+   *  buttons: three-column grid of solid yellow buttons (icon, label, arrow), each a link. */
+  featuresStyle: "inline" | "cards" | "chips" | "badges" | "buttons";
+  features: { label: string; icon: HeroIconFile; href?: string }[];
   /** Strip under the banner. venues: one-line bar with marks and names; logos: caption + logo row. */
   clients: { caption: string; style: "venues" | "logos"; logos: ClientLogo[] };
 };
@@ -248,7 +249,7 @@ const printing: HeroTheme = {
   ],
   cta: { label: "Request for Quote Now", href: "/contact-us/" },
   secondaryCta: { label: "View Branding Projects", href: "/portfolios/" },
-  featuresStyle: "inline",
+  featuresStyle: "buttons",
   features: [
     { label: "Sticker Printing", icon: "pr-sticker" },
     { label: "Banner Printing", icon: "pr-banner" },
@@ -270,14 +271,13 @@ const printing: HeroTheme = {
  * dark: dark area and white text instead of white. shift: how far (% of the banner width) the photo slides right, past the right edge,
  * so its centre clears the fade behind the copy. focus: CSS object-position for the photo
  * (which part stays in view when the screen is narrower than the photo).
- * full: width / height of a photo that must show whole. On desktop it then sits against the right
- * edge at its own proportions, top to bottom, and the fade starts at the photo's own left edge.
+ * bleed: the photo fills the whole banner, behind the copy too, under a light veil on the copy's side.
  */
-export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string; shift?: number; full?: number }[] = [
+export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string; shift?: number; bleed?: boolean }[] = [
   { image: "/images/hero/banner-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "70% 50%" },
   { image: "/images/hero/banner-events.webp", alt: "Event venue production and staging by Professional Neon", theme: events, shift: 12, dark: true, focus: "60% 50%" },
   { image: "/images/hero/banner-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, shift: 10, dark: true, focus: "70% 50%" },
-  { image: "/images/hero/banner-fencing.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, full: 1567 / 640 },
+  { image: "/images/hero/banner-fence.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, bleed: true, focus: "50% 62%" },
   { image: "/images/hero/banner-hoarding.webp", alt: "Printed construction hoarding with UAE flag artwork", theme: hoarding, shift: 12, dark: true, focus: "62% 50%" },
   { image: "/images/hero/banner-printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing, shift: 14, focus: "62% 50%" },
 ];

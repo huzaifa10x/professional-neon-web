@@ -53,6 +53,10 @@ type Tone = (typeof TONES)[keyof typeof TONES];
 
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
+/** Full-bleed banners: the photo runs behind the copy, so only a veil sits over the copy's side. */
+const veil = (rgb: string) =>
+  `linear-gradient(90deg, rgba(${rgb},0.9) 0%, rgba(${rgb},0.86) calc(var(--pl) - 14vw), rgba(${rgb},0.55) calc(var(--pl) - 2vw), rgba(${rgb},0.15) calc(var(--pl) + 8vw), rgba(${rgb},0) calc(var(--pl) + 16vw))`;
+
 const overlay = (rgb: string) =>
   `linear-gradient(90deg, rgb(${rgb}) 0%, rgb(${rgb}) var(--il), rgba(${rgb},0.9) calc(var(--il) + var(--fw) * 0.25), rgba(${rgb},0.6) calc(var(--il) + var(--fw) * 0.5), rgba(${rgb},0.25) calc(var(--il) + var(--fw) * 0.75), rgba(${rgb},0.02) calc(var(--il) + var(--fw)), rgba(${rgb},0.02) 100%)`;
 
@@ -145,7 +149,7 @@ export function HeroSlider() {
       <section
         aria-roledescription="carousel"
         aria-label="Featured work"
-        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] [--il:calc(var(--pl)-20vw)] [--fw:26vw] lg:[--il:calc(var(--pl)-12vw)] lg:[--fw:18vw] lg:aspect-auto lg:h-[max(428px,calc(100vw*544/1865))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
+        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] [--il:calc(var(--pl)-20vw)] [--fw:26vw] lg:[--il:calc(var(--pl)-12vw)] lg:[--fw:18vw] lg:aspect-auto lg:h-[max(456px,calc(100vw*544/1865))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
         onMouseEnter={() => setPaused(true)}
         onMouseLeave={() => setPaused(false)}
         onFocus={() => setPaused(true)}
@@ -165,23 +169,23 @@ export function HeroSlider() {
             mounted.has(idx) ? (
               <div
                 key={s.image}
-                className="hero-bg absolute inset-0 [container-type:size]"
+                className="hero-bg absolute inset-0"
                 data-active={idx === bgIndex}
                 aria-hidden={idx !== bgIndex}
-                style={
-                  {
-                    backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
-                    "--r": s.full,
-                  } as React.CSSProperties
-                }
+                style={{
+                  backgroundColor: `rgb(${s.dark ? TONES.dark.fade : TONES.light.fade})`,
+                }}
               >
                 <div
-                  className="absolute inset-y-0"
-                  style={{
-                    aspectRatio: s.full ?? 1865 / 544,
-                    right: `-${s.shift ?? 0}%`,
-                    minWidth: `calc(100% - var(--il) + ${s.shift ?? 0}%)`,
-                  }}
+                  className={s.bleed ? "absolute inset-0" : "absolute inset-y-0 aspect-[1865/544]"}
+                  style={
+                    s.bleed
+                      ? undefined
+                      : {
+                          right: `-${s.shift ?? 0}%`,
+                          minWidth: `calc(100% - var(--il) + ${s.shift ?? 0}%)`,
+                        }
+                  }
                 >
                   <Image
                     src={s.image}
@@ -198,9 +202,9 @@ export function HeroSlider() {
                 </div>
                 <div
                   aria-hidden="true"
-                  className={`pointer-events-none absolute inset-0 ${s.full ? "lg:[--il:max(calc(100cqw-100cqh*var(--r)),calc(var(--pl)-21.4vw))] lg:[--fw:calc(100cqh*var(--r)*0.3)]" : ""}`}
+                  className="pointer-events-none absolute inset-0"
                   style={{
-                    background: overlay(
+                    background: (s.bleed ? veil : overlay)(
                       s.dark ? TONES.dark.fade : TONES.light.fade,
                     ),
                   }}
@@ -557,6 +561,37 @@ function Features({
               <HeroIcon name={f.icon} className="size-5 text-ink xl:size-6" />
             </span>
             <span className="flex flex-1 items-center">{f.label}</span>
+          </li>
+        ))}
+      </ul>
+    );
+  if (theme.featuresStyle === "buttons")
+    return (
+      <ul
+        className="reveal mt-3.5 hidden w-[min(46vw,560px)] grid-cols-3 gap-1.5 lg:grid xl:gap-2"
+        style={style}
+      >
+        {theme.features.map((f) => (
+          <li key={f.label}>
+            <Link
+              href={f.href ?? theme.cta.href}
+              className="group flex h-7 items-center gap-1.5 rounded-md border border-[#d99a00]/60 bg-gradient-to-br from-[#ffd033] to-[#f7b500] px-2 font-heading text-[11px] font-bold text-ink shadow-[0_1px_3px_rgba(13,23,29,0.15)] transition hover:from-[#ffc61a] hover:to-[#eaa800] xl:h-8 xl:gap-2 xl:px-2.5 xl:text-xs"
+            >
+              <HeroIcon name={f.icon} className="size-4 xl:size-[18px]" />
+              <span className="whitespace-nowrap">{f.label}</span>
+              <svg
+                viewBox="0 0 16 16"
+                className="ml-auto size-3 shrink-0 opacity-60 transition-transform group-hover:translate-x-0.5"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.6"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M3.3 8h9.4M8.7 4l4 4-4 4" />
+              </svg>
+            </Link>
           </li>
         ))}
       </ul>
