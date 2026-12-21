@@ -20,6 +20,13 @@ export type LandingPage = {
   /** Heading level of each repeated block, matching the live page. */
   tags: { aboutEyebrow: HeadingTag; introHeading: HeadingTag; consult: HeadingTag; eyebrow: HeadingTag; why: HeadingTag; cta: HeadingTag };
   introHeading: string;
+  /** Replaces the shared intro text, video and second button with this page's own copy, project photo and three facts. */
+  intro?: {
+    text: string;
+    image: { src: string; alt: string };
+    second: { label: string; href: string };
+    facts: { icon: "award" | "factory" | "pin"; title: string; note: string }[];
+  };
   solutions: { eyebrow: string; heading: string };
   /** Project photos shown in the solutions carousel. */
   gallery: { src: string; alt: string }[];
@@ -74,9 +81,9 @@ export const landingPages: LandingPage[] = [
     "path": "/exhibition-stands-dubai/",
     "title": "Exhibition Stand Contractor in Dubai | Professional Neon",
     "description": "Professional exhibition stand contractor in Dubai. Custom trade show displays, booth design & construction. Contact us for exhibition solutions.",
-    "banner": "Exhibition Stand Design Company in Dubai",
+    "banner": "Exhibition Stand Company In UAE",
     "bannerAs": "h1",
-    "bannerImage": "/images/hero/slide-06.webp",
+    "bannerImage": "/images/hero/banner-exhibition.webp",
     "crumb": "Exhibition",
     "tags": {
       "aboutEyebrow": "p",
@@ -86,7 +93,17 @@ export const landingPages: LandingPage[] = [
       "why": "p",
       "cta": "h2"
     },
-    "introHeading": "Dubai's trusted Exhibition Stand Experts Since 2007",
+    "introHeading": "Your Trusted Exhibition Stand Design & Build Partner in Dubai",
+    "intro": {
+      "text": "Creative exhibition stands, custom fabrication and professional installation across the UAE.",
+      "image": { "src": "/images/home/services/branding.webp", "alt": "Custom exhibition stand with reception counter and display screen, built by Professional Neon" },
+      "second": { "label": "View Projects", "href": "/portfolio/event-backdrop/" },
+      "facts": [
+        { "icon": "award", "title": "Since 2007", "note": "Company experience" },
+        { "icon": "factory", "title": "Fabrication", "note": "Production capabilities" },
+        { "icon": "pin", "title": "Across UAE", "note": "Service coverage" }
+      ]
+    },
     "solutions": {
       "eyebrow": "Exhibition",
       "heading": "💡 Exhibition Stand Suppliers in Dubai - Our Exhibition Solutions"
@@ -144,87 +161,215 @@ export const landingPages: LandingPage[] = [
     "article": [
       {
         "type": "h2",
-        "text": "Leading Exhibition Stand Contractor in Dubai"
+        "text": "Leading Exhibition Stand Contractor in UAE"
       },
       {
         "type": "p",
-        "text": "Professional Neon is your trusted exhibition stand design company in Dubai that creates an impact through strong design and perfect execution for companies. We have been assisting brands in showcasing their company at trade shows and exhibitions by designing booths that strike creative design, functionality and longevity for the booth."
+        "text": "Professional Neon is a trusted exhibition stand contractor in UAE, providing professional exhibition stand design, fabrication and installation services for businesses across the UAE. As an experienced exhibition stand design company in Dubai, we create customized exhibition booths that help brands attract visitors, showcase their products and establish a strong presence at trade shows, exhibitions and corporate events."
       },
       {
         "type": "p",
-        "text": "During the design and construction of the stands our team engages with our clients. We build a stand that serves the purpose to draw attention. They express the core value of your brand. Our exhibition stand contractor Dubai remains a valued partner to companies looking to ensure meaningful presence at any exhibit or configuration."
+        "text": "Our team works closely with clients to understand their brand identity, business objectives and exhibition requirements. From creative concepts and 3D exhibition stand design to manufacturing and final installation, we deliver complete exhibition stand design and build solutions in Dubai that combine creativity, functionality and quality craftsmanship."
+      },
+      {
+        "type": "p",
+        "text": "Whether you are looking for a reliable exhibition stand builder in Dubai, a custom exhibition booth manufacturer or a professional exhibition stand fabrication company, Professional Neon provides tailored solutions designed around your brand and project requirements."
       },
       {
         "type": "h2",
-        "text": "Custom Exhibition Stand Design & Build"
+        "text": "Custom Exhibition Stand Design & Build in Dubai"
       },
       {
         "type": "p",
-        "text": "We are an experienced exhibition stand design company in Dubai. Professional Neon specializes in developing tailor-made solutions for every client. The process begins with a detailed consultation to understand your brand objectives, target audience, and event requirements. Our designers then translate your vision into practical 3D concepts. They ensure that every element works cohesively to deliver maximum impact."
+        "text": "Professional Neon specializes in custom exhibition stand design in Dubai, developing unique exhibition booths that reflect your brand identity and create a memorable impression. Our process begins with a detailed consultation to understand your objectives, target audience, exhibition space, design preferences and budget."
       },
       {
         "type": "p",
-        "text": "When it comes to materials, Our exhibition stand design company in Dubai uses only high-quality and durable parts. Our designs withstand the demands of frequent transport, setup, and challenging weather conditions. From lightweight aluminum frames to premium panels and finishes, every detail is chosen to balance strength and aesthetics. Whether you require a modular solution for multiple events or a one-time custom build, we are the best choice."
+        "text": "Our creative team transforms your ideas into professional 3D exhibition stand designs, allowing you to visualize your booth before manufacturing begins. Every element, including booth layout, branding, display counters, lighting and visitor areas, is carefully planned to create an attractive and functional exhibition environment."
       },
       {
         "type": "p",
-        "text": "Professional Neon also adds branding elements such as large-format prints, lighting effects, and AV technology to enhance visibility. As one of the leading exhibition stand suppliers in Dubai, our priority is to ensure your booth looks outstanding and also functions easily during busy trade show hours."
+        "text": "As a professional exhibition stand design and build company in Dubai, we focus on using quality materials and durable components to deliver visually appealing and practical exhibition structures. From lightweight aluminium frames and customized panels to premium finishes and branded display elements, our solutions are developed to meet different exhibition requirements."
       },
       {
         "type": "p",
-        "text": "As per our clients our work has always exceeded their expectations. Our design team understood exactly what they needed. We delivered a stand that was creative and practical, helping them to attract a large number of visitors."
+        "text": "Whether you need a custom exhibition stand builder in Dubai for a major trade show, a modular exhibition booth for multiple events or a large-scale branded exhibition structure, we provide customized solutions to suit your business needs."
+      },
+      {
+        "type": "p",
+        "text": "We also integrate large-format printing, illuminated signage, LED lighting, creative graphics and audiovisual technology to enhance your exhibition booth. As one of the experienced exhibition stand suppliers in Dubai, our focus is on delivering exhibition stands that combine impressive visual presentation with practical functionality."
       },
       {
         "type": "h2",
-        "text": "Our Exhibition Services"
+        "text": "Our Exhibition Stand Design & Fabrication Services"
       },
       {
         "type": "p",
-        "text": "As your exhibition stand contractor in Dubai, we provide complete exhibition services that consider all stages of the project. Our services include manufacturing, installation, and project management services altogether to provide assurance to the customers and a wonderful result."
+        "text": "As a full-service exhibition stand contractor in Dubai, Professional Neon offers comprehensive exhibition solutions, including custom booth design, stand manufacturing, fabrication, branding, transportation, installation and project management."
+      },
+      {
+        "type": "p",
+        "text": "Our exhibition services are designed to support businesses throughout the different stages of their exhibition projects, from the initial concept to the final installation."
       },
       {
         "type": "h3",
-        "text": "Trade Show Display Solutions"
+        "text": "Trade Show Booth Design & Display Solutions"
       },
       {
         "type": "p",
-        "text": "Attending trade shows is a competitive environment, so it is essential to work with exhibition stand suppliers in Dubai that understand the way things work. Professional Neon creates display solutions that capture the uniqueness of your brand, whether it be a modern product-centric booth or a sensory experiential stand. Available throughout our business are materials engineered for optimal durability and resistance to weather, which promote your space to remain intact and aesthetically neutral even under heavy foot traffic."
+        "text": "Trade shows and exhibitions provide valuable opportunities for businesses to introduce their products, connect with potential customers and strengthen their market presence. Professional Neon provides professional trade show booth design in Dubai, creating customized exhibition displays that help brands stand out in competitive exhibition environments."
       },
       {
         "type": "p",
-        "text": "The timeline for trade show display delivery is purposely organized in alignment with event schedules. We ensure our elements are not only designed, but signed off well in advance, while production and installation adhere to designated timelines. This way we allow our clients to concentrate on their participation and have zero last minute stress."
+        "text": "Our trade show exhibition solutions include branded exhibition booths, promotional backdrops, customized display counters, product presentation areas and attractive visual branding."
+      },
+      {
+        "type": "p",
+        "text": "We carefully consider booth layout, graphics, lighting, materials and display arrangements to create an engaging exhibition space that represents your business professionally."
+      },
+      {
+        "type": "p",
+        "text": "Whether you require a custom trade show booth, promotional exhibition display or branded exhibition setup, our team provides tailored solutions to meet your event requirements."
       },
       {
         "type": "h3",
-        "text": "Exhibition Stand Manufacturing"
+        "text": "Exhibition Stand Manufacturing & Fabrication"
       },
       {
         "type": "p",
-        "text": "Among exhibition stand manufacturers Dubai, Professional Neon is exceptional in its dedication to quality. Our modern workshop is equipped to perform CNC routing, laser cutting, large-format printing, and much more through which we are able to build highly customized stands. Each phase of the manufacturing process is supervised for precision."
+        "text": "Professional Neon provides professional exhibition stand manufacturing in Dubai for businesses looking for customized exhibition structures and quality fabrication solutions."
       },
       {
         "type": "p",
-        "text": "We are mindful that participating in an exhibition is a substantial investment, so our pricing is both transparent and tailored. While each project is priced according to its size, complexity of design, materials, etc., we ensure our rates are competitive while not sacrificing quality. Clients can get tailored fee quotes from us via our [contact page](/contact-us/)."
+        "text": "Our manufacturing capabilities include CNC routing, laser cutting, large-format printing and customized fabrication. These capabilities allow us to produce exhibition booth structures, display panels, branded components and customized exhibition elements according to approved designs."
+      },
+      {
+        "type": "p",
+        "text": "As an experienced exhibition stand manufacturer in Dubai, we pay attention to material selection, fabrication accuracy, finishing and overall presentation throughout the production process."
+      },
+      {
+        "type": "p",
+        "text": "From individual exhibition display components to complete custom exhibition booths, our focus is on delivering professional manufacturing and finishing solutions."
+      },
+      {
+        "type": "p",
+        "text": "We understand that every exhibition project has different requirements and budget considerations. Our exhibition stand fabrication quotations are tailored according to booth dimensions, design complexity, materials, branding, lighting and installation requirements."
+      },
+      {
+        "type": "p",
+        "text": "If you are searching for exhibition stand manufacturers in Dubai or reliable exhibition stand fabrication companies in UAE, contact Professional Neon to discuss your project and receive a customized quotation through our [Contact Us page](/contact-us/)."
       },
       {
         "type": "h3",
-        "text": "Installation & Project Management"
+        "text": "Modular & Double Decker Exhibition Stands"
       },
       {
         "type": "p",
-        "text": "Creating an exhibition stand involves more than a great design. It requires proper installation and management of the project. Professional Neon provides you with a complete service which can transport, set up, pack the stand down  with great care. Our experienced exhibition stand manufacturers Dubai team on-site keeps a close eye on every little detail. So you can relax and not worry about delays or teething problems."
+        "text": "Professional Neon can also support customized exhibition stand requirements, including modular display structures and larger exhibition booth concepts, according to project specifications."
       },
       {
         "type": "p",
-        "text": "Clients across Dubai, Abu Dhabi and Sharjah appreciate our capability to manage all their projects in a seamless manner. Complete services see clients saving time and cost while ensuring their stands are impressionable. Our superior commitment to customer service allows us to now be recognized as one of the top exhibition stand contractors in Dubai. Our portfolio includes a wide variety of projects across retail, hospitality and real estate. Details from previous customer comments on our web page reflect professionalism, and creativity to every project."
+        "text": "Modular exhibition stands offer flexible display solutions for businesses participating in multiple exhibitions and trade shows. Their adaptable layouts can help businesses reuse and reconfigure display components for different exhibition spaces."
       },
       {
         "type": "p",
-        "text": "Professional Neon is pleased to offer services to customers throughout Dubai, Abu Dhabi, Sharjah, and the UAE. Our service areas highlight our commitment to everyone in our area and our ability to adjust to the requirements of different markets and industries. Whether you are preparing for an international trade fair in Dubai or a corporate exhibition in Abu Dhabi, our team makes sure you’re given specialized assistance to keep you in line with your objectives."
+        "text": "For larger exhibition spaces, double decker exhibition stands provide additional opportunities for product displays, private meeting areas, hospitality spaces and brand presentations."
       },
       {
         "type": "p",
-        "text": "As your full-service exhibition stand contractor Dubai businesses can depend on, we continue to be committed to producing forward-thinking designs that support your brand, last a long time, and leave a lasting impression. If you are interested in learning more about our comprehensive external signage services, we would be happy to help. Don’t hesitate to get in touch with our team by visiting our contact page. They will sit and would like to discuss the details of your upcoming project. We look forward to hearing from you and providing you with excellent exhibition stands that offer a clear picture of what your company and service is about."
+        "text": "Our team can help develop suitable exhibition concepts based on your available space, brand requirements and project budget."
+      },
+      {
+        "type": "h3",
+        "text": "Exhibition Stand Installation & Project Management"
+      },
+      {
+        "type": "p",
+        "text": "A successful exhibition stand requires more than creative design and quality manufacturing. Professional installation, transportation and project coordination are equally important."
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon provides exhibition stand installation in Dubai and project management support to help businesses organize their exhibition requirements efficiently."
+      },
+      {
+        "type": "p",
+        "text": "Our services can include transportation, booth assembly, on-site installation, branding placement, lighting coordination and final presentation checks, depending on the agreed project scope."
+      },
+      {
+        "type": "p",
+        "text": "Our team pays close attention to structural components, finishing, graphics and overall presentation to ensure that the completed exhibition stand reflects the approved design."
+      },
+      {
+        "type": "p",
+        "text": "From initial planning and production coordination to on-site setup and dismantling, we aim to provide a smooth and organized exhibition project experience."
+      },
+      {
+        "type": "p",
+        "text": "If you need a reliable exhibition stand installation company in Dubai, Professional Neon can help coordinate your project requirements."
+      },
+      {
+        "type": "h2",
+        "text": "Exhibition Stand Contractor Serving Dubai, Sharjah & Abu Dhabi"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon provides exhibition stand design and fabrication services across the UAE, serving businesses in Dubai, Sharjah, Abu Dhabi and other locations."
+      },
+      {
+        "type": "p",
+        "text": "Whether you are preparing for an international trade fair in Dubai, a corporate exhibition in Abu Dhabi or a promotional event in Sharjah, our team works to understand your requirements and develop suitable exhibition solutions."
+      },
+      {
+        "type": "p",
+        "text": "Our experience in signage manufacturing, branding, fabrication and event production also allows us to support different aspects of exhibition presentation."
+      },
+      {
+        "type": "p",
+        "text": "From customized exhibition booths and branded backdrops to display structures and integrated visual branding, we provide solutions that help businesses present their brands professionally."
+      },
+      {
+        "type": "p",
+        "text": "Choose Professional Neon when looking for an experienced exhibition stand contractor in Dubai, offering customized exhibition stand design, manufacturing, fabrication and installation solutions across the UAE."
+      },
+      {
+        "type": "h2",
+        "text": "Why Choose Professional Neon for Exhibition Stand Design in Dubai?"
+      },
+      {
+        "type": "li",
+        "text": "Customized exhibition stand design based on your brand identity."
+      },
+      {
+        "type": "li",
+        "text": "Creative 3D exhibition booth concepts."
+      },
+      {
+        "type": "li",
+        "text": "Professional exhibition stand fabrication and manufacturing."
+      },
+      {
+        "type": "li",
+        "text": "Branding, graphics and illuminated display solutions."
+      },
+      {
+        "type": "li",
+        "text": "Exhibition transportation and installation coordination."
+      },
+      {
+        "type": "li",
+        "text": "Solutions for trade shows, corporate events and exhibitions."
+      },
+      {
+        "type": "li",
+        "text": "Project support across Dubai, Sharjah and Abu Dhabi."
+      },
+      {
+        "type": "h3",
+        "text": "Looking for a professional exhibition stand builder in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "Contact Professional Neon today to discuss your exhibition requirements and request a customized quotation. Let our team help you create an exhibition stand that attracts attention, represents your brand and makes a lasting impression."
       }
     ],
     "specialize": "Exhibition Stand Design Company in Dubai",

@@ -36,44 +36,69 @@ export const about = {
   video: { youtubeId: "oruTJYM6i0w", label: "Event Setup", title: "Professional Neon", poster: "/images/home/video-event-setup.webp" },
 };
 
-/** "Our Services" cards under the hero (Figma home frame). */
-export const homeServices = [
-  {
-    title: "Fencing Solutions",
-    text: "Durable fencing solutions designed for security, privacy and site protection.",
-    image: "/images/home/services/Fencing.webp",
-    icon: "stage",
-    href: "/pvc-fencing-dubai/",
-  },
+/**
+ * "Our Services" cards under the hero, in the client's order. points: the three ticked lines on the card.
+ * popular: the highlighted card with the "Most Popular" tag.
+ */
+export const homeServices: {
+  title: string;
+  text: string;
+  points: string[];
+  image: string;
+  icon: HeroIcon;
+  href: string;
+  popular?: boolean;
+}[] = [
   {
     title: "Exhibition Stands",
-    text: "Custom-designed exhibition stands that attract attention and elevate your brand.",
+    text: "Custom exhibition stand design, fabrication and installation across Dubai, Sharjah and the UAE.",
+    points: ["Design and Fabrication", "From Design to Installation", "Competitive Pricing", "Full-Service Production", "Trusted by Clients"],
     image: "/images/home/services/exhibition-stands.webp",
-    icon: "screen",
+    icon: "stand",
     href: "/exhibition-stands-dubai/",
   },
   {
-    title: "Hoarding & Branding Solutions",
-    text: "High-impact Branding solutions combining site protection with powerful brand visibility.",
-    image: "/images/home/services/hoarding.webp",
-    icon: "fence",
-    href: "/portfolio/fencing-hoardings/",
-  },
-  {
     title: "Event Production",
-    text: "End-to-end event production delivering engaging experiences and seamless execution.",
+    text: "Unforgettable events with stunning production.",
+    points: ["Stage Design", "LED Screens", "Event Management"],
     image: "/images/home/services/event-production.webp",
-    icon: "print",
+    icon: "stage",
     href: "/portfolio/event-backdrop/",
   },
   {
     title: "Signage Solutions",
-    text: "Custom signage designed to enhance brand visibility and create lasting impressions.",
+    text: "Indoor & outdoor signage that stands out.",
+    points: ["3D Letters & Logos", "LED Signs", "Wayfinding Signs"],
     image: "/images/home/services/signage.webp",
     icon: "sign",
     href: "/signage/",
   },
-] as const;
+  {
+    title: "Fencing Solutions",
+    text: "Secure and branded fencing for construction and events.",
+    points: ["PVC & Site Fencing", "Construction Hoardings", "Branded Barriers"],
+    image: "/images/home/services/Fencing.webp",
+    icon: "fence",
+    href: "/pvc-fencing-dubai/",
+  },
+  {
+    title: "Hoarding & Branding Solutions",
+    text: "Maximize your brand presence with striking visuals.",
+    points: ["Billboards & Hoardings", "3D Signage", "Branding Solutions"],
+    image: "/images/home/services/hoarding.webp",
+    icon: "screen",
+    href: "/portfolio/fencing-hoardings/",
+    popular: true,
+  },
+  {
+    title: "Printing Solutions",
+    text: "Large format banner and sticker printing, produced in-house.",
+    points: ["Sticker & Banner Printing", "Vehicle Branding", "Flex & UV Printing"],
+    image: "/images/home/services/printing.webp",
+    icon: "print",
+    href: "/portfolios/",
+  },
+];
 
 export const whyChoose = {
   heading: ["Why Choose Professional Neon", "as Your Sharjah Signage Partner"],

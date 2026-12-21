@@ -34,7 +34,7 @@ function Arrow({ className = "size-4" }: { className?: string }) {
   );
 }
 
-function QuoteButtons({ second }: { second: string }) {
+function QuoteButtons({ second, secondHref = "/contact-us/" }: { second: string; secondHref?: string }) {
   return (
     <div className="mt-8 flex flex-wrap gap-3">
       <Link
@@ -44,12 +44,35 @@ function QuoteButtons({ second }: { second: string }) {
         Get a Free Quote <Arrow />
       </Link>
       <Link
-        href="/contact-us/"
+        href={secondHref}
         className="inline-flex h-[50px] items-center gap-2 rounded-lg bg-ink px-6 font-heading text-[15px] font-bold text-brand transition hover:bg-navy"
       >
         {second}
       </Link>
     </div>
+  );
+}
+
+function FactIcon({ name }: { name: "award" | "factory" | "pin" }) {
+  return (
+    <svg viewBox="0 0 24 24" className="mx-auto size-8 text-brand-dark" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+      {name === "award" ? (
+        <>
+          <circle cx="12" cy="9" r="6" />
+          <path d="m9.5 14.5-1.5 7 4-2 4 2-1.5-7" />
+        </>
+      ) : name === "factory" ? (
+        <>
+          <path d="M2 21V10l6 3.5V10l6 3.5V5h3l1 6h4v10H2Z" />
+          <path d="M6 17h2M11 17h2M16 17h2" />
+        </>
+      ) : (
+        <>
+          <path d="M12 21.5s7-6.2 7-11.5a7 7 0 1 0-14 0c0 5.3 7 11.5 7 11.5Z" />
+          <circle cx="12" cy="10" r="2.6" />
+        </>
+      )}
+    </svg>
   );
 }
 
@@ -111,19 +134,54 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             <H as={page.tags.introHeading} className="mt-3 max-w-[540px] font-heading text-[28px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[36px]">
               {page.introHeading}
             </H>
-            <p className={`mt-5 max-w-[540px] ${body}`}>
-              Professional Neon Advertising delivers premium signage, hoardings, event setups, and complete indoor &amp; outdoor
-              branding solutions — all crafted with over 17 years of experience.
-            </p>
-            <QuoteButtons second="Let’s Start Your Project" />
+            {page.intro ? (
+              <>
+                <p className={`mt-5 max-w-[540px] ${body}`}>{page.intro.text}</p>
+                <QuoteButtons second={page.intro.second.label} secondHref={page.intro.second.href} />
+              </>
+            ) : (
+              <>
+                <p className={`mt-5 max-w-[540px] ${body}`}>
+                  Professional Neon Advertising delivers premium signage, hoardings, event setups, and complete indoor &amp; outdoor
+                  branding solutions — all crafted with over 17 years of experience.
+                </p>
+                <QuoteButtons second="Let’s Start Your Project" />
+              </>
+            )}
           </div>
-          <div className="relative pb-8">
-            <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
-              <VideoFacade {...about.video} />
+          {page.intro ? (
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[18px] shadow-[0_18px_40px_-14px_rgba(13,23,29,0.35)]">
+                <Image
+                  src={page.intro.image.src}
+                  alt={page.intro.image.alt}
+                  fill
+                  sizes="(min-width: 1024px) 572px, 92vw"
+                  quality={85}
+                  className="object-cover"
+                />
             </div>
-            <ConsultationCard className="absolute -bottom-1 right-4 sm:right-[-22px]" />
-          </div>
+          ) : (
+            <div className="relative pb-8">
+              <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
+                <VideoFacade {...about.video} />
+              </div>
+              <ConsultationCard className="absolute -bottom-1 right-4 sm:right-[-22px]" />
+            </div>
+          )}
         </div>
+        {page.intro && (
+          <div className="container-site pb-16 md:pb-24">
+            <ul className="grid gap-6 border-t border-line pt-8 text-center sm:grid-cols-3 md:pt-10">
+              {page.intro.facts.map((f) => (
+                <li key={f.title}>
+                  <FactIcon name={f.icon} />
+                  <p className="mt-3 font-heading text-[18px] font-bold text-ink-2 md:text-[20px]">{f.title}</p>
+                  <p className="mt-1 text-[14px] text-muted md:text-[15px]">{f.note}</p>
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
       </section>
 
 

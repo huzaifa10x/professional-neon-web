@@ -59,57 +59,80 @@ export function OurServices() {
           From concept to creation, we bring your vision to life with innovative and impactful solutions.
         </p>
 
-        {/* Card Grid: Mobile par 2 columns aur compact gap */}
-        <ul className="mx-auto mt-7 grid max-w-[1340px] grid-cols-2 gap-3.5 sm:gap-5 md:mt-14 lg:grid-cols-5 lg:gap-7">
+        {/* Cards: two columns on phones, three on desktop (six services, two rows). */}
+        <ul className="mx-auto mt-7 grid max-w-[1120px] grid-cols-2 gap-x-3.5 gap-y-6 sm:gap-x-5 md:mt-14 lg:grid-cols-3 lg:gap-x-7 lg:gap-y-10">
           {homeServices.map((s) => (
-            <li key={s.title} className="mx-auto flex w-full max-w-[280px] lg:max-w-none">
+            <li key={s.title} className="relative mx-auto flex w-full max-w-[280px] lg:max-w-none">
+              {s.popular && (
+                <span className="absolute left-1/2 top-0 z-20 inline-flex -translate-x-1/2 -translate-y-1/2 items-center gap-1 whitespace-nowrap rounded-full bg-brand px-2.5 py-1 font-heading text-[10px] font-bold text-ink shadow-[0_4px_10px_rgba(13,23,29,0.18)] md:gap-1.5 md:px-4 md:py-1.5 md:text-[13px]">
+                  <svg viewBox="0 0 16 16" className="size-3 md:size-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden="true">
+                    <path d="m8 1.8 1.9 3.9 4.3.6-3.1 3 .7 4.3L8 11.6l-3.8 2 .7-4.3-3.1-3 4.3-.6L8 1.8Z" />
+                  </svg>
+                  Most Popular
+                </span>
+              )}
               <Link
                 href={s.href}
-                className="group flex w-full flex-col overflow-hidden rounded-[16px] bg-white pb-3.5 text-center shadow-[0_8px_20px_-6px_rgba(13,23,29,0.14)] transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_36px_-8px_rgba(13,23,29,0.22)] md:rounded-[22px] md:pb-5 md:shadow-[0_10px_28px_-6px_rgba(13,23,29,0.14)]"
+                className={`group flex w-full flex-col overflow-hidden rounded-[16px] pb-3.5 text-center transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_18px_36px_-8px_rgba(13,23,29,0.22)] md:rounded-[22px] md:pb-6 ${
+                  s.popular
+                    ? "bg-[linear-gradient(180deg,#fff_55%,#fff4d1_100%)] shadow-[0_10px_28px_-6px_rgba(245,168,0,0.35)] ring-1 ring-brand/60"
+                    : "bg-white shadow-[0_8px_20px_-6px_rgba(13,23,29,0.14)] md:shadow-[0_10px_28px_-6px_rgba(13,23,29,0.14)]"
+                }`}
               >
-                {/* Top Image */}
-                <span className="relative block aspect-[245/160] w-full overflow-hidden rounded-[16px] md:aspect-[245/175] md:rounded-[22px]">
+                {/* Photo */}
+                <span className="relative block aspect-[245/160] w-full overflow-hidden rounded-[16px] md:aspect-[340/215] md:rounded-[22px]">
                   <Image
                     src={s.image}
                     alt=""
                     fill
-                    sizes="(min-width: 1024px) 245px, (min-width: 640px) 45vw, 50vw"
+                    sizes="(min-width: 1024px) 355px, (min-width: 640px) 45vw, 50vw"
                     quality={75}
-                    className="object-fill transition-transform duration-500 group-hover:scale-105"
+                    className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </span>
 
-                {/* Overlapping Yellow Circle Icon */}
-                <span className="relative z-10 mx-auto -mt-4 grid size-9 place-items-center rounded-full bg-brand text-ink shadow-[0_4px_12px_rgba(0,0,0,0.12)] md:-mt-6 md:size-12">
-                  <HeroFeatureIcon name={s.icon} className="size-4 md:size-6" />
+                {/* Round icon over the photo's lower edge */}
+                <span
+                  className={`relative z-10 mx-auto -mt-5 grid size-10 place-items-center rounded-full ring-[3px] ring-white shadow-[0_4px_12px_rgba(0,0,0,0.16)] md:-mt-8 md:size-16 md:ring-4 ${
+                    s.popular ? "bg-brand text-ink" : "bg-navy text-brand"
+                  }`}
+                >
+                  <HeroFeatureIcon name={s.icon} className="size-5 md:size-8" />
                 </span>
 
-                {/* Card Title */}
-                <p className="mt-2 px-2 font-heading text-[15px] font-bold leading-tight text-ink md:mt-2.5 md:px-3 md:text-[20px]">
+                <p className="mt-2 px-2 font-heading text-[15px] font-bold leading-tight text-ink md:mt-3 md:px-4 md:text-[23px]">
                   {s.title}
                 </p>
 
-                {/* Card Description */}
-                <p className="mx-auto mt-1 max-w-[195px] px-2 text-[11px] font-medium leading-[1.4] text-ink-2/85 md:mt-1.5 md:text-[12px] md:leading-[1.55]">
+                <p className="mx-auto mt-1 max-w-[270px] px-2 text-[11px] font-medium leading-[1.4] text-ink-2/85 md:mt-2 md:px-4 md:text-[14px] md:leading-[1.45]">
                   {s.text}
                 </p>
 
-                {/* Learn More Link */}
-                <span className="mx-auto mt-auto inline-flex items-center gap-1 pt-2.5 font-heading text-[12px] font-bold text-ink md:gap-1.5 md:pt-3.5 md:text-[13.5px]">
-                  <span className="border-b-[1.5px] border-brand pb-0.5">Learn More</span>
-                  <svg
-                    viewBox="0 0 16 16"
-                    className="size-3 text-brand transition-transform duration-300 group-hover:translate-x-1 md:size-3.5"
-                    fill="none"
-                    stroke="currentColor"
-                    strokeWidth="2.2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    aria-hidden="true"
+                {/* Ticked points */}
+                <ul className="mx-auto mt-2 space-y-1 px-2 text-left md:mt-3.5 md:space-y-1.5">
+                  {s.points.map((pt) => (
+                    <li key={pt} className="flex items-start gap-1.5 text-[11px] font-medium leading-snug text-ink-2 md:gap-2.5 md:text-[14px]">
+                      <svg viewBox="0 0 16 16" className="mt-0.5 size-3 shrink-0 text-brand-dark md:size-4" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M2.8 8.4 6.3 12l7-7.6" />
+                      </svg>
+                      {pt}
+                    </li>
+                  ))}
+                </ul>
+
+                {/* Explore More button */}
+                <span className="mt-auto block pt-3 md:pt-5">
+                  <span
+                    className={`inline-flex h-8 items-center gap-1.5 rounded-full px-4 font-heading text-[12px] font-bold shadow-[0_3px_0_0_#ffc107] transition-colors duration-300 md:h-11 md:gap-2.5 md:px-7 md:text-[15px] ${
+                      s.popular ? "bg-brand text-ink shadow-[0_3px_0_0_#e0a100] group-hover:bg-brand-dark" : "bg-navy text-white group-hover:bg-ink"
+                    }`}
                   >
-                    <path d="M3.3 8h9.4M8.7 4l4 4-4 4" />
-                  </svg>
-                  <span className="sr-only">about {s.title}</span>
+                    Explore More
+                    <svg viewBox="0 0 16 16" className="size-3 transition-transform duration-300 group-hover:translate-x-1 md:size-3.5" fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="m6 3.5 4.5 4.5L6 12.5" />
+                    </svg>
+                    <span className="sr-only">: {s.title}</span>
+                  </span>
                 </span>
               </Link>
             </li>
