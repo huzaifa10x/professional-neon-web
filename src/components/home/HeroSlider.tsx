@@ -599,13 +599,13 @@ function Features({
           <li key={f.label}>
             <Link
               href={f.href ?? theme.cta.href}
-              className="group flex h-7 items-center gap-1.5 rounded-md border border-[#d99a00]/60 bg-gradient-to-br from-[#ffd033] to-[#f7b500] px-2 font-heading text-[11px] font-bold text-ink shadow-[0_1px_3px_rgba(13,23,29,0.15)] transition hover:from-[#ffc61a] hover:to-[#eaa800] xl:h-8 xl:gap-2 xl:px-2.5 xl:text-xs"
+              className="group flex h-8 items-center gap-1.5 rounded-lg border border-[#e0a100]/70 bg-gradient-to-br from-[#ffcf2e] via-[#ffc41a] to-[#f5a800] px-2 font-heading text-[11px] font-bold text-ink shadow-[0_2px_5px_rgba(13,23,29,0.18),inset_0_1px_0_rgba(255,255,255,0.35)] transition hover:from-[#ffc61a] hover:via-[#f9b90a] hover:to-[#eaa000] xl:h-9 xl:gap-2 xl:rounded-[10px] xl:px-3 xl:text-[13px]"
             >
-              <HeroIcon name={f.icon} className="size-4 xl:size-[18px]" />
+              <HeroIcon name={f.icon} className="size-[18px] xl:size-[22px]" />
               <span className="whitespace-nowrap">{f.label}</span>
               <svg
                 viewBox="0 0 16 16"
-                className="ml-auto size-3 shrink-0 opacity-60 transition-transform group-hover:translate-x-0.5"
+                className="ml-auto size-3 shrink-0 opacity-55 transition-transform group-hover:translate-x-0.5 xl:size-3.5"
                 fill="none"
                 stroke="currentColor"
                 strokeWidth="1.6"
