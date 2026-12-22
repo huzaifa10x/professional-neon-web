@@ -63,7 +63,7 @@ export const homeServices: {
     points: ["Stage Design", "LED Screens", "Event Management"],
     image: "/images/home/services/event-production.webp",
     icon: "stage",
-    href: "/portfolio/event-backdrop/",
+    href: "/event-production-dubai/",
   },
   {
     title: "Signage Solutions",

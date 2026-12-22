@@ -96,6 +96,7 @@ const SERVICE_NAMES: Record<string, string> = {
   "/exhibition-stands-dubai/": "Exhibition Stand Design & Build",
   "/construction-fencing-dubai/": "Construction Fencing & Site Hoarding",
   "/pvc-fencing-dubai/": "PVC Fencing",
+  "/event-production-dubai/": "Event Production & Event Setup",
 };
 
 export function ServiceLanding({ page }: { page: LandingPage }) {
@@ -150,7 +151,8 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             )}
           </div>
           {page.intro ? (
-            <div className="relative aspect-[4/3] overflow-hidden rounded-[18px] shadow-[0_18px_40px_-14px_rgba(13,23,29,0.35)]">
+            <figure>
+              <div className="relative aspect-[4/3] overflow-hidden rounded-[18px] shadow-[0_18px_40px_-14px_rgba(13,23,29,0.35)]">
                 <Image
                   src={page.intro.image.src}
                   alt={page.intro.image.alt}
@@ -158,8 +160,13 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
                   sizes="(min-width: 1024px) 572px, 92vw"
                   quality={85}
                   className="object-cover"
+                  style={page.intro.image.position ? { objectPosition: page.intro.image.position } : undefined}
                 />
-            </div>
+              </div>
+              {page.intro.image.caption && (
+                <figcaption className="mt-3 text-[14px] text-muted">{page.intro.image.caption}</figcaption>
+              )}
+            </figure>
           ) : (
             <div className="relative pb-8">
               <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
@@ -169,6 +176,22 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             </div>
           )}
         </div>
+        {page.intro?.features && (
+          <div className="container-site pb-10 md:pb-12">
+            <ul className="grid gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
+              {page.intro.features.map((f) => (
+                <li key={f} className="flex items-center gap-2.5 font-heading text-[14px] font-bold text-ink-2 md:text-[15px]">
+                  <span aria-hidden="true" className="grid size-5 shrink-0 place-items-center rounded-full bg-brand text-ink">
+                    <svg viewBox="0 0 12 12" className="size-3" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                      <path d="M2.8 6.2 5 8.3l4.2-4.6" />
+                    </svg>
+                  </span>
+                  {f}
+                </li>
+              ))}
+            </ul>
+          </div>
+        )}
         {page.intro && (
           <div className="container-site pb-16 md:pb-24">
             <ul className="grid gap-6 border-t border-line pt-8 text-center sm:grid-cols-3 md:pt-10">

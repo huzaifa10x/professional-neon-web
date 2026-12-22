@@ -3,13 +3,13 @@ export default {
   "routes": [
     {
       "path": "/",
-      "hash": "36bb908864bef968d9e4379c2f2d19fc0f846065",
-      "lastmod": "2026-12-16T05:58:51.828Z"
+      "hash": "a5833a2bdeee7f3a2b137441f4132e71037d5a2d",
+      "lastmod": "2026-12-22T08:19:50.797Z"
     },
     {
       "path": "/about-us/",
-      "hash": "2fc63a16ecdb49994243314171ff3968d0420d36",
-      "lastmod": "2026-12-15T13:43:06.731Z"
+      "hash": "c3f391c4c3250b2ebd8b9b66142e3e55de3d0e46",
+      "lastmod": "2026-12-22T08:19:50.797Z"
     },
     {
       "path": "/construction-fencing-dubai/",
@@ -18,8 +18,13 @@ export default {
     },
     {
       "path": "/contact-us/",
-      "hash": "f0b9f28ef3b93f91d2ec3d7d25bd18df36a44300",
-      "lastmod": "2026-12-15T13:45:58.199Z"
+      "hash": "711cad652bb2465f60f8846575acafe42eac9854",
+      "lastmod": "2026-12-22T08:19:50.797Z"
+    },
+    {
+      "path": "/event-production-dubai/",
+      "hash": "85b89b81d86c03aaa3db343d752623f89472e3eb",
+      "lastmod": "2026-12-22T08:19:50.797Z"
     },
     {
       "path": "/exhibition-stands-dubai/",
@@ -28,8 +33,8 @@ export default {
     },
     {
       "path": "/our-clients/",
-      "hash": "dfea8057766c983010c7514730f9fd91ea77b64f",
-      "lastmod": "2026-12-15T13:41:06.666Z"
+      "hash": "9f4618a7781a84852dc2d8e10ffa6d742f3aecc6",
+      "lastmod": "2026-12-22T08:19:50.797Z"
     },
     {
       "path": "/outdoor-signage-dubai/",
@@ -38,18 +43,18 @@ export default {
     },
     {
       "path": "/portfolios/",
-      "hash": "901feba72936afffc87797c9f4080b8634a03ad1",
-      "lastmod": "2026-12-16T05:58:51.828Z"
+      "hash": "f2b7e83c0cee685b0739ce5688d2ae3074a34710",
+      "lastmod": "2026-12-22T08:19:50.797Z"
     },
     {
       "path": "/portfolios/video/",
-      "hash": "db4421fa8361865f35d47d6c135fad7cb5e6fb58",
-      "lastmod": "2026-12-15T13:46:26.000Z"
+      "hash": "8a80c4fa9598ad43084d2fb3a27af5f4b12bce2d",
+      "lastmod": "2026-12-22T08:19:50.797Z"
     },
     {
       "path": "/products/",
-      "hash": "6ea83e1d2e3449745041b824cf34b5a7f1ff098c",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "94ec222865de851c3dec11c265e195a80b2ecab7",
+      "lastmod": "2026-12-22T08:19:50.797Z"
     },
     {
       "path": "/pvc-fencing-dubai/",

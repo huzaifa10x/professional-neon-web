@@ -1,7 +1,8 @@
 /**
  * Service landing pages (Exhibition Stands, Construction Fencing, Outdoor Signage,
- * PVC Fencing, Signage). Text, headings and heading levels are taken from the live
- * professionalneon.ae pages, which already rank; edit with care.
+ * PVC Fencing, Signage, Event Production). Text, headings and heading levels are taken
+ * from the live professionalneon.ae pages, which already rank; edit with care. The
+ * Event Production page copy comes from the client document (Event_PAGE.docx).
  * In article text, [label](/path/) marks an inline link, as on the live page.
  */
 
@@ -23,8 +24,10 @@ export type LandingPage = {
   /** Replaces the shared intro text, video and second button with this page's own copy, project photo and three facts. */
   intro?: {
     text: string;
-    image: { src: string; alt: string };
+    image: { src: string; alt: string; caption?: string; position?: string };
     second: { label: string; href: string };
+    /** Ticked capability points shown under the intro (event page, per client document). */
+    features?: string[];
     facts: { icon: "award" | "factory" | "pin"; title: string; note: string }[];
   };
   solutions: { eyebrow: string; heading: string };
@@ -96,7 +99,7 @@ export const landingPages: LandingPage[] = [
     "introHeading": "Your Trusted Exhibition Stand Design & Build Partner in Dubai",
     "intro": {
       "text": "Creative exhibition stands, custom fabrication and professional installation across the UAE.",
-      "image": { "src": "/images/home/services/branding.webp", "alt": "Custom exhibition stand with reception counter and display screen, built by Professional Neon" },
+      "image": { "src": "/images/hero/banner-exhibition.webp", "alt": "Large custom Hikma exhibition stand with LED screen and seating, built by Professional Neon", "position": "72% 50%" },
       "second": { "label": "View Projects", "href": "/portfolio/event-backdrop/" },
       "facts": [
         { "icon": "award", "title": "Since 2007", "note": "Company experience" },
@@ -951,6 +954,488 @@ export const landingPages: LandingPage[] = [
         "image": "/wp-content/uploads/2022/11/Metal-Sign9.jpg"
       }
     ]
+  },
+  {
+      "slug": "event-production-dubai",
+      "path": "/event-production-dubai/",
+      "title": "Event Production Company in Dubai | Professional Neon",
+      "description": "Professional event production and event setup services in Dubai: stage production, event backdrops, branding, fabrication and AV solutions across the UAE.",
+      "banner": "Event Production Company in Dubai",
+      "bannerAs": "h1",
+      "bannerImage": "/images/hero/banner-events.webp",
+      "crumb": "Event Production",
+      "tags": {
+          "aboutEyebrow": "p",
+          "introHeading": "h2",
+          "consult": "p",
+          "eyebrow": "p",
+          "why": "p",
+          "cta": "h2"
+      },
+      "introHeading": "Your Trusted Event Production & Management Partner in UAE",
+      "intro": {
+          "text": "Custom stage design, creative lighting, audiovisual production, and seamless event execution across the UAE.",
+          "image": {
+              "src": "/images/pages/event-production-stage.webp",
+              "alt": "Golden Professional Neon event stage with LED screens, lighting and red carpet",
+              "caption": "Real completed event production project"
+          },
+          "second": {
+              "label": "View Events",
+              "href": "/portfolio/event-backdrop/"
+          },
+          "features": [
+              "Event Setup & Fabrication",
+              "In-House Production",
+              "Event Management",
+              "Concept to Reality",
+              "Custom Stage & Set Design",
+              "AV, Lighting & LED Screens",
+              "On-Site Technical Support",
+              "Trusted by Leading Clients"
+          ],
+          "facts": [
+              {
+                  "icon": "award",
+                  "title": "Since 2006",
+                  "note": "Company experience"
+              },
+              {
+                  "icon": "factory",
+                  "title": "Production & Setup",
+                  "note": "In-house execution"
+              },
+              {
+                  "icon": "pin",
+                  "title": "Across UAE",
+                  "note": "Event coverage"
+              }
+          ]
+      },
+      "solutions": {
+          "eyebrow": "Event Production",
+          "heading": "Our Event Production & Setup Solutions"
+      },
+      "gallery": [
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop1-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 1"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop-rusibo1xasb121esdpj69j7bmhnl9i7uug53lqa4rk.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 2"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop7-600x380-2-rusia3nlwq5tpfopj15k3xfnzddkfnzymozyt4lr4w.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 3"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop17-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 4"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop16-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 5"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop15-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 6"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop14-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 7"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop11-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 8"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop9-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 9"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop8-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 10"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop6-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 11"
+          },
+          {
+              "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop4-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
+              "alt": "Event production, stage and backdrop setup by Professional Neon, photo 12"
+          }
+      ],
+      "article": [
+          {
+              "type": "h2",
+              "text": "Professional Event Production & Event Setup Services in Dubai"
+          },
+          {
+              "type": "p",
+              "text": "Make every event memorable with Professional Neon, an experienced event production company in Dubai providing creative event setup, event branding, stage production, backdrop fabrication and audiovisual solutions across the UAE."
+          },
+          {
+              "type": "p",
+              "text": "Established in 2006, we bring over 20 years of industry experience in signage, advertising, event production and branding solutions. Our team combines creative ideas, professional fabrication and technical expertise to deliver customized event setups that bring your brand to life."
+          },
+          {
+              "type": "p",
+              "text": "From corporate events and product launches to conferences, exhibitions and promotional events, we provide complete event production solutions designed to create a professional and memorable experience."
+          },
+          {
+              "type": "p",
+              "text": "Whether you need a branded event backdrop, customized stage setup, promotional display or complete event branding solution, Professional Neon is your trusted event production partner in Dubai."
+          },
+          {
+              "type": "p",
+              "text": "From creative concepts to professional production and installation, we help bring your events to life."
+          },
+          {
+              "type": "h2",
+              "text": "Leading Event Production Company in Dubai"
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon is a trusted event production company in Dubai, specializing in customized event setups, stage branding, event backdrops, promotional displays and complete event production support."
+          },
+          {
+              "type": "p",
+              "text": "We understand that every event is an opportunity to showcase your brand, connect with your audience and create a lasting impression. Our team works closely with clients to understand their event objectives, branding requirements, venue specifications and production needs."
+          },
+          {
+              "type": "p",
+              "text": "As an experienced event contractor in Dubai, we focus on delivering creative, functional and visually appealing event environments that represent your business professionally."
+          },
+          {
+              "type": "p",
+              "text": "Our event production capabilities combine signage, printing, fabrication and branding expertise to provide customized solutions for corporate functions, conferences, exhibitions, product launches and promotional campaigns."
+          },
+          {
+              "type": "h2",
+              "text": "Custom Event Setup & Production Solutions"
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon provides customized event setup services in Dubai, helping businesses create attractive and professionally branded event spaces."
+          },
+          {
+              "type": "p",
+              "text": "Our process begins with understanding your event concept, branding guidelines, venue dimensions and technical requirements. We then develop suitable production solutions to transform your ideas into impressive event environments."
+          },
+          {
+              "type": "p",
+              "text": "Our customized event setup solutions can include:"
+          },
+          {
+              "type": "li",
+              "text": "Corporate event setups and branded environments."
+          },
+          {
+              "type": "li",
+              "text": "Custom event backdrops and media walls."
+          },
+          {
+              "type": "li",
+              "text": "Stage branding and promotional displays."
+          },
+          {
+              "type": "li",
+              "text": "Exhibition and conference setups."
+          },
+          {
+              "type": "li",
+              "text": "Product launch event branding."
+          },
+          {
+              "type": "li",
+              "text": "Customized display structures and signage."
+          },
+          {
+              "type": "li",
+              "text": "Event graphics and large-format printing."
+          },
+          {
+              "type": "li",
+              "text": "Audio visual and lighting integration."
+          },
+          {
+              "type": "p",
+              "text": "From small corporate functions to large promotional events, we provide event production support tailored to your requirements."
+          },
+          {
+              "type": "h2",
+              "text": "Our Event Production & Setup Services"
+          },
+          {
+              "type": "p",
+              "text": "As a professional event setup company in Dubai, Professional Neon provides a range of services to support different event production and branding requirements."
+          },
+          {
+              "type": "h3",
+              "text": "Corporate Event Setup & Branding"
+          },
+          {
+              "type": "p",
+              "text": "Corporate events require professional presentation and consistent branding. We provide corporate event setup services in Dubai, helping businesses create branded environments for conferences, business meetings, award ceremonies, seminars and company functions."
+          },
+          {
+              "type": "p",
+              "text": "Our solutions include branded backdrops, stage graphics, promotional displays, media walls, signage and customized event structures."
+          },
+          {
+              "type": "p",
+              "text": "We carefully consider your brand identity, event theme and venue requirements to create a professional environment that represents your company."
+          },
+          {
+              "type": "h3",
+              "text": "Event Backdrop Design & Printing"
+          },
+          {
+              "type": "p",
+              "text": "A professionally designed event backdrop helps establish your brand presence and creates an attractive focal point for guests, speakers and visitors."
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon provides custom event backdrop design and printing in Dubai, offering customized branding solutions for corporate events, conferences, product launches, exhibitions and promotional activities."
+          },
+          {
+              "type": "p",
+              "text": "Our event backdrop solutions include:"
+          },
+          {
+              "type": "li",
+              "text": "Custom event backdrop printing."
+          },
+          {
+              "type": "li",
+              "text": "Corporate event backdrops."
+          },
+          {
+              "type": "li",
+              "text": "Stage backdrop design."
+          },
+          {
+              "type": "li",
+              "text": "Conference backdrop printing."
+          },
+          {
+              "type": "li",
+              "text": "Media walls and branded photo walls."
+          },
+          {
+              "type": "li",
+              "text": "Step-and-repeat backdrops."
+          },
+          {
+              "type": "li",
+              "text": "Promotional event display graphics."
+          },
+          {
+              "type": "li",
+              "text": "Event Backdrops & Media Walls"
+          },
+          {
+              "type": "li",
+              "text": "Custom Stage & 3D Set Fabrication (stages, podiums, entrance arches)"
+          },
+          {
+              "type": "li",
+              "text": "3D Lettering, Neon & Venue Wayfinding (freestanding logos, totems, flags, floor graphics)"
+          },
+          {
+              "type": "li",
+              "text": "LED Screen Framing & Event Production (AV integration, lighting, full installation across UAE)"
+          },
+          {
+              "type": "p",
+              "text": "We use professional large-format printing and customized fabrication techniques to create visually appealing event branding displays."
+          },
+          {
+              "type": "h3",
+              "text": "Stage Design, Setup & Branding"
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon provides stage setup and branding solutions in Dubai for corporate events, conferences, product launches, award ceremonies and promotional events."
+          },
+          {
+              "type": "p",
+              "text": "Our stage branding services can include customized stage backdrops, branded panels, display structures, graphics, illuminated signage and LED screen integration."
+          },
+          {
+              "type": "p",
+              "text": "We focus on creating attractive stage environments that complement the event theme and provide a professional presentation for speakers, performers and audiences."
+          },
+          {
+              "type": "h3",
+              "text": "Exhibition & Conference Event Setup"
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon provides customized exhibition and conference setup solutions for businesses participating in trade shows, corporate gatherings and promotional events."
+          },
+          {
+              "type": "p",
+              "text": "Our services include branded exhibition displays, conference backdrops, promotional counters, customized booth structures and event signage."
+          },
+          {
+              "type": "p",
+              "text": "Combining exhibition fabrication and event branding expertise, we help businesses create engaging spaces that showcase their products and communicate their brand message effectively."
+          },
+          {
+              "type": "h3",
+              "text": "Audio Visual Equipment & Event Production Support"
+          },
+          {
+              "type": "p",
+              "text": "Technical presentation plays an important role in creating successful events. Professional Neon can support event requirements with audiovisual equipment rental and setup solutions according to project specifications."
+          },
+          {
+              "type": "p",
+              "text": "Our event AV solutions can include LED screens, display systems, sound equipment, lighting and other technical components required for professional event presentations."
+          },
+          {
+              "type": "p",
+              "text": "From corporate conferences and presentations to promotional events and stage productions, our team can coordinate suitable audiovisual and branding elements to support your event setup."
+          },
+          {
+              "type": "h3",
+              "text": "Event Fabrication, Installation & Project Management"
+          },
+          {
+              "type": "p",
+              "text": "Successful event production requires careful planning, accurate fabrication and professional installation."
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon provides event fabrication and installation support, helping businesses manage their event branding and production requirements efficiently."
+          },
+          {
+              "type": "p",
+              "text": "Our capabilities include customized structures, branded panels, printed graphics, signage, display components and event backdrop fabrication."
+          },
+          {
+              "type": "p",
+              "text": "Depending on the project scope, our services can include production coordination, transportation, installation, on-site setup and dismantling."
+          },
+          {
+              "type": "p",
+              "text": "We pay attention to materials, finishing, branding placement and presentation to ensure every component meets the agreed project requirements."
+          },
+          {
+              "type": "h2",
+              "text": "Event Production Services Across Dubai, Sharjah & Abu Dhabi"
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon provides event production, event setup, event branding and fabrication solutions across Dubai, Sharjah, Abu Dhabi and other locations throughout the UAE."
+          },
+          {
+              "type": "p",
+              "text": "Whether you are organizing a corporate conference in Dubai, a product launch in Abu Dhabi, a promotional event in Sharjah or an exhibition anywhere in the UAE, our team is ready to discuss your production and branding requirements."
+          },
+          {
+              "type": "p",
+              "text": "Our experience in signage, advertising, fabrication and customized display solutions allows us to support different industries and event types."
+          },
+          {
+              "type": "p",
+              "text": "We work to deliver practical and creative event solutions that help businesses create professional environments and strengthen their brand visibility."
+          },
+          {
+              "type": "h2",
+              "text": "Why Choose Professional Neon for Event Production in Dubai?"
+          },
+          {
+              "type": "p",
+              "text": "Choosing the right event production company is important for delivering a successful and professionally presented event."
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon combines more than two decades of industry experience with creative design, manufacturing and branding expertise."
+          },
+          {
+              "type": "li",
+              "text": "20+ Years of Industry Experience: Established in 2006, providing signage, advertising, branding and event production solutions."
+          },
+          {
+              "type": "li",
+              "text": "Complete Event Solutions: From event branding and backdrop printing to fabrication and installation."
+          },
+          {
+              "type": "li",
+              "text": "Customized Event Designs: Solutions tailored to your brand identity and event requirements."
+          },
+          {
+              "type": "li",
+              "text": "Professional Fabrication: Quality manufacturing, printing and finishing capabilities."
+          },
+          {
+              "type": "li",
+              "text": "Experienced Project Support: Assistance with event production, installation and coordination."
+          },
+          {
+              "type": "li",
+              "text": "Competitive Pricing: Customized quotations based on project specifications."
+          },
+          {
+              "type": "li",
+              "text": "UAE-Wide Coverage: Serving Dubai, Sharjah, Abu Dhabi and other UAE locations."
+          },
+          {
+              "type": "h2",
+              "text": "Professional Neon – Your Trusted Event Production Partner in Dubai"
+          },
+          {
+              "type": "p",
+              "text": "Looking for a reliable event production company in Dubai for your next corporate event, conference, product launch or promotional activity?"
+          },
+          {
+              "type": "p",
+              "text": "Professional Neon provides customized event setup, event branding, backdrop printing, stage branding and fabrication solutions to help businesses create impressive event experiences."
+          },
+          {
+              "type": "p",
+              "text": "With over 20 years of industry experience since 2006, we understand the importance of quality, creativity and professional execution."
+          },
+          {
+              "type": "p",
+              "text": "Contact Professional Neon today to discuss your upcoming event and receive a customized quotation."
+          },
+          {
+              "type": "p",
+              "text": "Let's create an event experience that makes your brand stand out."
+          }
+      ],
+      "faqs": [
+          {
+              "q": "What event production services does Professional Neon provide?",
+              "a": "We provide event setup, event branding, backdrop printing, stage branding, customized fabrication, promotional displays and audiovisual production support."
+          },
+          {
+              "q": "Do you provide corporate event setup in Dubai?",
+              "a": "Yes. We provide customized corporate event branding and setup solutions for conferences, seminars, business meetings, award ceremonies and company functions."
+          },
+          {
+              "q": "Do you provide event backdrop printing in Dubai?",
+              "a": "Yes. We provide customized event backdrop printing, stage backdrops, media walls, corporate branding backdrops and promotional display graphics."
+          },
+          {
+              "q": "Can you provide stage branding and event fabrication?",
+              "a": "Yes. Our capabilities include customized stage backdrops, branded panels, event signage, display structures and fabrication solutions."
+          },
+          {
+              "q": "Do you provide event production services outside Dubai?",
+              "a": "Yes. We serve project requirements in Dubai, Sharjah, Abu Dhabi and other UAE locations, depending on the scope of work."
+          },
+          {
+              "q": "How much do event production services cost in Dubai?",
+              "a": "Event production costs depend on event size, design, materials, printing, fabrication, equipment and installation requirements. Contact our team for a customized quotation."
+          }
+      ],
+      "specialize": "Event Production Company in Dubai",
+      "why": "Why Choose Professional Neon for Your Event Production?"
   }
 ];
 

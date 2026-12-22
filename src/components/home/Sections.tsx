@@ -33,12 +33,12 @@ function Blob({ className }: { className: string }) {
 export function OurServices() {
   return (
     <section
-      className="relative isolate overflow-hidden py-10 md:pb-24 md:pt-[110px]"
+      className="relative isolate overflow-hidden py-10 md:pb-24 md:pt-12"
       aria-labelledby="our-services"
     >
-      <Blob className="right-[-115px] top-[40px] size-[160px] md:top-[80px] md:size-[238px]" />
+      <Blob className="right-[-115px] top-[40px] size-[160px] md:top-[24px] md:size-[238px]" />
 
-      <div className="mx-auto max-w-[1440px] px-4 md:px-10">
+      <div className="mx-auto max-w-[1440px] px-4 md:px-6 xl:px-10">
         {/* Eyebrow */}
         <p className="flex items-center justify-center gap-3 font-heading text-[12px] font-bold uppercase tracking-[0.24em] text-ink-2/85 md:gap-5 md:text-[18px] md:tracking-[0.28em]">
           <span className="h-[1.5px] w-8 bg-brand md:w-[115px]" aria-hidden="true" />
@@ -59,10 +59,10 @@ export function OurServices() {
           From concept to creation, we bring your vision to life with innovative and impactful solutions.
         </p>
 
-        {/* Cards: two columns on phones, three on desktop (six services, two rows). */}
-        <ul className="mx-auto mt-7 grid max-w-[1120px] grid-cols-2 gap-x-3.5 gap-y-6 sm:gap-x-5 md:mt-14 lg:grid-cols-3 lg:gap-x-7 lg:gap-y-10">
+        {/* Cards: two columns on phones, three on tablets, all six services in one line on desktop. */}
+        <ul className="mx-auto mt-7 grid grid-cols-2 gap-x-3.5 gap-y-6 sm:gap-x-5 md:mt-12 md:grid-cols-3 md:gap-y-8 lg:grid-cols-6 lg:gap-x-4 lg:gap-y-6 xl:gap-x-5">
           {homeServices.map((s) => (
-            <li key={s.title} className="relative mx-auto flex w-full max-w-[280px] lg:max-w-none">
+            <li key={s.title} className="relative mx-auto flex w-full max-w-[280px] md:max-w-none">
               {s.popular && (
                 <span className="absolute left-1/2 top-0 z-20 inline-flex -translate-x-1/2 -translate-y-1/2 items-center gap-1 whitespace-nowrap rounded-full bg-brand px-2.5 py-1 font-heading text-[10px] font-bold text-ink shadow-[0_4px_10px_rgba(13,23,29,0.18)] md:gap-1.5 md:px-4 md:py-1.5 md:text-[13px]">
                   <svg viewBox="0 0 16 16" className="size-3 md:size-3.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" aria-hidden="true">
@@ -80,12 +80,12 @@ export function OurServices() {
                 }`}
               >
                 {/* Photo */}
-                <span className="relative block aspect-[245/160] w-full overflow-hidden rounded-[16px] md:aspect-[340/215] md:rounded-[22px]">
+                <span className="relative block aspect-[245/160] w-full overflow-hidden rounded-[16px] md:aspect-[340/215] md:rounded-[22px] lg:aspect-[4/3]">
                   <Image
                     src={s.image}
                     alt=""
                     fill
-                    sizes="(min-width: 1024px) 355px, (min-width: 640px) 45vw, 50vw"
+                    sizes="(min-width: 1024px) 220px, (min-width: 768px) 31vw, 50vw"
                     quality={75}
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
@@ -93,26 +93,26 @@ export function OurServices() {
 
                 {/* Round icon over the photo's lower edge */}
                 <span
-                  className={`relative z-10 mx-auto -mt-5 grid size-10 place-items-center rounded-full ring-[3px] ring-white shadow-[0_4px_12px_rgba(0,0,0,0.16)] md:-mt-8 md:size-16 md:ring-4 ${
+                  className={`relative z-10 mx-auto -mt-5 grid size-10 place-items-center rounded-full ring-[3px] ring-white shadow-[0_4px_12px_rgba(0,0,0,0.16)] md:-mt-7 md:size-14 md:ring-4 lg:-mt-6 lg:size-12 ${
                     s.popular ? "bg-brand text-ink" : "bg-navy text-brand"
                   }`}
                 >
-                  <HeroFeatureIcon name={s.icon} className="size-5 md:size-8" />
+                  <HeroFeatureIcon name={s.icon} className="size-5 md:size-7 lg:size-6" />
                 </span>
 
-                <p className="mt-2 px-2 font-heading text-[15px] font-bold leading-tight text-ink md:mt-3 md:px-4 md:text-[23px]">
+                <p className="mt-2 px-2 font-heading text-[15px] font-bold leading-tight text-ink md:mt-3 md:px-3 md:text-[20px] lg:min-h-[44px] lg:text-[16px] xl:text-[18px]">
                   {s.title}
                 </p>
 
-                <p className="mx-auto mt-1 max-w-[270px] px-2 text-[11px] font-medium leading-[1.4] text-ink-2/85 md:mt-2 md:px-4 md:text-[14px] md:leading-[1.45]">
+                <p className="mx-auto mt-1 max-w-[270px] px-2 text-[11px] font-medium leading-[1.4] text-ink-2/85 md:mt-2 md:px-3 md:text-[13px] md:leading-[1.45] lg:text-[11.5px]">
                   {s.text}
                 </p>
 
                 {/* Ticked points */}
-                <ul className="mx-auto mt-2 space-y-1 px-2 text-left md:mt-3.5 md:space-y-1.5">
+                <ul className="mx-auto mt-2 space-y-1 px-2 text-left md:mt-3 md:space-y-1.5 lg:px-3">
                   {s.points.map((pt) => (
-                    <li key={pt} className="flex items-start gap-1.5 text-[11px] font-medium leading-snug text-ink-2 md:gap-2.5 md:text-[14px]">
-                      <svg viewBox="0 0 16 16" className="mt-0.5 size-3 shrink-0 text-brand-dark md:size-4" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <li key={pt} className="flex items-start gap-1.5 text-[11px] font-medium leading-snug text-ink-2 md:gap-2 md:text-[13px] lg:text-[11px]">
+                      <svg viewBox="0 0 16 16" className="mt-0.5 size-3 shrink-0 text-brand-dark md:size-3.5" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                         <path d="M2.8 8.4 6.3 12l7-7.6" />
                       </svg>
                       {pt}
@@ -123,7 +123,7 @@ export function OurServices() {
                 {/* Explore More button */}
                 <span className="mt-auto block pt-3 md:pt-5">
                   <span
-                    className={`inline-flex h-8 items-center gap-1.5 rounded-full px-4 font-heading text-[12px] font-bold shadow-[0_3px_0_0_#ffc107] transition-colors duration-300 md:h-11 md:gap-2.5 md:px-7 md:text-[15px] ${
+                    className={`inline-flex h-8 items-center gap-1.5 rounded-full px-4 font-heading text-[12px] font-bold shadow-[0_3px_0_0_#ffc107] transition-colors duration-300 md:h-10 md:gap-2 md:px-6 md:text-[14px] lg:px-4 lg:text-[12px] xl:px-5 ${
                       s.popular ? "bg-brand text-ink shadow-[0_3px_0_0_#e0a100] group-hover:bg-brand-dark" : "bg-navy text-white group-hover:bg-ink"
                     }`}
                   >
