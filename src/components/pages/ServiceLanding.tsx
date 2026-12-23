@@ -53,14 +53,22 @@ function QuoteButtons({ second, secondHref = "/contact-us/" }: { second: string;
   );
 }
 
-function FactIcon({ name }: { name: "award" | "factory" | "pin" }) {
+function FactIcon({
+  name,
+  className = "mx-auto size-8 text-brand-dark",
+}: {
+  name: "award" | "factory" | "pin" | "fence";
+  className?: string;
+}) {
   return (
-    <svg viewBox="0 0 24 24" className="mx-auto size-8 text-brand-dark" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+    <svg viewBox="0 0 24 24" className={className} fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
       {name === "award" ? (
         <>
           <circle cx="12" cy="9" r="6" />
           <path d="m9.5 14.5-1.5 7 4-2 4 2-1.5-7" />
         </>
+      ) : name === "fence" ? (
+        <path d="M4 21V7l2-2.5L8 7v14M10 21V7l2-2.5L14 7v14M16 21V7l2-2.5L20 7v14M2 11h20M2 17h20" />
       ) : name === "factory" ? (
         <>
           <path d="M2 21V10l6 3.5V10l6 3.5V5h3l1 6h4v10H2Z" />
@@ -195,8 +203,30 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             <h2 className="mt-3 font-heading text-[26px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[38px]">
               {page.solutions.heading}
             </h2>
-            <p className={`mt-3 ${body}`}>Bring your brand to life with custom-made, high-quality signs for every business need:</p>
+            <p className={`mt-3 ${body}`}>
+              {page.solutions.text ?? "Bring your brand to life with custom-made, high-quality signs for every business need:"}
+            </p>
           </div>
+
+          {page.solutionTiles && (
+            <ul className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 lg:grid-cols-5">
+              {page.solutionTiles.map((t) => (
+                <li
+                  key={t.title}
+                  className="rounded-2xl border-t-[3px] border-brand bg-white p-4 shadow-[0_6px_22px_-10px_rgba(13,23,29,0.25)] md:p-5"
+                >
+                  <FactIcon name="fence" className="size-6 text-brand-dark md:size-7" />
+                  <p className="mt-3 font-heading text-[14px] font-bold leading-snug text-ink-2 md:text-[16px]">{t.title}</p>
+                  <p className="mt-1.5 flex items-start gap-1.5 text-[12px] leading-snug text-muted md:text-[13.5px]">
+                    <svg viewBox="0 0 16 16" className="mt-0.5 size-3 shrink-0 text-brand-dark" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M2.8 8.4 6.3 12l7-7.6" />
+                    </svg>
+                    {t.note}
+                  </p>
+                </li>
+              ))}
+            </ul>
+          )}
 
           {page.cards ? (
             <ul className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 lg:grid-cols-4">
@@ -248,9 +278,9 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
                   {b.text}
                 </h3>
               ) : b.type === "ul" ? (
-                <ul key={i} className="list-disc space-y-1 pl-5 marker:text-brand-dark">
+                <ul key={i} className={`list-disc space-y-1 pl-5 marker:text-brand-dark ${b.items.length > 9 ? "gap-x-10 sm:columns-2 lg:columns-3" : ""}`}>
                   {b.items.map((t) => (
-                    <li key={t}>
+                    <li key={t} className="break-inside-avoid">
                       <RichText text={t} />
                     </li>
                   ))}

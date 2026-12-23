@@ -25,9 +25,11 @@ export type LandingPage = {
     text: string;
     image: { src: string; alt: string };
     second: { label: string; href: string };
-    facts: { icon: "award" | "factory" | "pin"; title: string; note: string }[];
+    facts: { icon: "award" | "factory" | "pin" | "fence"; title: string; note: string }[];
   };
-  solutions: { eyebrow: string; heading: string };
+  solutions: { eyebrow: string; heading: string; text?: string };
+  /** Service tiles (name and one-line note) shown above the project carousel. */
+  solutionTiles?: { title: string; note: string }[];
   /** Project photos shown in the solutions carousel. */
   gallery: { src: string; alt: string }[];
   /** Signage page: category cards instead of a carousel. */
@@ -686,9 +688,9 @@ export const landingPages: LandingPage[] = [
     "path": "/pvc-fencing-dubai/",
     "title": "PVC Fence Supplier in Dubai & UAE | Professional Neon",
     "description": "Leading PVC fence supplier in Dubai & UAE. Quality fencing solutions for residential & commercial properties. Free installation quotes available.",
-    "banner": "PVC Fence Supplier in Dubai",
+    "banner": "Fence Supplier in UAE",
     "bannerAs": "h1",
-    "bannerImage": "/images/hero/slide-05.webp",
+    "bannerImage": "/images/hero/banner-fence.webp",
     "crumb": "PVC Fence",
     "tags": {
       "aboutEyebrow": "p",
@@ -698,11 +700,23 @@ export const landingPages: LandingPage[] = [
       "why": "p",
       "cta": "p"
     },
-    "introHeading": "Dubai's trusted PVC Fence Supplier Experts Since 2007",
-    "solutions": {
-      "eyebrow": "PVC Fence",
-      "heading": "💡 Professional PVC Fence Dubai"
+    "introHeading": "Your Trusted Fence Supplier In UAE",
+    "intro": {
+      "text": "Custom PVC site fencing, construction fence, chain link fence, branding for fence, hoarding and complete solutions across the UAE.",
+      "image": { "src": "/images/pages/card-pvc-fence.webp", "alt": "Branded site fencing installed along a road by Professional Neon" },
+      "second": { "label": "View Portfolio", "href": "/portfolio/pvc-fence/" },
+      "facts": [
+        { "icon": "award", "title": "Since 2006", "note": "Company experience" },
+        { "icon": "fence", "title": "In-House Fabrication", "note": "Custom design & production" },
+        { "icon": "pin", "title": "Across UAE", "note": "Delivery & installation" }
+      ]
     },
+    "solutions": {
+      "eyebrow": "Professional Neon • Fencing & Hoarding Solutions",
+      "heading": "Comprehensive Fencing & Hoarding Solutions across UAE",
+      "text": "State-of-the-art in-house design, fabrication, and installation for construction, events, and perimeter security"
+    },
+    "solutionTiles": [{"title": "PVC Echo Panel Fencing", "note": "Reusable noise-dampening PVC modular panels"}, {"title": "Temporary Site Fencing", "note": "Fast-deployment perimeter security mesh"}, {"title": "Construction Fence", "note": "Heavy-duty boundary security & framing"}, {"title": "Corrugated GI Fence", "note": "Weather-resistant galvanized sheet fencing"}, {"title": "Chain Link Fence", "note": "High-security galvanized & PVC-coated wire"}, {"title": "Fence Contractor", "note": "Certified installation & turnkey management"}, {"title": "Construction Hoarding", "note": "Branded hoarding walls & site enclosures"}, {"title": "PVC Fencing Installation", "note": "Expert assembly & site preparation"}, {"title": "Temporary Site Fencing Supply UAE", "note": "Rapid delivery & rental supply across UAE"}, {"title": "Fence Branding & Banner Printing", "note": "Large-format banner & fence wraps"}],
     "gallery": [
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-2-rushuo4zpn1d3w3mmv11obm8wnfn2jqlibg06lhfa8.jpeg",
@@ -752,103 +766,599 @@ export const landingPages: LandingPage[] = [
     "article": [
       {
         "type": "h2",
-        "text": "Premium PVC Fence Supplier in Dubai & UAE"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon is a reputable organization in the signage and construction sector. Over the years, we have gained an esteemed reputation as a premium PVC fence supplier in Dubai and throughout the UAE."
-      },
-      {
-        "type": "p",
-        "text": "Our Dubai PVC fencing is well-known for its superior durability, strength, and weather features. We design PVC fencing solutions for the harsh climates of the region to deliver an attractive product while maintaining performance, regardless of the application. We will help simplify the complex process of delivery and professional installation in whatever parts of Dubai, Abu Dhabi, Sharjah, and anywhere in the UAE might be relevant for your project. Be it for commercial, industrial, or some temporary application, we are here to assist."
-      },
-      {
-        "type": "p",
-        "text": "Over the years, PVC fencing has been increasingly accepted as the practical solution for businesses that require strong borders and protection that is built to last without sacrificing design. As the best PVC fence supplier in UAE, all of our fences are ideally fabricated and tested against the standards. We ensure that each solution is effectively built to withstand the challenges that the sand, sun, and humidity present, year after year."
-      },
-      {
-        "type": "h2",
-        "text": "Why Choose Professional Neon for PVC Fencing"
-      },
-      {
-        "type": "p",
-        "text": "When choosing a PVC fence supplier in Dubai, knowledge and technology become essential. Professional Neon has almost 20 years’ experience with innovative manufacturing techniques in making fences that last. We have an advanced workshop in Sharjah and we are equipped with CNC routers, laser cutters and water-jet machines. This way we ensure every piece we fabricate receives the attention and detail it deserves."
-      },
-      {
-        "type": "p",
-        "text": "A critical part of every project is lasting durability. Our PVC fence Dubai is extremely durable and won’t crack, fade or rust even during the extreme summer conditions in the city.\nLong-lasting durable PVC requires quite less maintenance to continue to look new and is as strong as the day it was installed. Our PVC fence Dubai will last through the heat, blowing sandstorms and heavy use, making it an excellent business investment."
-      },
-      {
-        "type": "p",
-        "text": "Although commercial quality is just one reason for clients choosing us, the professional installation that accompanies our fencing and durable materials is another. Our professional staff manages everything from measurement and fabrication to installation. They ensure your fence fits your project scope, purpose and specifics perfectly. Professional Neon is a superior option for companies looking for a reliable, durable, and aesthetically pleasing fencing option in the UAE."
-      },
-      {
-        "type": "h2",
-        "text": "PVC Fencing Solutions Across UAE"
-      },
-      {
-        "type": "p",
-        "text": "PVC fencing is not limited to one application, at Professional Neon we can offer a flexible fence option for all sorts of industries and size projects. Our fences can act as a barrier or a branding opportunity to a [construction](/construction-fencing-dubai/) site or commercial building. Take a look at the portfolio section to demonstrate the surrounding industries in the UAE that use our PVC fences that we have completed."
-      },
-      {
-        "type": "p",
-        "text": "As a PVC fence supplier in Dubai, we understand that durability and design are both important. Our PVC fences are engineered, we provide fencing that withstands the elements, also looks clean and professional. Our frames have been used successfully at construction sites effectively in safety and appearance. Our team can create customized options for businesses that seek larger scale selections."
-      },
-      {
-        "type": "p",
-        "text": "We can provide fencing solutions across the UAE. If a business seeks a certain level of consistency across the nation, Professional Neon can offer smooth supply and installation no matter the location."
-      },
-      {
-        "type": "h2",
-        "text": "Dubai PVC Fence Installation"
-      },
-      {
-        "type": "p",
-        "text": "Dubai’s construction industry is booming, and it requires a functional and reliable fence. Professional Neon provides Dubai PVC fencing installation services that meet the highest standards. Our fences are lightweight, strong, and easy to install. Built for the desert climate of Dubai, these fences do not allow sand, UV light, or heat to damage them."
-      },
-      {
-        "type": "p",
-        "text": "Connect with us if you require temporary fencing around a construction site, or a permanent solution. Our team guarantees speedy delivery and professional results. By working with Professional Neon, you’re partnering with a company that understands the needs of industries. That’s why we’re here providing PVC fence solutions suited and aligned with those needs. As a full-service company providing signage and construction support, we provide fencing solutions that resonate to other parts of the project. Our professionals will ensure they have project concerns in mind."
-      },
-      {
-        "type": "h2",
-        "text": "Cost-Effective Durability & Minimal Maintenance Requirements"
-      },
-      {
-        "type": "p",
-        "text": "With us as your PVC fence supplier Abu Dhabi & Dubai, you are making an investment that will provide you with long-term value. Our PVC fence solutions are a low-maintenance option for fencing compared to traditional wooden or metal fences."
-      },
-      {
-        "type": "p",
-        "text": "Our PVC fence Dubai is an economical solution for property managers who are trying to cut back on their on-going operating expenses. Well-made PVC fence materials from Professional Neon can withstand extreme heat, UV radiation without deteriorating."
-      },
-      {
-        "type": "p",
-        "text": "The money saved by eliminating the need to maintain your PVC Fence will pay off for you over time. This is an excellent choice for residential and commercial customers. Since Professional Neon has made a commitment to quality, you can rest assured that your fence will remain strong and beautiful."
-      },
-      {
-        "type": "h2",
-        "text": "Custom Design Solutions for Residential & Commercial Properties"
-      },
-      {
-        "type": "p",
-        "text": "As the top PVC fence supplier in Dubai and throughout the UAE, we recognize that each property has its own set of specific requirements. Enhance the aesthetic appeal of a residential villa or improve the functional security of an apartment building or commercial property. Our team of experts will provide a custom design consultation based on your specific needs. We work in collaboration with property owners and developers to offer custom fence designs that sync with the architectural style of each property. Our team ensures to meet all local building code requirements."
-      },
-      {
-        "type": "p",
-        "text": "Our PVC fencing solutions provide you with options that will work in any type of landscape, terrain, height and specification, anywhere in Dubai, Abu Dhabi, and throughout the Emirates. As a reputable PVC fence supplier in UAE, we will guarantee that your investment in fencing will provide both physical protection and visual enhancement for many years."
+        "text": "Fence Suppliers in Dubai – Complete Fencing & Hoarding Solutions in UAE"
       },
       {
         "type": "h3",
-        "text": "Commercial PVC Fencing"
+        "text": "Professional Fencing Manufacturer, Supplier & Installer in Dubai"
       },
       {
         "type": "p",
-        "text": "Aside from [construction](/construction-fencing-dubai/) and temporary barriers, PVC fencing is an outstanding option for commercial use. As your [PVC fence supplier Abu Dhabi](/portfolio/pvc-fence/), we provide products designed to provide a clean, professional look while withstanding heavy use."
+        "text": "Professional Neon Advertising is a trusted fencing company in Dubai, UAE, specializing in custom fencing design, fabrication, supply and installation. Established in 2006, we bring 20+ years of industry experience in delivering professional fencing, construction hoarding and perimeter protection solutions for businesses, contractors and construction projects across the UAE."
       },
       {
         "type": "p",
-        "text": "PVC products remain stable in looks and character throughout their useful life. This makes it a smart purchase for any company seeking a long-term solution. Professional Neon has completed many projects in Dubai, Sharjah, and Abu Dhabi, becoming the leading PVC fence supplier in UAE."
+        "text": "We are experienced in providing temporary fencing, PVC site fencing, construction site hoarding, branded advertising hoarding, metal fencing, security perimeter barriers, event fencing and crowd control solutions."
+      },
+      {
+        "type": "p",
+        "text": "From temporary construction site fencing and portable fence panels to customized advertising hoarding and large-scale perimeter fencing projects, we provide complete fencing and hoarding solutions tailored to your project requirements, site conditions and branding needs."
+      },
+      {
+        "type": "p",
+        "text": "Whether you are looking for fence suppliers in Dubai, fencing contractors in Sharjah, temporary fence manufacturers in UAE or professional construction hoarding installation, Professional Neon delivers customized solutions with quality materials and professional workmanship."
+      },
+      {
+        "type": "p",
+        "text": "**Looking for reliable fence suppliers in Dubai? Contact Professional Neon today for a free consultation and quotation.**"
+      },
+      {
+        "type": "h2",
+        "text": "Our Complete Fencing & Hoarding Solutions in Dubai & UAE"
+      },
+      {
+        "type": "p",
+        "text": "We offer a comprehensive range of temporary fencing, construction hoarding, security fencing, advertising barriers and event perimeter protection solutions for construction sites, commercial developments, industrial facilities, infrastructure projects and public events."
+      },
+      {
+        "type": "p",
+        "text": "As a professional fencing supplier and hoarding manufacturer in UAE, we provide customized fencing systems for different commercial, industrial and construction applications."
+      },
+      {
+        "type": "h3",
+        "text": "1. Temporary Fencing & Construction Site Fencing"
+      },
+      {
+        "type": "p",
+        "text": "Secure your construction site and control site access with professionally designed temporary fencing solutions. We provide practical temporary fence panels and construction fencing systems for building projects, infrastructure developments, commercial properties and temporary site boundaries."
+      },
+      {
+        "type": "p",
+        "text": "Our temporary fencing solutions help establish clear site perimeters, separate restricted areas and improve construction site organization."
+      },
+      {
+        "type": "p",
+        "text": "**Our temporary fencing and construction site fencing services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Construction Site Fencing"
+      },
+      {
+        "type": "li",
+        "text": "PVC Temporary Site Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Fence Panels"
+      },
+      {
+        "type": "li",
+        "text": "Portable Temporary Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Modular Temporary Fence Systems"
+      },
+      {
+        "type": "li",
+        "text": "Construction Boundary Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Perimeter Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Removable Site Fence Panels"
+      },
+      {
+        "type": "li",
+        "text": "Heavy-Duty Temporary Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Safety Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Construction Fence Suppliers"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Site Security Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Construction Project Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Building Site Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Fence Installation"
+      },
+      {
+        "type": "h3",
+        "text": "2. Construction Hoarding & Advertising Hoarding"
+      },
+      {
+        "type": "p",
+        "text": "Create a professional construction site appearance while promoting your brand with customized construction hoarding and advertising hoarding solutions."
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon provides branded hoarding panels, printed construction barriers and customized perimeter hoarding for construction companies, property developers, contractors and commercial projects."
+      },
+      {
+        "type": "p",
+        "text": "Our construction hoarding solutions help conceal construction areas, improve site presentation and transform project boundaries into effective advertising and branding spaces."
+      },
+      {
+        "type": "p",
+        "text": "**Our construction and advertising hoarding services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Branded Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Advertising Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Printed Hoarding Solutions"
+      },
+      {
+        "type": "li",
+        "text": "PVC Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Metal Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "ACP Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Custom Hoarding Fabrication"
+      },
+      {
+        "type": "li",
+        "text": "Promotional Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Project Branding Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Perimeter Hoarding Systems"
+      },
+      {
+        "type": "li",
+        "text": "Construction Boundary Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Outdoor Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Hoarding Installation"
+      },
+      {
+        "type": "li",
+        "text": "Custom Printed Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Panel Manufacturing"
+      },
+      {
+        "type": "li",
+        "text": "Site Hoarding and Fencing Solutions"
+      },
+      {
+        "type": "h3",
+        "text": "3. Metal, Steel & Security Fencing"
+      },
+      {
+        "type": "p",
+        "text": "Protect commercial, industrial and construction properties with durable metal and security fencing solutions. We provide customized fencing options designed to establish secure boundaries and support different site protection requirements."
+      },
+      {
+        "type": "p",
+        "text": "Our metal fencing solutions are suitable for industrial facilities, warehouses, commercial properties, construction sites, factories and infrastructure developments."
+      },
+      {
+        "type": "p",
+        "text": "**Our metal and security fencing services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Metal Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Steel Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Galvanized Steel Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Welded Mesh Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Chain Link Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Industrial Perimeter Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Security Perimeter Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Heavy-Duty Metal Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Commercial Boundary Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Custom Metal Fence Fabrication"
+      },
+      {
+        "type": "li",
+        "text": "Metal Fence Panels"
+      },
+      {
+        "type": "li",
+        "text": "Industrial Security Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Outdoor Metal Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Steel Fence Manufacturing"
+      },
+      {
+        "type": "li",
+        "text": "Protective Perimeter Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Commercial Security Barriers"
+      },
+      {
+        "type": "h3",
+        "text": "4. Perimeter Barriers & Site Protection Solutions"
+      },
+      {
+        "type": "p",
+        "text": "Improve site security and manage access with customized perimeter barriers and temporary protection systems. Our solutions are suitable for construction projects, commercial developments, industrial properties and restricted-access areas."
+      },
+      {
+        "type": "p",
+        "text": "We provide practical barriers to help organize work zones, separate pedestrian areas and establish controlled site boundaries."
+      },
+      {
+        "type": "p",
+        "text": "**Our perimeter barrier and site protection services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Security Perimeter Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Safety Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Pedestrian Safety Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Access Control Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Site Boundary Protection"
+      },
+      {
+        "type": "li",
+        "text": "Industrial Safety Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Portable Barrier Systems"
+      },
+      {
+        "type": "li",
+        "text": "Restricted Area Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Project Perimeter Protection"
+      },
+      {
+        "type": "li",
+        "text": "Construction Perimeter Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Security Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Construction Boundary Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Site Protection Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Heavy-Duty Perimeter Barriers"
+      },
+      {
+        "type": "h3",
+        "text": "5. Event Fencing & Crowd Control Barriers"
+      },
+      {
+        "type": "p",
+        "text": "Manage event spaces and improve crowd organization with professional event fencing and crowd control barrier solutions."
+      },
+      {
+        "type": "p",
+        "text": "We provide temporary fencing and barrier systems for exhibitions, concerts, festivals, corporate events, outdoor activities and public gatherings."
+      },
+      {
+        "type": "p",
+        "text": "Our event fencing solutions help organize pedestrian movement, establish designated areas and maintain organized event perimeters."
+      },
+      {
+        "type": "p",
+        "text": "**Our event fencing and crowd control services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Event Temporary Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Crowd Control Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Portable Event Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Event Perimeter Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Concert & Festival Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Exhibition Event Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Pedestrian Control Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Outdoor Event Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Crowd Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Event Safety Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Event Security Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Crowd Control Fence Panels"
+      },
+      {
+        "type": "li",
+        "text": "Portable Metal Event Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Event Fence Panels"
+      },
+      {
+        "type": "h3",
+        "text": "6. Site Branding, Printed Fencing & Project Hoarding"
+      },
+      {
+        "type": "p",
+        "text": "Promote your construction project and strengthen brand visibility with customized printed fencing, branded site barriers and project hoarding solutions."
+      },
+      {
+        "type": "p",
+        "text": "We combine practical site boundary solutions with professional graphics and advertising displays to create attractive and informative construction environments."
+      },
+      {
+        "type": "p",
+        "text": "Our customized branding solutions are suitable for real estate developers, construction companies, contractors, infrastructure projects and commercial developments."
+      },
+      {
+        "type": "p",
+        "text": "**Our site branding and printed fencing services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Branded Construction Site Fencing"
+      },
+      {
+        "type": "li",
+        "text": "Printed Temporary Fence Panels"
+      },
+      {
+        "type": "li",
+        "text": "Custom Advertising Fence Panels"
+      },
+      {
+        "type": "li",
+        "text": "Project Branding Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Graphics"
+      },
+      {
+        "type": "li",
+        "text": "Promotional Fence Branding"
+      },
+      {
+        "type": "li",
+        "text": "Printed Perimeter Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Developer & Contractor Branding"
+      },
+      {
+        "type": "li",
+        "text": "Custom Project Information Boards"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Advertising Displays"
+      },
+      {
+        "type": "li",
+        "text": "Branded PVC Fence Panels"
+      },
+      {
+        "type": "li",
+        "text": "Printed Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Outdoor Project Advertising"
+      },
+      {
+        "type": "li",
+        "text": "Custom Fence Branding Solutions"
+      },
+      {
+        "type": "h2",
+        "text": "Why Choose Professional Neon for Fencing & Hoarding in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon Advertising combines industry experience, fabrication capabilities and practical project solutions to deliver reliable fencing and hoarding services."
+      },
+      {
+        "type": "li",
+        "text": "**20+ Years of Experience:** Established in 2006, serving businesses and construction projects with professional advertising, fencing and site solutions."
+      },
+      {
+        "type": "li",
+        "text": "**In-House Fabrication:** Custom design, fabrication and production for different fencing and hoarding requirements."
+      },
+      {
+        "type": "li",
+        "text": "**Customized Solutions:** Fencing and hoarding systems tailored to project dimensions, site conditions and business requirements."
+      },
+      {
+        "type": "li",
+        "text": "**Quality Materials:** PVC, metal, steel, ACP and other suitable materials for different applications."
+      },
+      {
+        "type": "li",
+        "text": "**Complete Project Solutions:** From design and fabrication to supply and professional installation."
+      },
+      {
+        "type": "li",
+        "text": "**Branded Hoarding Solutions:** Customized printed panels and advertising hoarding to improve project visibility."
+      },
+      {
+        "type": "li",
+        "text": "**Professional Installation:** Experienced installation support for construction, commercial and event projects."
+      },
+      {
+        "type": "li",
+        "text": "**UAE-Wide Service:** Serving Dubai, Sharjah, Abu Dhabi and other Emirates."
+      },
+      {
+        "type": "h2",
+        "text": "Professional Fence Supplier & Hoarding Company Serving Dubai, Sharjah & UAE"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon Advertising is committed to providing customized fencing and hoarding solutions that help businesses protect project boundaries, organize construction sites and improve brand visibility."
+      },
+      {
+        "type": "p",
+        "text": "Whether you require temporary construction fencing, PVC site fencing, branded construction hoarding, metal fencing, security perimeter barriers or event crowd control solutions, our team can assist with your project requirements from concept to completion."
+      },
+      {
+        "type": "p",
+        "text": "We work with construction companies, property developers, contractors, industrial businesses, event organizers and commercial establishments to deliver practical fencing and hoarding solutions."
+      },
+      {
+        "type": "p",
+        "text": "As a fencing supplier serving Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, we support projects throughout the UAE, subject to project requirements."
+      },
+      {
+        "type": "h2",
+        "text": "Get a Free Quote for Fencing & Hoarding in Dubai"
+      },
+      {
+        "type": "p",
+        "text": "Looking for professional fence suppliers or construction hoarding contractors in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "Contact Professional Neon Advertising today for customized fencing, temporary site fencing, construction hoarding, advertising barriers and perimeter protection solutions."
+      },
+      {
+        "type": "p",
+        "text": "Share your project requirements, site dimensions and preferred fencing specifications with our team to receive professional assistance and a customized quotation."
+      },
+      {
+        "type": "p",
+        "text": "**Professional Neon Advertising – Your Trusted Fencing & Hoarding Partner in UAE.**"
       }
     ],
     "specialize": "Comprehensive Signage Advertising Solutions",
