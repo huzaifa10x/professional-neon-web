@@ -67,6 +67,7 @@ export const mainNav: NavItem[] = [
           { label: "3D Mockup", href: "/portfolio/3d-mockup/", image: `${THUMBS}/3D-Mouckup1-1-rusibiew5s3b4dmzan3eukmk26fdzblgto86q2ihsw.jpg` },
           { label: "Event Backdrop", href: "/portfolio/event-backdrop/", image: `${THUMBS}/Event-Backdrop1-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg` },
           { label: "Exhibition Stands", href: "/exhibition-stands-dubai/", image: "/images/home/services/exhibition-stands.webp" },
+          { label: "Event Production", href: "/event-production-dubai/", image: "/images/pages/event-production-stage.webp" },
         ],
       },
       { label: "Fencing Hoardings", href: "/portfolio/fencing-hoardings/", image: "/images/pages/card-hoarding.webp", links: [{ label: "PVC Fence", href: "/portfolio/pvc-fence/", image: "/images/pages/card-pvc-fence.webp" }] },
@@ -90,7 +91,7 @@ export const mainNav: NavItem[] = [
 
 /** Service shortcuts shown under the main navigation. */
 export const serviceLinks = [
-  { label: "Event production", href: "/portfolio/event-backdrop/", icon: "/images/icons/svc-event.svg" },
+  { label: "Event production", href: "/event-production-dubai/", icon: "/images/icons/svc-event.svg" },
   { label: "Exhibition Stands", href: "/exhibition-stands-dubai/", icon: "/images/icons/svc-exhibition.svg" },
   { label: "Signage", href: "/signage/", icon: "/images/icons/svc-signage.svg" },
   { label: "Hoarding", href: "/portfolio/fencing-hoardings/", icon: "/images/icons/svc-hoarding.svg" },

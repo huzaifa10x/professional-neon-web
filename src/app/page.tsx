@@ -15,6 +15,7 @@ import { faqPlainText, faqs } from "@/content/home";
 import { SITE_NAME, SITE_URL } from "@/lib/site";
 import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { LANGUAGE } from "@/lib/schema";
+import ServicesSection from "@/components/home/ServicesSection";
 
 const title = "Signage Company in Sharjah & Dubai | Professional Neon";
 const description =
@@ -80,6 +81,7 @@ export default function HomePage() {
       <JsonLd data={graph} />
       <BreadcrumbSchema path="/" />
       <HeroSlider />
+      <ServicesSection />
       <OurServices />
       <AboutSection />
       <SignageSolutions />
