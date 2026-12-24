@@ -1378,10 +1378,10 @@ export const landingPages: LandingPage[] = [
       "why": "h2",
       "cta": "h2"
     },
-    "introHeading": "Dubai’s Trusted Signage & Advertising Experts Since 2007",
+    "introHeading": "Your Trusted Signage Manufacturing & Installation Partner in UAE",
     "solutions": {
-      "eyebrow": "Signage",
-      "heading": "💡 Our Signage Solutions"
+      "eyebrow": "PROFESSIONAL NEON SIGNAGE SOLUTIONS",
+      "heading": "Comprehensive Signage & Branding Solutions across UAE"
     },
     "gallery": [],
     "article": [],
