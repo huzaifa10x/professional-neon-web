@@ -111,27 +111,3 @@ export const signagePage = {
     ],
   },
 };
-
-/**
- * Photos the page carried before the document rewrite, kept as picture-only links: the names are
- * used for alt text and link labels, never shown, so the visible copy stays the document's.
- */
-export const signagePhotos = [
-  { name: "3D Letters", href: "/portfolio/3d-letters/", image: "/wp-content/uploads/2025/10/signboard-15-768x576.jpeg" },
-  { name: "Acrylic Signs", href: "/portfolio/acrylic-sign/", image: "/wp-content/uploads/2025/10/indoor-sticker-4-768x576.jpeg" },
-  { name: "External Signage", href: "/portfolio/external-signage/", image: "/wp-content/uploads/2025/10/damac-sign-3-768x810.jpg" },
-  { name: "Building & Directory Signs", href: "/portfolio/building-directory-sign/", image: "/wp-content/uploads/2022/11/Building-Dirctory4.jpg" },
-  { name: "Construction Sign", href: "/portfolio/construction-sign/", image: "/wp-content/uploads/2022/11/Construction-Sign2.jpg" },
-  { name: "Directional Sign", href: "/portfolio/directional-sign/", image: "/wp-content/uploads/2025/10/direction-sign-4.jpg" },
-  { name: "EMG & Caution Sign", href: "/portfolio/emg-caution-signs/", image: "/wp-content/uploads/2022/11/Emg-Caution9.jpg" },
-  { name: "Traffic & Car Parking Sign", href: "/portfolio/traffic-car-parking-signs/", image: "/wp-content/uploads/2025/10/traffic-sign.jpeg" },
-  { name: "Restaurant Sign", href: "/portfolio/restaurant-sign/", image: "/wp-content/uploads/2025/10/siganage-21-768x576.jpeg" },
-  { name: "Reception Sign", href: "/portfolio/reception-sign/", image: "/wp-content/uploads/2025/10/signage-6.jpeg" },
-  { name: "Metal Sign", href: "/portfolio/metal-signs/", image: "/wp-content/uploads/2022/11/Metal-Sign9.jpg" },
-];
-
-/** The project collage from the old "why choose" block. */
-export const signageCollage = {
-  src: "/wp-content/uploads/2025/10/17-01-Large-1024x501.jpg",
-  alt: "Retail kiosks, exhibition stands and signage projects by Professional Neon",
-};
