@@ -68,8 +68,8 @@ export default {
     },
     {
       "path": "/signage/",
-      "hash": "344da83740a9aec4dd5ada3511c08f25bdde2f45",
-      "lastmod": "2026-12-24T09:06:00.504Z"
+      "hash": "6e2f7e00b67ae26a30225528e555a1b77546aa34",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     }
   ]
 }

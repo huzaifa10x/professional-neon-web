@@ -1363,24 +1363,452 @@ export const landingPages: LandingPage[] = [
       }
     ]
   },
-  // /signage/ renders SignageLanding with the writer's document (src/content/signage-page.ts);
-  // only the metadata, banner and breadcrumb fields of this entry are used.
   {
     "slug": "signage",
     "path": "/signage/",
     "title": "Signage Company in Dubai | Professional Neon",
     "description": "Signage company in Dubai and Sharjah: 3D letters, acrylic, external, directory, wayfinding, restaurant and metal signs, all made in our own workshop.",
-    "banner": "Signage Company in Dubai",
+    "banner": "Signage Company In UAE",
     "bannerAs": "h1",
     "bannerImage": "/images/hero/banner-signage.webp",
     "crumb": "Signage",
-    "tags": { "aboutEyebrow": "p", "introHeading": "h2", "consult": "p", "eyebrow": "p", "why": "h2", "cta": "h2" },
-    "introHeading": "",
-    "solutions": { "eyebrow": "", "heading": "" },
+    "tags": {
+      "aboutEyebrow": "p",
+      "introHeading": "h2",
+      "consult": "p",
+      "eyebrow": "p",
+      "why": "h2",
+      "cta": "h2"
+    },
+    "introHeading": "Dubai’s Trusted Signage & Advertising Experts Since 2007",
+    "solutions": {
+      "eyebrow": "Signage",
+      "heading": "💡 Our Signage Solutions"
+    },
+    "solutionTileIcon": "sign",
+    "solutionTiles": [{"title": "3D Illuminated Signage", "note": "Precision 3D letters & halo-lit logos"}, {"title": "Facade & Rooftop Signage", "note": "High-rise rooftop & architectural signs"}, {"title": "Pylons & Wayfinding", "note": "External directional & pylon totems"}, {"title": "Indoor & Safety Signage", "note": "Office directories & HSE compliant signs"}, {"title": "Building Facade Signage", "note": "Full-scale exterior facade branding"}, {"title": "ACP Cladding", "note": "Architectural composite panel facade wraps"}, {"title": "Lightboxes & Flex Face", "note": "Evenly backlit signage & lightboxes"}, {"title": "Totem Signs", "note": "Freestanding totem & monument signs"}, {"title": "Neon & LED Signs", "note": "Custom glass neon, flexible LED signs & LED digital displays"}, {"title": "Parking & Traffic Signage", "note": "Parking lot guides, poles & traffic signage"}],
     "gallery": [],
-    "article": [],
-    "specialize": "",
-    "why": ""
+    "article": [
+      {
+        "type": "h2",
+        "text": "Signage Company in Dubai – Complete Signage Solutions in UAE"
+      },
+      {
+        "type": "h3",
+        "text": "Professional Signage Manufacturer, Supplier & Installer in Dubai"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon Advertising is a trusted signage company in Dubai, UAE, specializing in custom signage design, manufacturing, fabrication and installation. Established in 2006, we bring 20+ years of industry experience in delivering innovative signage and advertising solutions for businesses across the UAE."
+      },
+      {
+        "type": "p",
+        "text": "We specialize in 3D letter signage, illuminated signs, LED displays, neon signs, building facade signage, rooftop signs, pylon signs, wayfinding systems, corporate branding and industrial safety signage."
+      },
+      {
+        "type": "p",
+        "text": "From customized business signs to large-scale commercial building signage, we provide complete signage solutions tailored to your brand identity, architectural requirements and business needs."
+      },
+      {
+        "type": "p",
+        "text": "Whether you need a signage manufacturer in Dubai, a custom signboard supplier in Sharjah or professional signage installation anywhere in the UAE, Professional Neon delivers creative designs, quality materials and professional workmanship."
+      },
+      {
+        "type": "p",
+        "text": "**Looking for a reliable signage company in Dubai? Contact Professional Neon today for a free consultation and quotation.**"
+      },
+      {
+        "type": "h2",
+        "text": "Our Complete Signage Solutions in Dubai & UAE"
+      },
+      {
+        "type": "p",
+        "text": "We offer a comprehensive range of indoor, outdoor, illuminated and architectural signage solutions for commercial buildings, retail outlets, offices, restaurants, hotels, shopping malls, construction projects and industrial facilities."
+      },
+      {
+        "type": "h3",
+        "text": "1. 3D Letters & Illuminated Signage"
+      },
+      {
+        "type": "p",
+        "text": "Create a strong brand presence with premium-quality 3D letter signage and illuminated signs. We manufacture customized dimensional letters using acrylic, stainless steel, aluminum, brass and other suitable materials."
+      },
+      {
+        "type": "p",
+        "text": "Our 3D signage solutions are ideal for building facades, shopfronts, corporate offices, reception areas, retail stores and commercial establishments."
+      },
+      {
+        "type": "p",
+        "text": "**Our 3D letter and illuminated signage services include:**"
+      },
+      {
+        "type": "li",
+        "text": "3D Channel Letters (Front-lit, Backlit/Halo-lit, Dual-lit and Trimless)"
+      },
+      {
+        "type": "li",
+        "text": "3D Acrylic Letters"
+      },
+      {
+        "type": "li",
+        "text": "3D Stainless Steel Letters (Mirror, Brushed and PVC Gold/Bronze Finishes)"
+      },
+      {
+        "type": "li",
+        "text": "3D Aluminum & Brass Letters"
+      },
+      {
+        "type": "li",
+        "text": "Edge-Lit Signage"
+      },
+      {
+        "type": "li",
+        "text": "Push-Through Acrylic Signage"
+      },
+      {
+        "type": "li",
+        "text": "Reverse-Lit / Halo Signage"
+      },
+      {
+        "type": "h3",
+        "text": "2. Neon & LED Signage"
+      },
+      {
+        "type": "p",
+        "text": "Enhance your brand visibility with modern neon and LED signage. We provide customized illuminated signs, digital displays and LED advertising solutions for indoor and outdoor applications."
+      },
+      {
+        "type": "p",
+        "text": "Our LED signage solutions help businesses attract attention, communicate promotions and create impressive visual experiences."
+      },
+      {
+        "type": "p",
+        "text": "**Our neon and LED signage services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Glass Neon Signs"
+      },
+      {
+        "type": "li",
+        "text": "LED Neon Flex Signs"
+      },
+      {
+        "type": "li",
+        "text": "3D LED Digital Displays"
+      },
+      {
+        "type": "li",
+        "text": "Indoor & Outdoor LED Screens"
+      },
+      {
+        "type": "li",
+        "text": "LED Message Boards / Ticker Signs"
+      },
+      {
+        "type": "li",
+        "text": "Programmable Menu Boards"
+      },
+      {
+        "type": "h3",
+        "text": "3. Building Facade & Outdoor Signage"
+      },
+      {
+        "type": "p",
+        "text": "Make your business stand out with professionally designed outdoor signage and architectural building signs. We manufacture and install durable external signage solutions that improve visibility and strengthen your corporate identity."
+      },
+      {
+        "type": "p",
+        "text": "Our outdoor signage is suitable for commercial towers, shopping centres, hotels, retail outlets, restaurants, industrial facilities and large-scale developments."
+      },
+      {
+        "type": "p",
+        "text": "**Our building facade and outdoor signage services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Rooftop Signage"
+      },
+      {
+        "type": "li",
+        "text": "Building Facade Signage"
+      },
+      {
+        "type": "li",
+        "text": "ACP / Cladding Fascia Signs"
+      },
+      {
+        "type": "li",
+        "text": "Shopfront / Storefront Signage"
+      },
+      {
+        "type": "li",
+        "text": "Lightboxes / Flex Face & Backlit Signs"
+      },
+      {
+        "type": "li",
+        "text": "Projecting / Blade Signs"
+      },
+      {
+        "type": "li",
+        "text": "Awning & Canopy Signage"
+      },
+      {
+        "type": "li",
+        "text": "Billboards & Spectaculars"
+      },
+      {
+        "type": "h3",
+        "text": "4. Pylons, Totems & Wayfinding Signage"
+      },
+      {
+        "type": "p",
+        "text": "Improve navigation and business visibility with customized pylon signs, monument signs, totem towers and directional signage."
+      },
+      {
+        "type": "p",
+        "text": "We design and manufacture freestanding signage and wayfinding systems for commercial properties, business parks, shopping malls, hospitals, hotels, residential communities and industrial facilities."
+      },
+      {
+        "type": "p",
+        "text": "**Our pylon, totem and wayfinding signage services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Pylon Signs / Monument Signs"
+      },
+      {
+        "type": "li",
+        "text": "Totem Signs / Freestanding Towers"
+      },
+      {
+        "type": "li",
+        "text": "Wayfinding Signage"
+      },
+      {
+        "type": "li",
+        "text": "Directional & Arrow Signage"
+      },
+      {
+        "type": "li",
+        "text": "Directory Boards / Lobby Directories"
+      },
+      {
+        "type": "li",
+        "text": "Room Nameplates & Door Signs"
+      },
+      {
+        "type": "li",
+        "text": "Parking & Traffic Signage"
+      },
+      {
+        "type": "h3",
+        "text": "5. Interior, Corporate & Retail Signage"
+      },
+      {
+        "type": "p",
+        "text": "Create an attractive and professional environment with customized indoor signage, office branding and retail display solutions."
+      },
+      {
+        "type": "p",
+        "text": "From reception logos and feature walls to glass frosting, wall graphics and promotional displays, we help businesses maintain a consistent and professional brand identity."
+      },
+      {
+        "type": "p",
+        "text": "**Our interior, corporate and retail signage services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Reception & Feature Wall Signage"
+      },
+      {
+        "type": "li",
+        "text": "Office Branding & Wall Graphics"
+      },
+      {
+        "type": "li",
+        "text": "Glass Frosting & Privacy Decals"
+      },
+      {
+        "type": "li",
+        "text": "A-Frames & Pavement Signs"
+      },
+      {
+        "type": "li",
+        "text": "Hanging / Suspended Signs"
+      },
+      {
+        "type": "li",
+        "text": "Exhibition & Event Backdrops"
+      },
+      {
+        "type": "h3",
+        "text": "6. Safety, Compliance & Industrial Signage"
+      },
+      {
+        "type": "p",
+        "text": "Promote workplace safety and improve site communication with professionally designed safety, compliance and industrial signage."
+      },
+      {
+        "type": "p",
+        "text": "We provide durable and clearly visible signage for construction sites, factories, warehouses, commercial buildings, industrial facilities and infrastructure projects."
+      },
+      {
+        "type": "p",
+        "text": "**Our safety, compliance and industrial signage services include:**"
+      },
+      {
+        "type": "li",
+        "text": "HSE / Safety Signage"
+      },
+      {
+        "type": "li",
+        "text": "Fire Exit & Evacuation Maps"
+      },
+      {
+        "type": "li",
+        "text": "Hazard & Warning Signs"
+      },
+      {
+        "type": "li",
+        "text": "Site Hoarding & Perimeter Signage"
+      },
+      {
+        "type": "li",
+        "text": "Asset & Equipment ID Tags"
+      },
+      {
+        "type": "h2",
+        "text": "Why Choose Professional Neon for Signage in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon Advertising combines creativity, technical expertise and industry experience to deliver high-quality signage solutions."
+      },
+      {
+        "type": "li",
+        "text": "**20+ Years of Experience:** Established in 2006, serving businesses with professional signage and advertising solutions."
+      },
+      {
+        "type": "li",
+        "text": "**Complete Signage Manufacturing:** Design, fabrication, production and installation under one roof."
+      },
+      {
+        "type": "li",
+        "text": "**Custom Signage Solutions:** Tailored designs to match your brand, building and business requirements."
+      },
+      {
+        "type": "li",
+        "text": "**Quality Materials:** Acrylic, stainless steel, aluminum, brass, LED and other suitable materials."
+      },
+      {
+        "type": "li",
+        "text": "**Indoor & Outdoor Expertise:** Signage solutions for different commercial and industrial environments."
+      },
+      {
+        "type": "li",
+        "text": "**Professional Installation:** Experienced installation teams for various signage applications."
+      },
+      {
+        "type": "li",
+        "text": "**UAE-Wide Service:** Serving Dubai, Sharjah, Abu Dhabi and other Emirates."
+      },
+      {
+        "type": "h2",
+        "text": "Professional Signage Manufacturer & Supplier Serving UAE"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon Advertising is committed to delivering innovative signage solutions that help businesses improve visibility, attract customers and build stronger brand identities."
+      },
+      {
+        "type": "p",
+        "text": "Whether you require illuminated 3D letters, LED displays, building facade signage, rooftop signs, pylon towers, corporate branding or industrial safety signs, our team can provide customized solutions from concept to completion."
+      },
+      {
+        "type": "p",
+        "text": "We proudly serve businesses across Dubai, Sharjah, Abu Dhabi and the wider UAE."
+      },
+      {
+        "type": "h2",
+        "text": "Get a Free Quote for Custom Signage in Dubai"
+      },
+      {
+        "type": "p",
+        "text": "Looking for a professional signage company in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "Contact Professional Neon Advertising today for expert advice, customized signage design, manufacturing and installation."
+      },
+      {
+        "type": "p",
+        "text": "Share your project requirements with our team and let us help you create impactful signage for your business."
+      },
+      {
+        "type": "p",
+        "text": "**Professional Neon Advertising – Your Trusted Signage Partner in UAE.**"
+      }
+    ],
+    "specialize": "🏗️ Beyond Signage – Complete Advertising Solutions",
+    "why": "💪 Why Choose Professional Neon Advertising",
+    "cards": [
+      {
+        "title": "3D Letters",
+        "href": "/portfolio/3d-letters/",
+        "image": "/wp-content/uploads/2025/10/signboard-15-768x576.jpeg"
+      },
+      {
+        "title": "Acrylic Signs",
+        "href": "/portfolio/acrylic-sign/",
+        "image": "/wp-content/uploads/2025/10/indoor-sticker-4-768x576.jpeg"
+      },
+      {
+        "title": "External Signage",
+        "href": "/portfolio/external-signage/",
+        "image": "/wp-content/uploads/2025/10/damac-sign-3-768x810.jpg"
+      },
+      {
+        "title": "Building & Directory Signs",
+        "href": "/portfolio/building-directory-sign/",
+        "image": "/wp-content/uploads/2022/11/Building-Dirctory4.jpg"
+      },
+      {
+        "title": "Construction Sign",
+        "href": "/portfolio/construction-sign/",
+        "image": "/wp-content/uploads/2022/11/Construction-Sign2.jpg"
+      },
+      {
+        "title": "Directional Sign",
+        "href": "/portfolio/directional-sign/",
+        "image": "/wp-content/uploads/2025/10/direction-sign-4.jpg"
+      },
+      {
+        "title": "EMG & Caution Sign",
+        "href": "/portfolio/emg-caution-signs/",
+        "image": "/wp-content/uploads/2022/11/Emg-Caution9.jpg"
+      },
+      {
+        "title": "Traffic & Car Parking Sign",
+        "href": "/portfolio/traffic-car-parking-signs/",
+        "image": "/wp-content/uploads/2025/10/traffic-sign.jpeg"
+      },
+      {
+        "title": "Restaurant Sign",
+        "href": "/portfolio/restaurant-sign/",
+        "image": "/wp-content/uploads/2025/10/siganage-21-768x576.jpeg"
+      },
+      {
+        "title": "Reception Sign",
+        "href": "/portfolio/reception-sign/",
+        "image": "/wp-content/uploads/2025/10/signage-6.jpeg"
+      },
+      {
+        "title": "Metal Sign",
+        "href": "/portfolio/metal-signs/",
+        "image": "/wp-content/uploads/2022/11/Metal-Sign9.jpg"
+      }
+    ]
   },
   {
     "slug": "event-production-dubai",

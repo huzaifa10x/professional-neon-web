@@ -266,4 +266,4 @@ export const reviews: { name: string; text: string; when?: string }[] = [
 ];
 
 export const footerAbout =
-  "Professional Neon Advertising has been serving clients since 2006. We specialize in Signage, Hoarding & Fencing, Events, Exhibition Booths, A/V Equipment, Outdoor & Indoor Advertising and Construction.";
+  "Professional Neon Advertising has been serving clients since 2006, bringing over 17 years of expertise in the industry. We specialize in Signage, Hoarding & Fencing, Events, Exhibition Booths, A/V Equipment, Outdoor & Indoor Advertising and Construction.";
