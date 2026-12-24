@@ -4,8 +4,8 @@ import { BreadcrumbSchema } from "@/components/BreadcrumbSchema";
 import { JsonLd } from "@/components/JsonLd";
 import { PageBanner } from "@/components/pages/PageBanner";
 import { RichText } from "@/components/pages/RichText";
-import type { LandingPage } from "@/content/landing";
-import { signagePage as doc } from "@/content/signage-page";
+import { type LandingPage, specialties } from "@/content/landing";
+import { signageCollage, signagePage as doc, signagePhotos } from "@/content/signage-page";
 import { breadcrumbTrail } from "@/lib/breadcrumbs";
 import { pageGraph, serviceNode } from "@/lib/schema";
 
@@ -104,6 +104,26 @@ export function SignageLanding({ page }: { page: LandingPage }) {
         </div>
       </section>
 
+      {/* Signage project photos, each opening its portfolio page */}
+      <section className={`bg-[#f3f5f6] ${pad}`}>
+        <ul className={`${wrap} grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 lg:grid-cols-4`}>
+          {signagePhotos.map((c) => (
+            <li key={c.href}>
+              <Link href={c.href} aria-label={c.name} className="group relative block aspect-[4/3] overflow-hidden rounded-2xl bg-navy">
+                <Image
+                  src={c.image}
+                  alt={`${c.name} by Professional Neon`}
+                  fill
+                  sizes="(min-width: 1024px) 285px, (min-width: 768px) 31vw, 46vw"
+                  quality={65}
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
       {/* 3. Services: dark band with a card per category */}
       <section className={`bg-[#0d1720] text-white ${pad}`}>
         <div className={wrap}>
@@ -168,13 +188,41 @@ export function SignageLanding({ page }: { page: LandingPage }) {
       {/* 5. Businesses we serve: heading left, ticked list right */}
       <section className={`bg-[#f3f5f6] text-ink ${pad}`}>
         <div className={`${wrap} grid items-center gap-[30px] md:grid-cols-[0.87fr_1.13fr] md:gap-[7%]`}>
-          <h2 className={`${h2} [&_strong]:font-bold`}>
-            <RichText text={doc.serve.heading} />
-          </h2>
+          <div>
+            <h2 className={`${h2} [&_strong]:font-bold`}>
+              <RichText text={doc.serve.heading} />
+            </h2>
+            <Image
+              src={signageCollage.src}
+              alt={signageCollage.alt}
+              width={1024}
+              height={501}
+              sizes="(min-width: 768px) 480px, 89vw"
+              quality={65}
+              className="mt-[30px] h-auto w-full rounded-2xl"
+            />
+          </div>
           <div className="text-[16px] md:text-[17px]">
             <TickList items={doc.serve.items} />
           </div>
         </div>
+        {/* Photos of the other services, each opening its page */}
+        <ul className={`${wrap} mt-[52px] grid grid-cols-2 gap-3 md:grid-cols-5 md:gap-5`}>
+          {specialties.map((c) => (
+            <li key={c.href} className="max-md:last:col-span-2">
+              <Link href={c.href} aria-label={c.title} className="group relative block aspect-[4/3] overflow-hidden rounded-2xl bg-navy">
+                <Image
+                  src={c.image}
+                  alt={c.title}
+                  fill
+                  sizes="(min-width: 768px) 220px, 46vw"
+                  quality={60}
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+              </Link>
+            </li>
+          ))}
+        </ul>
       </section>
     </>
   );
