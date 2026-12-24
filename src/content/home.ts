@@ -133,7 +133,7 @@ export const homeServices: {
       ],
       image: "/images/home/services/hoarding.webp",
       icon: "screen",
-      href: "/portfolio/fencing-hoardings/",
+      href: "/hoarding-dubai/",
       popular: true,
     },
     {

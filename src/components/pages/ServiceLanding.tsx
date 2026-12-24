@@ -57,7 +57,7 @@ function FactIcon({
   name,
   className = "mx-auto size-8 text-brand-dark",
 }: {
-  name: "award" | "factory" | "pin" | "fence";
+  name: "award" | "factory" | "pin" | "fence" | "sign";
   className?: string;
 }) {
   return (
@@ -69,6 +69,11 @@ function FactIcon({
         </>
       ) : name === "fence" ? (
         <path d="M4 21V7l2-2.5L8 7v14M10 21V7l2-2.5L14 7v14M16 21V7l2-2.5L20 7v14M2 11h20M2 17h20" />
+      ) : name === "sign" ? (
+        <>
+          <rect x="3" y="4" width="18" height="10" rx="1.5" />
+          <path d="M7 9h10M8 14v6M16 14v6" />
+        </>
       ) : name === "factory" ? (
         <>
           <path d="M2 21V10l6 3.5V10l6 3.5V5h3l1 6h4v10H2Z" />
@@ -105,6 +110,7 @@ const SERVICE_NAMES: Record<string, string> = {
   "/construction-fencing-dubai/": "Construction Fencing & Site Hoarding",
   "/pvc-fencing-dubai/": "PVC Fencing",
   "/event-production-dubai/": "Event Production & Event Setup",
+  "/hoarding-dubai/": "Hoarding Design, Supply & Installation",
 };
 
 export function ServiceLanding({ page }: { page: LandingPage }) {
@@ -232,13 +238,13 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
           </div>
 
           {page.solutionTiles && (
-            <ul className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 lg:grid-cols-5">
+            <ul className={`mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 ${page.solutionTiles.length % 5 === 0 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
               {page.solutionTiles.map((t) => (
                 <li
                   key={t.title}
                   className="rounded-2xl border-t-[3px] border-brand bg-white p-4 shadow-[0_6px_22px_-10px_rgba(13,23,29,0.25)] md:p-5"
                 >
-                  <FactIcon name="fence" className="size-6 text-brand-dark md:size-7" />
+                  <FactIcon name={page.solutionTileIcon ?? "fence"} className="size-6 text-brand-dark md:size-7" />
                   <p className="mt-3 font-heading text-[14px] font-bold leading-snug text-ink-2 md:text-[16px]">{t.title}</p>
                   <p className="mt-1.5 flex items-start gap-1.5 text-[12px] leading-snug text-muted md:text-[13.5px]">
                     <svg viewBox="0 0 16 16" className="mt-0.5 size-3 shrink-0 text-brand-dark" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
