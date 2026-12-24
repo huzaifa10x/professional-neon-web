@@ -40,6 +40,8 @@ export type LandingPage = {
   /** Signage page: category cards instead of a carousel. */
   cards?: { title: string; href: string; image: string }[];
   article: { type: "h2" | "h3" | "p" | "li"; text: string }[];
+  /** sections: the article is laid out as designed sections (ArticleSections) instead of one text column. */
+  articleLayout?: "sections";
   faqs?: { q: string; a: string }[];
   specialize: string;
   why: string;
@@ -1388,6 +1390,7 @@ export const landingPages: LandingPage[] = [
     "solutionTileIcon": "sign",
     "solutionTiles": [{"title": "3D Illuminated Signage", "note": "Precision 3D letters & halo-lit logos"}, {"title": "Facade & Rooftop Signage", "note": "High-rise rooftop & architectural signs"}, {"title": "Pylons & Wayfinding", "note": "External directional & pylon totems"}, {"title": "Indoor & Safety Signage", "note": "Office directories & HSE compliant signs"}, {"title": "Building Facade Signage", "note": "Full-scale exterior facade branding"}, {"title": "ACP Cladding", "note": "Architectural composite panel facade wraps"}, {"title": "Lightboxes & Flex Face", "note": "Evenly backlit signage & lightboxes"}, {"title": "Totem Signs", "note": "Freestanding totem & monument signs"}, {"title": "Neon & LED Signs", "note": "Custom glass neon, flexible LED signs & LED digital displays"}, {"title": "Parking & Traffic Signage", "note": "Parking lot guides, poles & traffic signage"}],
     "gallery": [],
+    "articleLayout": "sections",
     "article": [
       {
         "type": "h2",

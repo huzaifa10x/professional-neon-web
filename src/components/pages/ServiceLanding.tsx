@@ -3,6 +3,7 @@ import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import { ConsultationCard } from "@/components/home/Sections";
 import { FaqAccordion, VideoFacade } from "@/components/home/Interactive";
+import { ArticleSections } from "@/components/pages/ArticleSections";
 import { PageBanner } from "@/components/pages/PageBanner";
 import { PortfolioGallery } from "@/components/pages/PortfolioGallery";
 import { plainText, RichText } from "@/components/pages/RichText";
@@ -294,7 +295,8 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
       </section>
 
       {/* Long-form copy */}
-      {page.article.length > 0 && (
+      {page.articleLayout === "sections" && <ArticleSections article={page.article} />}
+      {page.article.length > 0 && page.articleLayout !== "sections" && (
         <section className="container-site max-w-[1000px] py-16 md:py-24">
           <div className={`space-y-4 ${body}`}>
             {groupBlocks(page.article).map((b, i) =>
