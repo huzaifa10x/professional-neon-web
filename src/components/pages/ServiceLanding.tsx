@@ -139,15 +139,21 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
       <BreadcrumbSchema path={page.path} title={page.crumb} />
       <PageBanner image={page.bannerImage} title={page.banner} titleAs={page.bannerAs} crumbs={crumbs} overlay />
 
-      {/* Intro + video */}
+      {/* Intro + image */}
       <section className="relative isolate overflow-hidden">
-        <span aria-hidden="true" className="absolute left-[-180px] top-10 -z-10 hidden size-[360px] rounded-full bg-[#fef6da] lg:block" />
+        <span
+          aria-hidden="true"
+          className="absolute left-[-180px] top-10 -z-10 hidden size-[360px] rounded-full bg-[#fef6da] lg:block"
+        />
         <div className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
           <div>
             <H as={page.tags.aboutEyebrow} className="eyebrow text-ink-2">
               About <span className="text-gold-ink">PROFESSIONAL NEON</span>
             </H>
-            <H as={page.tags.introHeading} className="mt-3 max-w-[540px] font-heading text-[28px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[36px]">
+            <H
+              as={page.tags.introHeading}
+              className="mt-3 max-w-[540px] font-heading text-[28px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[36px]"
+            >
               {page.introHeading}
             </H>
             {page.intro ? (
@@ -165,39 +171,53 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
               </>
             )}
           </div>
-          {page.intro ? (
-            <figure>
-              <div className="relative aspect-[4/3] overflow-hidden rounded-[18px] shadow-[0_18px_40px_-14px_rgba(13,23,29,0.35)]">
-                <Image
-                  src={page.intro.image.src}
-                  alt={page.intro.image.alt}
-                  fill
-                  sizes="(min-width: 1024px) 572px, 92vw"
-                  quality={85}
-                  className="object-cover"
-                  style={page.intro.image.position ? { objectPosition: page.intro.image.position } : undefined}
-                />
-              </div>
-              {page.intro.image.caption && (
-                <figcaption className="mt-3 text-[14px] text-muted">{page.intro.image.caption}</figcaption>
-              )}
-            </figure>
-          ) : (
-            <div className="relative pb-8">
-              <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
-                <VideoFacade {...about.video} />
-              </div>
-              <ConsultationCard className="absolute -bottom-1 right-4 sm:right-[-22px]" />
+
+          {/* Right side: Image for both page.intro and fallback */}
+          <figure>
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[18px] shadow-[0_18px_40px_-14px_rgba(13,23,29,0.35)]">
+              <Image
+                src={page.intro?.image.src ?? page.bannerImage}
+                alt={page.intro?.image.alt ?? ""}
+                fill
+                sizes="(min-width: 1024px) 572px, 92vw"
+                quality={85}
+                className="object-cover"
+                style={
+                  page.intro?.image.position
+                    ? { objectPosition: page.intro.image.position }
+                    : undefined
+                }
+              />
             </div>
-          )}
+            {page.intro?.image.caption && (
+              <figcaption className="mt-3 text-[14px] text-muted">
+                {page.intro.image.caption}
+              </figcaption>
+            )}
+          </figure>
         </div>
+
         {page.intro?.features && (
           <div className="container-site pb-10 md:pb-12">
             <ul className="grid gap-x-6 gap-y-3 sm:grid-cols-2 lg:grid-cols-4">
               {page.intro.features.map((f) => (
-                <li key={f} className="flex items-center gap-2.5 font-heading text-[14px] font-bold text-ink-2 md:text-[15px]">
-                  <span aria-hidden="true" className="grid size-5 shrink-0 place-items-center rounded-full bg-brand text-ink">
-                    <svg viewBox="0 0 12 12" className="size-3" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+                <li
+                  key={f}
+                  className="flex items-center gap-2.5 font-heading text-[14px] font-bold text-ink-2 md:text-[15px]"
+                >
+                  <span
+                    aria-hidden="true"
+                    className="grid size-5 shrink-0 place-items-center rounded-full bg-brand text-ink"
+                  >
+                    <svg
+                      viewBox="0 0 12 12"
+                      className="size-3"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="2"
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                    >
                       <path d="M2.8 6.2 5 8.3l4.2-4.6" />
                     </svg>
                   </span>
@@ -207,8 +227,10 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             </ul>
           </div>
         )}
-        {page.intro && (
-          <div className="container-site pb-16 md:pb-24">
+
+        {/* Bottom facts strip (uses page.intro.facts if present, otherwise fallback strip) */}
+        <div className="container-site pb-16 md:pb-24">
+          {page.intro?.facts ? (
             <ul className="grid gap-6 border-t border-line pt-8 text-center sm:grid-cols-3 md:pt-10">
               {page.intro.facts.map((f) => (
                 <li key={f.title}>
@@ -218,15 +240,76 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
                 </li>
               ))}
             </ul>
-          </div>
-        )}
+          ) : (
+            <ul className="grid gap-6 border-t border-line pt-8 text-center sm:grid-cols-3 md:pt-10">
+              <li className="flex flex-col items-center">
+                <svg
+                  aria-hidden="true"
+                  className="h-7 w-7 text-gold-ink"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <circle cx="12" cy="8" r="5" />
+                  <path d="M8.5 12.5 7 21l5-2.5L17 21l-1.5-8.5" />
+                </svg>
+                <p className="mt-3 font-heading text-[18px] font-bold text-ink-2 md:text-[20px]">Since 2006</p>
+                <p className="mt-1 text-[14px] text-muted md:text-[15px]">Company experience</p>
+              </li>
+
+              <li className="flex flex-col items-center">
+                <svg
+                  aria-hidden="true"
+                  className="h-7 w-7 text-gold-ink"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M4 20h16" />
+                  <path d="M6 16h12v4H6z" />
+                  <path d="M12 4v8" />
+                  <path d="M9 8h6" />
+                  <path d="M10.5 12 12 14.5 13.5 12" />
+                </svg>
+                <p className="mt-3 font-heading text-[18px] font-bold text-ink-2 md:text-[20px]">
+                  In-House Fabrication
+                </p>
+                <p className="mt-1 text-[14px] text-muted md:text-[15px]">Custom design &amp; production</p>
+              </li>
+
+              <li className="flex flex-col items-center">
+                <svg
+                  aria-hidden="true"
+                  className="h-7 w-7 text-gold-ink"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.6"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M12 21s7-6.2 7-11.5a7 7 0 1 0-14 0C5 14.8 12 21 12 21z" />
+                  <circle cx="12" cy="9.5" r="2.5" />
+                </svg>
+                <p className="mt-3 font-heading text-[18px] font-bold text-ink-2 md:text-[20px]">Across UAE</p>
+                <p className="mt-1 text-[14px] text-muted md:text-[15px]">Delivery &amp; installation</p>
+              </li>
+            </ul>
+          )}
+        </div>
       </section>
 
 
       {/* Solutions: project carousel, or category cards on the Signage page */}
       <section className="relative isolate overflow-hidden bg-surface py-16 md:py-24">
         <div className="container-site">
-          <div className="mx-auto max-w-[820px] text-center">
+          {/* <div className="mx-auto max-w-[820px] text-center">
             <H as={page.tags.eyebrow} className="eyebrow">
               {page.solutions.eyebrow}
             </H>
@@ -236,9 +319,9 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             <p className={`mt-3 ${body}`}>
               {page.solutions.text ?? "Bring your brand to life with custom-made, high-quality signs for every business need:"}
             </p>
-          </div>
+          </div> */}
 
-          {page.solutionTiles && (
+          {/* {page.solutionTiles && (
             <ul className={`mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 ${page.solutionTiles.length % 5 === 0 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
               {page.solutionTiles.map((t) => (
                 <li
@@ -256,7 +339,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
                 </li>
               ))}
             </ul>
-          )}
+          )} */}
 
           {page.cards ? (
             <ul className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 lg:grid-cols-4">
