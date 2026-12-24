@@ -3,68 +3,73 @@ export default {
   "routes": [
     {
       "path": "/",
-      "hash": "0bdcebb98cd786860f8c48fb77482990666602e9",
-      "lastmod": "2026-12-22T13:08:18.000Z"
+      "hash": "0fa6adfdd16e5952b4f1e84de0ec8b10a4d4c3f3",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/about-us/",
-      "hash": "fc756d81f7fa563c9222f7af1f441e108742f1ac",
-      "lastmod": "2026-12-16T11:09:05.000Z"
+      "hash": "c3f391c4c3250b2ebd8b9b66142e3e55de3d0e46",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/construction-fencing-dubai/",
-      "hash": "237b3cde2d63b70e96288a96d001e4c63ce066f1",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "16a5d32e8956e90656668f7fa87675123c723e66",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/contact-us/",
-      "hash": "ac395a292ab56b7a62eab916ec26073ef7027da5",
-      "lastmod": "2026-12-16T11:09:05.000Z"
+      "hash": "711cad652bb2465f60f8846575acafe42eac9854",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/event-production-dubai/",
-      "hash": "aee6898655b5faba6620fcb51f91cd6c7e833e31",
-      "lastmod": "2026-12-22T08:21:51.000Z"
+      "hash": "85b89b81d86c03aaa3db343d752623f89472e3eb",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/exhibition-stands-dubai/",
-      "hash": "72b7b19551657069170858bcf128686c2a5d80ab",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "d5528a3a6db54d3b53192207acc4d87470aa3e17",
+      "lastmod": "2026-12-24T06:47:21.718Z"
+    },
+    {
+      "path": "/hoarding-dubai/",
+      "hash": "0cf078ecb86714b5561749f4cafb6ae904992547",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/our-clients/",
-      "hash": "a28eb15670578af2e0464ec92e3515dbd1587d74",
-      "lastmod": "2026-12-16T11:09:05.000Z"
+      "hash": "9f4618a7781a84852dc2d8e10ffa6d742f3aecc6",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/outdoor-signage-dubai/",
-      "hash": "cec5fe1328b61492f3906277efa3dbb5e3504392",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "89db85916a9c62c0dab399905f4499cfbd026e98",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/portfolios/",
-      "hash": "351a017c6ab8711e7abb4d469bd0a0a0e939db14",
-      "lastmod": "2026-12-17T08:34:10.000Z"
+      "hash": "f2b7e83c0cee685b0739ce5688d2ae3074a34710",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/portfolios/video/",
-      "hash": "85b934e1506d3aef11baed80fe32aa4bc62fc744",
-      "lastmod": "2026-12-17T08:34:10.000Z"
+      "hash": "8a80c4fa9598ad43084d2fb3a27af5f4b12bce2d",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/products/",
-      "hash": "790feebf39189d196a490125671ea440b4c5f630",
-      "lastmod": "2026-12-17T08:34:10.000Z"
+      "hash": "94ec222865de851c3dec11c265e195a80b2ecab7",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/pvc-fencing-dubai/",
-      "hash": "0beae0a1f28e0e823d0148021b840a63debcff2f",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "c9b8bcd958dd64127e39539067c869d208914d79",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     },
     {
       "path": "/signage/",
-      "hash": "879cdea323590526f3cf8ac9f71a40f6512686a2",
-      "lastmod": "2026-12-08T14:09:39.000Z"
+      "hash": "6e2f7e00b67ae26a30225528e555a1b77546aa34",
+      "lastmod": "2026-12-24T06:47:21.718Z"
     }
   ]
 }

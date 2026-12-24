@@ -2302,6 +2302,903 @@ export const landingPages: LandingPage[] = [
     ],
     "specialize": "Event Production Company in Dubai",
     "why": "Why Choose Professional Neon for Your Event Production?"
+  },
+  {
+    "slug": "hoarding-dubai",
+    "path": "/hoarding-dubai/",
+    "title": "Hoarding Company in Dubai & UAE | Professional Neon",
+    "description": "Hoarding supplier in Dubai and the UAE: construction site hoarding, advertising and branded hoarding, printed PVC, metal and ACP panels, made and installed in-house.",
+    "banner": "Hoarding Supplier in UAE",
+    "bannerAs": "h1",
+    "bannerImage": "/images/hero/banner-hoarding.webp",
+    "crumb": "Hoarding",
+    "tags": {
+      "aboutEyebrow": "p",
+      "introHeading": "h2",
+      "consult": "p",
+      "eyebrow": "p",
+      "why": "p",
+      "cta": "h2"
+    },
+    "introHeading": "Your Trusted Hoarding Partner In UAE",
+    "intro": {
+      "text": "Custom construction site hoardings, branded perimeter hoardings, mall & retail fit-out hoardings, building wraps, and complete solutions across the UAE.",
+      "image": {
+        "src": "/images/pages/hoarding-install.webp",
+        "alt": "Large site hoarding being installed with mobile cranes in the UAE"
+      },
+      "second": {
+        "label": "View Portfolio",
+        "href": "/portfolio/fencing-hoardings/"
+      },
+      "facts": [
+        {
+          "icon": "award",
+          "title": "Since 2006",
+          "note": "Company experience"
+        },
+        {
+          "icon": "fence",
+          "title": "In-House Fabrication",
+          "note": "Custom design & production"
+        },
+        {
+          "icon": "pin",
+          "title": "Across UAE",
+          "note": "Delivery & installation"
+        }
+      ]
+    },
+    "solutions": {
+      "eyebrow": "Professional Neon • Hoarding & Branding Solutions",
+      "heading": "Comprehensive Hoarding Solutions across UAE",
+      "text": "State-of-the-art in-house design, fabrication, and installation for construction, retail, and real estate"
+    },
+    "solutionTileIcon": "sign",
+    "solutionTiles": [
+      {
+        "title": "Construction Site Hoardings",
+        "note": "Heavy-duty perimeter walls & site enclosures"
+      },
+      {
+        "title": "Brand Hoardings",
+        "note": "Custom corporate & campaign hoarding graphics"
+      },
+      {
+        "title": "Printed Vinyl Hoarding Wraps",
+        "note": "High-resolution weatherproof PVC wrap panels"
+      },
+      {
+        "title": "Mall & Retail Fit-Out Hoardings",
+        "note": "Clean retail barricades & store launches"
+      },
+      {
+        "title": "Outdoor Advertising Hoardings",
+        "note": "High-visibility roadside & highway boards"
+      },
+      {
+        "title": "Building Wraps",
+        "note": "Large-scale facade & scaffolding mesh"
+      },
+      {
+        "title": "Project Development Signage",
+        "note": "Real estate masterplan & launch boards"
+      },
+      {
+        "title": "Illuminated Hoarding Signs",
+        "note": "LED backlit & spotlighted perimeter displays"
+      },
+      {
+        "title": "Temporary Site Hoarding",
+        "note": "Rapid-deploy modular enclosure systems"
+      },
+      {
+        "title": "Project Signboard",
+        "note": "HSE-compliant contractor & site boards"
+      },
+      {
+        "title": "Corporate & Real Estate Hoardings",
+        "note": "Architectural developer branding & renders"
+      },
+      {
+        "title": "Aluminum Composite Panel Hoarding",
+        "note": "Rigid ACP weather-resistant hoarding sheets"
+      }
+    ],
+    "gallery": [
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/1FH-rusi7kh9hsp0f9d5bfqqw2fyczuyp0xzy5pv9acxwg.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 1"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/2FH-rusi7kh9hsp0f9d5bfqqw2fyczuyp0xzy5pv9acxwg.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 2"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/3FH-rusi7jjfaynq3neigxc4bkohrlzlhbu9m12ds0ec2o.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 3"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/4FH-rusi7jjfaynq3neigxc4bkohrlzlhbu9m12ds0ec2o.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 4"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/5FH-rusi7ill44mfs1fvmexhr2x168489mqj9wewaqfq8w.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 5"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/6FH-rusi7hnqxal5gfh8rwiv6l5kku8v1xmsxrretgh4f4.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 6"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/7FH-rusi7hnqxal5gfh8rwiv6l5kku8v1xmsxrretgh4f4.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 7"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/8FH-rusi7gpwqgjv4tilxe48m3e3zgdhu8j2ln3xc6iilc.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 8"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/9FH-rusi7gpwqgjv4tilxe48m3e3zgdhu8j2ln3xc6iilc.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 9"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/10FH-rusi7gpwqgjv4tilxe48m3e3zgdhu8j2ln3xc6iilc.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 10"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/11FH-rusi7fs2jmikt7jz2vpm1lmne2i4mjfc9igfuwjwrk.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 11"
+      },
+      {
+        "src": "/wp-content/uploads/elementor/thumbs/12FH-rusi7eu8cshahllc8dazh3v6somreublxdsydmlaxs.jpg",
+        "alt": "Site hoarding project by Professional Neon, photo 12"
+      }
+    ],
+    "article": [
+      {
+        "type": "h2",
+        "text": "Hoarding Company in Dubai – Complete Hoarding Solutions in UAE"
+      },
+      {
+        "type": "h3",
+        "text": "Professional Hoarding Manufacturer, Supplier & Installer in Dubai"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon Advertising is a trusted hoarding company in Dubai, UAE, specializing in custom hoarding design, manufacturing, fabrication, supply and installation. Established in 2006, we bring 20+ years of industry experience in delivering professional construction hoarding, advertising hoarding, branded hoarding and temporary site hoarding solutions for businesses, contractors and construction projects across the UAE."
+      },
+      {
+        "type": "p",
+        "text": "We are one of the professional hoarding suppliers in Dubai, providing customized hoarding solutions for construction companies, property developers, real estate companies, advertising agencies and commercial businesses."
+      },
+      {
+        "type": "p",
+        "text": "We specialize in construction site hoarding, advertising hoarding panels, branded construction hoarding, printed hoarding, PVC hoarding, metal hoarding, ACP hoarding, promotional hoarding and customized perimeter hoarding systems."
+      },
+      {
+        "type": "p",
+        "text": "From temporary construction site hoarding and project branding panels to large-scale outdoor advertising hoarding and customized construction boundary hoarding, we provide complete hoarding solutions tailored to your project requirements, site dimensions and branding needs."
+      },
+      {
+        "type": "p",
+        "text": "Whether you are searching for hoarding contractors in Dubai, hoarding manufacturers in UAE, construction hoarding suppliers, advertising hoarding companies or professional hoarding installation services, Professional Neon delivers customized solutions with quality materials and professional workmanship."
+      },
+      {
+        "type": "p",
+        "text": "**Looking for reliable hoarding suppliers or a construction hoarding company in Dubai? Contact Professional Neon Advertising today for a free consultation and quotation.**"
+      },
+      {
+        "type": "h2",
+        "text": "Our Complete Hoarding Solutions in Dubai & UAE"
+      },
+      {
+        "type": "p",
+        "text": "We offer a comprehensive range of construction hoarding, advertising hoarding, printed hoarding, branded site barriers and temporary perimeter hoarding solutions for construction sites, commercial developments, infrastructure projects, real estate developments and public events."
+      },
+      {
+        "type": "p",
+        "text": "As a professional hoarding manufacturer, supplier and installation company in UAE, we provide customized hoarding systems for different commercial, industrial, construction and outdoor advertising applications."
+      },
+      {
+        "type": "h3",
+        "text": "1. Construction Site Hoarding & Temporary Construction Hoarding"
+      },
+      {
+        "type": "p",
+        "text": "Secure and enhance the appearance of your construction site with professionally designed construction hoarding solutions. We provide customized construction site hoarding panels for building projects, infrastructure developments, commercial properties, residential developments and large-scale construction sites."
+      },
+      {
+        "type": "p",
+        "text": "Our construction hoarding solutions help conceal construction activities, establish site boundaries, improve site presentation and create a more organized project environment."
+      },
+      {
+        "type": "p",
+        "text": "We provide temporary construction hoarding and building site hoarding tailored to project dimensions, site conditions and installation requirements."
+      },
+      {
+        "type": "p",
+        "text": "**Our construction site hoarding services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Hoarding Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Hoarding Suppliers"
+      },
+      {
+        "type": "li",
+        "text": "Building Site Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Boundary Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Project Perimeter Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Site Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Metal Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "PVC Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "ACP Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Galvanized Metal Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Heavy-Duty Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Modular Hoarding Systems"
+      },
+      {
+        "type": "li",
+        "text": "Removable Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Construction Hoarding Fabrication"
+      },
+      {
+        "type": "li",
+        "text": "Construction Hoarding Installation"
+      },
+      {
+        "type": "li",
+        "text": "Construction Hoarding Contractors"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Enclosure Panels"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Construction Site Barriers"
+      },
+      {
+        "type": "h3",
+        "text": "2. Advertising Hoarding & Outdoor Advertising Hoarding"
+      },
+      {
+        "type": "p",
+        "text": "Promote your business, development or project with customized advertising hoarding solutions. Professional Neon provides advertising hoarding design, fabrication, printing and installation for construction companies, property developers, real estate businesses, retail brands and commercial establishments."
+      },
+      {
+        "type": "p",
+        "text": "Our outdoor advertising hoarding solutions transform construction boundaries and outdoor spaces into effective advertising and promotional displays."
+      },
+      {
+        "type": "p",
+        "text": "We manufacture customized advertising hoarding panels featuring company logos, promotional messages, branding graphics, real estate project information and customized advertising designs."
+      },
+      {
+        "type": "p",
+        "text": "**Our advertising hoarding services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Advertising Hoarding Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Advertising Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Outdoor Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Advertising Hoarding Suppliers"
+      },
+      {
+        "type": "li",
+        "text": "Promotional Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Commercial Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Real Estate Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Project Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Branded Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Printed Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Large-Format Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Custom Advertising Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Outdoor Promotional Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Marketing & Branding Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Advertising Hoarding Fabrication"
+      },
+      {
+        "type": "li",
+        "text": "Advertising Hoarding Installation"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Advertising Displays"
+      },
+      {
+        "type": "h3",
+        "text": "3. Branded Construction Hoarding & Project Branding"
+      },
+      {
+        "type": "p",
+        "text": "Build brand awareness and create a professional project appearance with customized branded construction hoarding. We provide high-quality printed hoarding panels featuring company logos, project information, promotional graphics, architectural visuals and customized branding designs."
+      },
+      {
+        "type": "p",
+        "text": "Our branded hoarding solutions are ideal for real estate developers, construction companies, property management businesses, contractors and commercial developments looking to improve project visibility and brand recognition."
+      },
+      {
+        "type": "p",
+        "text": "**Our branded construction hoarding services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Branded Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Custom Printed Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Project Branding Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Developer Branding Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Contractor Branding Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Branding Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Corporate Branding Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Promotional Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Real Estate Project Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Custom Logo Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Printed Construction Barriers"
+      },
+      {
+        "type": "li",
+        "text": "Project Information Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Architectural Graphic Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Marketing Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Customized Site Branding Solutions"
+      },
+      {
+        "type": "li",
+        "text": "Branded Construction Site Panels"
+      },
+      {
+        "type": "h3",
+        "text": "4. PVC, Metal, Steel & ACP Hoarding Panels"
+      },
+      {
+        "type": "p",
+        "text": "Choose suitable materials for your construction site, advertising displays and project boundary requirements. We provide customized PVC, metal, steel and ACP hoarding panels designed for different applications, site conditions and project specifications."
+      },
+      {
+        "type": "p",
+        "text": "Our hoarding fabrication solutions combine practical functionality with professional finishing and customized branding options."
+      },
+      {
+        "type": "p",
+        "text": "Whether you require temporary hoarding panels, printed PVC hoarding or durable metal construction hoarding, we provide customized manufacturing and supply solutions."
+      },
+      {
+        "type": "p",
+        "text": "**Our hoarding panel solutions include:**"
+      },
+      {
+        "type": "li",
+        "text": "PVC Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Metal Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "ACP Hoarding Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Aluminium Composite Panel Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Galvanized Steel Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "GI Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Steel Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Printed PVC Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Printed ACP Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Custom Metal Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Outdoor Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Heavy-Duty Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Modular Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Custom Hoarding Fabrication"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Panel Manufacturers"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Panel Suppliers"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Material Suppliers"
+      },
+      {
+        "type": "h3",
+        "text": "5. Printed Hoarding & Hoarding Printing Solutions"
+      },
+      {
+        "type": "p",
+        "text": "Make your construction site more attractive with professionally printed hoarding panels and customized graphic displays. Professional Neon provides hoarding printing, graphic design and customized printed hoarding solutions featuring high-quality graphics, brand messages, project information, promotional content and architectural visualizations."
+      },
+      {
+        "type": "p",
+        "text": "Our printed hoarding services are suitable for real estate developments, commercial projects, retail promotions, construction sites and outdoor advertising campaigns."
+      },
+      {
+        "type": "p",
+        "text": "We combine professional printing and customized fabrication to deliver attractive advertising and branding hoarding panels."
+      },
+      {
+        "type": "p",
+        "text": "**Our printed hoarding services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Printed Hoarding Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Printing Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Printed Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Full-Colour Hoarding Printing"
+      },
+      {
+        "type": "li",
+        "text": "Custom Graphic Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Large-Format Hoarding Printing"
+      },
+      {
+        "type": "li",
+        "text": "Promotional Graphic Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Outdoor Printed Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Branded Hoarding Graphics"
+      },
+      {
+        "type": "li",
+        "text": "Real Estate Project Graphics"
+      },
+      {
+        "type": "li",
+        "text": "Architectural Visualization Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Corporate Advertising Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Custom Printed PVC Panels"
+      },
+      {
+        "type": "li",
+        "text": "Printed ACP Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Printed Metal Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Graphic Displays"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Design & Printing"
+      },
+      {
+        "type": "li",
+        "text": "Custom Hoarding Printing Services"
+      },
+      {
+        "type": "h3",
+        "text": "6. Temporary Hoarding & Site Boundary Hoarding"
+      },
+      {
+        "type": "p",
+        "text": "Create organized and clearly defined construction site boundaries with customized temporary hoarding systems. Our temporary hoarding solutions are suitable for construction projects, renovation works, commercial developments, infrastructure projects and temporary site enclosures."
+      },
+      {
+        "type": "p",
+        "text": "We provide practical hoarding panels designed according to project dimensions, site layouts and installation requirements."
+      },
+      {
+        "type": "p",
+        "text": "Our temporary hoarding solutions help construction companies and contractors establish clear site boundaries and improve construction site presentation."
+      },
+      {
+        "type": "p",
+        "text": "**Our temporary hoarding services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Site Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Construction Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Portable Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Modular Temporary Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Removable Hoarding Systems"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Metal Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "PVC Temporary Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Construction Boundary Panels"
+      },
+      {
+        "type": "li",
+        "text": "Site Enclosure Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Renovation Site Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Commercial Site Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Perimeter Hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Custom Site Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Panel Supply"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Hoarding Installation"
+      },
+      {
+        "type": "li",
+        "text": "Temporary Hoarding Contractors"
+      },
+      {
+        "type": "li",
+        "text": "Construction Site Boundary Hoarding"
+      },
+      {
+        "type": "h3",
+        "text": "7. Hoarding Design, Fabrication, Supply & Installation"
+      },
+      {
+        "type": "p",
+        "text": "Get complete hoarding solutions from one professional hoarding company in Dubai. Professional Neon Advertising provides customized hoarding design, manufacturing, fabrication, printing, supply and installation services to meet different commercial and construction project requirements."
+      },
+      {
+        "type": "p",
+        "text": "Our experienced team works with clients to develop suitable hoarding designs, select appropriate materials and deliver customized hoarding systems according to project specifications."
+      },
+      {
+        "type": "p",
+        "text": "**Our hoarding contracting services include:**"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Design Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Fabrication Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Manufacturing UAE"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Supply Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Installation Dubai"
+      },
+      {
+        "type": "li",
+        "text": "Hoarding Contractors UAE"
+      },
+      {
+        "type": "li",
+        "text": "Custom Hoarding Manufacturer"
+      },
+      {
+        "type": "li",
+        "text": "Construction Hoarding Installation"
+      },
+      {
+        "type": "li",
+        "text": "Advertising Hoarding Installation"
+      },
+      {
+        "type": "li",
+        "text": "Printed Hoarding Fabrication"
+      },
+      {
+        "type": "li",
+        "text": "Custom Hoarding Panels"
+      },
+      {
+        "type": "li",
+        "text": "Commercial Hoarding Solutions"
+      },
+      {
+        "type": "li",
+        "text": "Professional Hoarding Installation Services"
+      },
+      {
+        "type": "h2",
+        "text": "Why Choose Professional Neon for Hoarding in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon Advertising combines industry experience, in-house fabrication capabilities and professional installation services to deliver customized hoarding solutions for different project requirements."
+      },
+      {
+        "type": "li",
+        "text": "**20+ Years of Experience:** Established in 2006, serving businesses, contractors and construction projects with professional advertising and hoarding solutions."
+      },
+      {
+        "type": "li",
+        "text": "**In-House Fabrication:** Custom hoarding design, fabrication and production for different project requirements."
+      },
+      {
+        "type": "li",
+        "text": "**Customized Hoarding Solutions:** Hoarding systems tailored to project dimensions, site conditions and branding requirements."
+      },
+      {
+        "type": "li",
+        "text": "**Quality Materials:** PVC, metal, steel, ACP and other suitable materials for different hoarding applications."
+      },
+      {
+        "type": "li",
+        "text": "**Complete Project Solutions:** From design and printing to fabrication, supply and professional installation."
+      },
+      {
+        "type": "li",
+        "text": "**Branded Hoarding Solutions:** Customized printed panels and advertising hoarding to improve project visibility and brand awareness."
+      },
+      {
+        "type": "li",
+        "text": "**Professional Installation:** Experienced installation support for construction, commercial and outdoor advertising projects."
+      },
+      {
+        "type": "li",
+        "text": "**UAE-Wide Service:** Serving Dubai, Sharjah, Abu Dhabi and other Emirates."
+      },
+      {
+        "type": "h2",
+        "text": "Professional Hoarding Supplier & Hoarding Company Serving Dubai, Sharjah & UAE"
+      },
+      {
+        "type": "p",
+        "text": "Professional Neon Advertising is committed to providing customized hoarding solutions that help businesses improve construction site presentation, establish project boundaries and increase brand visibility."
+      },
+      {
+        "type": "p",
+        "text": "Whether you require construction site hoarding, advertising hoarding, branded construction hoarding, printed hoarding panels, PVC hoarding, metal hoarding, ACP hoarding or complete hoarding installation services, our team can assist with your project requirements from concept to completion."
+      },
+      {
+        "type": "p",
+        "text": "We work with construction companies, property developers, real estate companies, contractors, advertising agencies and commercial establishments to deliver practical and visually appealing hoarding solutions."
+      },
+      {
+        "type": "p",
+        "text": "As a professional hoarding supplier in Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, we support construction and commercial projects throughout the UAE, subject to project requirements."
+      },
+      {
+        "type": "p",
+        "text": "If you are searching online for hoarding companies near you, hoarding suppliers in UAE or construction hoarding contractors in Dubai, Professional Neon Advertising is ready to assist with your project."
+      },
+      {
+        "type": "h2",
+        "text": "Get a Free Quote for Hoarding in Dubai"
+      },
+      {
+        "type": "p",
+        "text": "Looking for professional hoarding suppliers, hoarding manufacturers or construction hoarding contractors in Dubai?"
+      },
+      {
+        "type": "p",
+        "text": "Contact Professional Neon Advertising today for customized construction hoarding, advertising hoarding, printed hoarding, branded site panels and complete hoarding installation solutions."
+      },
+      {
+        "type": "p",
+        "text": "Share your project requirements, site dimensions, preferred materials and branding specifications with our team to receive professional assistance and a customized quotation."
+      },
+      {
+        "type": "p",
+        "text": "**Professional Neon Advertising – Your Trusted Hoarding Manufacturer, Supplier & Installation Partner in UAE.**"
+      }
+    ],
+    "specialize": "Hoarding Company in Dubai",
+    "why": "Why Choose Professional Neon for Your Hoarding?"
   }
 ];
 

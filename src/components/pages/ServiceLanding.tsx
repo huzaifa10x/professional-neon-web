@@ -110,6 +110,7 @@ const SERVICE_NAMES: Record<string, string> = {
   "/construction-fencing-dubai/": "Construction Fencing & Site Hoarding",
   "/pvc-fencing-dubai/": "PVC Fencing",
   "/event-production-dubai/": "Event Production & Event Setup",
+  "/hoarding-dubai/": "Hoarding Design, Supply & Installation",
 };
 
 export function ServiceLanding({ page }: { page: LandingPage }) {
@@ -237,7 +238,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
           </div>
 
           {page.solutionTiles && (
-            <ul className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 lg:grid-cols-5">
+            <ul className={`mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 ${page.solutionTiles.length % 5 === 0 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
               {page.solutionTiles.map((t) => (
                 <li
                   key={t.title}
