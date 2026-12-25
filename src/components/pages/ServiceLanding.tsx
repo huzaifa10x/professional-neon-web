@@ -145,7 +145,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
           aria-hidden="true"
           className="absolute left-[-180px] top-10 -z-10 hidden size-[360px] rounded-full bg-[#fef6da] lg:block"
         />
-        <div className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
+        <div className="container-site grid items-center gap-12 pb-8 pt-16 md:pb-10 md:pt-24 lg:grid-cols-[1fr_572px] lg:gap-16">
           <div>
             <H as={page.tags.aboutEyebrow} className="eyebrow text-ink-2">
               About <span className="text-gold-ink">PROFESSIONAL NEON</span>
@@ -228,9 +228,9 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
         )}
 
         {/* Bottom facts strip (uses page.intro.facts if present, otherwise fallback strip) */}
-        <div className="container-site pb-16 md:pb-24">
+        <div className="container-site pb-10 md:pb-14">
           {page.intro?.facts ? (
-            <ul className="grid gap-6 border-t border-line pt-8 text-center sm:grid-cols-3 md:pt-10">
+            <ul className="grid gap-5 border-t border-line pt-6 text-center sm:grid-cols-3 md:pt-8">
               {page.intro.facts.map((f) => (
                 <li key={f.title}>
                   <FactIcon name={f.icon} />
@@ -240,7 +240,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
               ))}
             </ul>
           ) : (
-            <ul className="grid gap-6 border-t border-line pt-8 text-center sm:grid-cols-3 md:pt-10">
+            <ul className="grid gap-5 border-t border-line pt-6 text-center sm:grid-cols-3 md:pt-8">
               <li className="flex flex-col items-center">
                 <svg
                   aria-hidden="true"
