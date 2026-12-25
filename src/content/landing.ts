@@ -142,7 +142,7 @@ export const landingPages: LandingPage[] = [
     "introHeading": "Your Trusted Exhibition Stand Design & Build Partner in Dubai",
     "intro": {
       "text": "Creative exhibition stands, custom fabrication and professional installation across the UAE.",
-      "image": { "src": "/images/projects/exhibition-stand/10971.jpg", "alt": "Large custom Hikma exhibition stand with LED screen and seating, built by Professional Neon", "position": "72% 50%" },
+      "image": { "src": "/images/pages/exhibition-stand-about.webp", "alt": "Two-level exhibition stand with illuminated signage and a curved red display wall", "caption": "Real completed exhibition project" },
       "second": { "label": "View Projects", "href": "/portfolio/event-backdrop/" },
       "facts": [
         { "icon": "award", "title": "Since 2007", "note": "Company experience" },
@@ -157,32 +157,48 @@ export const landingPages: LandingPage[] = [
     "gallery": [
       {
         "src": "/images/projects/exhibition-stand/0117.jpg",
-        "alt": "Exhibition stand and event set built by Professional Neon, photo 1"
-      },
-      {
-        "src": "/images/projects/exhibition-stand/074.jpg",
-        "alt": "Exhibition stand and event set built by Professional Neon, photo 2"
-      },
-      {
-        "src": "/images/projects/exhibition-stand/0214.jpg",
-        "alt": "Exhibition stand and event set built by Professional Neon, photo 3"
-      },
-      {
-        "src": "/images/projects/exhibition-stand/0312.jpg",
-        "alt": "Exhibition stand and event set built by Professional Neon, photo 4"
+        "alt": "Exhibition stand built by Professional Neon, photo 1"
       },
       {
         "src": "/images/projects/exhibition-stand/047.jpg",
-        "alt": "Exhibition stand and event set built by Professional Neon, photo 5"
+        "alt": "Exhibition stand built by Professional Neon, photo 2"
       },
       {
-        "src": "/images/projects/exhibition-stand/05d7.jpg",
-        "alt": "Exhibition stand and event set built by Professional Neon, photo 6"
+        "src": "/images/projects/exhibition-stand/02.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 3"
       },
       {
-        "src": "/images/projects/exhibition-stand/06erwe6.jpg",
-        "alt": "Exhibition stand and event set built by Professional Neon, photo 7"
+        "src": "/images/projects/exhibition-stand/08rw2.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 4"
       },
+      {
+        "src": "/images/projects/exhibition-stand/0312.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 5"
+      },
+      {
+        "src": "/images/projects/exhibition-stand/05.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 6"
+      },
+      {
+        "src": "/images/projects/exhibition-stand/01.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 7"
+      },
+      {
+        "src": "/images/projects/exhibition-stand/04.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 8"
+      },
+      {
+        "src": "/images/projects/exhibition-stand/06.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 9"
+      },
+      {
+        "src": "/images/projects/exhibition-stand/03.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 10"
+      },
+      {
+        "src": "/images/projects/exhibition-stand/07.jpg",
+        "alt": "Exhibition stand built by Professional Neon, photo 11"
+      }
     ],
     "article": [
       {
@@ -390,7 +406,7 @@ export const landingPages: LandingPage[] = [
         "text": "Project support across Dubai, Sharjah and Abu Dhabi."
       },
       {
-        "type": "h3",
+        "type": "h2",
         "text": "Looking for a professional exhibition stand builder in Dubai?"
       },
       {

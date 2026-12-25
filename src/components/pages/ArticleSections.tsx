@@ -113,11 +113,12 @@ export function ArticleSections({
   listImage?: { src: string; alt: string; width: number; height: number };
 }) {
   const sections = toSections(article);
-  const lastList = sections.findLastIndex((s) => hasList(s.lead) && !s.groups.some((g) => hasList(g.blocks)));
+  const lastList = sections.findLastIndex((s) => hasList(s.lead) && s.groups.length <= 1 && !s.groups.some((g) => hasList(g.blocks)));
   return (
     <>
       {sections.map((s, i) => {
-        const cards = s.groups.some((g) => hasList(g.blocks));
+        // Several sub-headed groups, or any group with a list, become cards.
+        const cards = s.groups.length > 1 || s.groups.some((g) => hasList(g.blocks));
         const closing = i === sections.length - 1 && i > 0 && !cards && !hasList(s.lead);
 
         if (cards)
@@ -203,6 +204,12 @@ export function ArticleSections({
                 </div>
                 <div className="rounded-2xl bg-white px-6 py-3 shadow-[0_6px_22px_-12px_rgba(13,23,29,0.25)] md:px-8 md:py-4 [&_strong]:text-ink-2 [&_ul:last-child_li:last-child]:border-b-0 [&_ul+p]:pb-3">
                   <Copy blocks={s.lead.slice(cut)} />
+                  {s.groups.map((g) => (
+                    <div key={g.title} className="border-t border-line py-4">
+                      <h3 className="mb-2 font-heading text-[17px] font-bold text-ink-2 md:text-[19px]">{g.title}</h3>
+                      <Copy blocks={g.blocks} />
+                    </div>
+                  ))}
                 </div>
               </div>
             </section>
