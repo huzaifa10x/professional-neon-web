@@ -320,15 +320,25 @@ export function Header() {
       }`}
     >
       <div className="container-site flex h-[64px] items-center justify-between gap-4 lg:h-[73px]">
-        <Link href="/" className="shrink-0">
+        <Link href="/" className="flex shrink-0 items-center gap-2.5">
+          {/* New 3D mark; a soft light glow keeps its black half visible on the dark header. */}
           <Image
-            src="/images/logo-header.png"
-            alt="Professional Neon Advertising & Production"
-            width={764}
-            height={110}
-            sizes="(min-width: 1280px) 250px, 210px"
+            src="/images/logo-mark-3d.png"
+            alt=""
+            width={379}
+            height={400}
+            sizes="56px"
             loading="eager"
-            className="h-[30px] w-auto xl:h-9"
+            className="h-[42px] w-auto drop-shadow-[0_0_1.5px_rgba(255,255,255,0.75)] xl:h-[50px]"
+          />
+          <Image
+            src="/images/logo-wordmark.png"
+            alt="Professional Neon Advertising & Production"
+            width={608}
+            height={103}
+            sizes="(min-width: 1280px) 200px, 170px"
+            loading="eager"
+            className="h-[28px] w-auto xl:h-[34px]"
           />
         </Link>
 
