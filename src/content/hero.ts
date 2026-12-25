@@ -279,5 +279,5 @@ export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: 
   { image: "/images/hero/banner-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, shift: 10, dark: true, focus: "70% 50%" },
   { image: "/images/hero/banner-fence.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, bleed: true, focus: "50% 0%" },
   { image: "/images/hero/banner-hoarding.webp", alt: "Large-scale site hoarding being installed with mobile cranes in the UAE", theme: hoarding, dark: true, focus: "62% 50%" },
-  { image: "/images/hero/banner-printing.webp", alt: "Large format printer and custom sticker rolls in Professional Neon's Sharjah facility", theme: printing, shift: 14, focus: "62% 50%" },
+  { image: "/images/hero/banner-printing.webp", alt: "Branded van, large format printer, flags and printed banner rolls in a Professional Neon print workshop", theme: printing, shift: 14, focus: "62% 50%" },
 ];
