@@ -107,8 +107,11 @@ function Copy({ blocks, dark = false }: { blocks: Block[]; dark?: boolean }) {
 export function ArticleSections({
   article,
   listImage,
+  masonryCards = false,
 }: {
   article: LandingPage["article"];
+  /** Balanced cards: a card with a list, or one left without a partner, takes the full row with its copy in two columns. */
+  masonryCards?: boolean;
   /** Photo shown under the heading of the last heading-and-list section. */
   listImage?: { src: string; alt: string; width: number; height: number };
 }) {
@@ -121,7 +124,21 @@ export function ArticleSections({
         const cards = s.groups.length > 1 || s.groups.some((g) => hasList(g.blocks));
         const closing = i === sections.length - 1 && i > 0 && !cards && !hasList(s.lead);
 
-        if (cards)
+        if (cards) {
+          // Balanced mode: a card with a list takes the full row, and so does a card left without a partner,
+          // so no card is stretched beside a much longer one.
+          const wideCards = new Set<number>();
+          if (masonryCards) {
+            let open = -1; // index of a normal card still waiting for a partner
+            s.groups.forEach((g, n) => {
+              if (hasList(g.blocks)) {
+                if (open >= 0) wideCards.add(open);
+                wideCards.add(n);
+                open = -1;
+              } else open = open >= 0 ? -1 : n;
+            });
+            if (open >= 0) wideCards.add(open);
+          }
           return (
             <section key={i} className="bg-ink py-16 text-white md:py-24">
               <div className={`${split} lg:items-center`}>
@@ -131,8 +148,12 @@ export function ArticleSections({
               <div className="container-site mt-10 grid gap-5 md:mt-12 md:grid-cols-2 md:gap-6">
                 {s.groups.map((g, n) => {
                   const m = g.title.match(/^(\d+)\.\s*(.*)$/);
-                  return (
-                    <article key={g.title} className="rounded-2xl border border-white/10 bg-navy p-6 md:p-9">
+                  const wide = wideCards.has(n);
+                  // In a wide card the copy up to the first list sits under the title and the rest beside it;
+                  // with no list, the title sits beside all the copy.
+                  const cut = g.blocks.findIndex((b) => b.type === "ul");
+                  const head = (
+                    <>
                       <span className="grid size-11 place-items-center rounded-[10px] bg-brand font-heading text-[17px] font-bold text-ink" aria-hidden="true">
                         {m ? (
                           m[1].padStart(2, "0")
@@ -146,15 +167,42 @@ export function ArticleSections({
                         {m ? <span className="sr-only">{m[1]}. </span> : null}
                         {m ? m[2] : g.title}
                       </h3>
-                      <div className="mt-4">
-                        <Copy blocks={g.blocks} dark />
-                      </div>
+                    </>
+                  );
+                  return (
+                    <article
+                      key={g.title}
+                      className={`rounded-2xl border border-white/10 bg-navy p-6 md:p-9 ${wide ? "md:col-span-2 md:grid md:grid-cols-[0.85fr_1.15fr] md:items-start md:gap-12" : ""}`}
+                    >
+                      {wide ? (
+                        <>
+                          <div>
+                            {head}
+                            {cut > 0 && (
+                              <div className="mt-4">
+                                <Copy blocks={g.blocks.slice(0, cut)} dark />
+                              </div>
+                            )}
+                          </div>
+                          <div className="mt-4 md:mt-0">
+                            <Copy blocks={cut > 0 ? g.blocks.slice(cut) : g.blocks} dark />
+                          </div>
+                        </>
+                      ) : (
+                        <>
+                          {head}
+                          <div className="mt-4">
+                            <Copy blocks={g.blocks} dark />
+                          </div>
+                        </>
+                      )}
                     </article>
                   );
                 })}
               </div>
             </section>
           );
+        }
 
         if (closing)
           return (

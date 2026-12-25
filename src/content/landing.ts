@@ -1931,52 +1931,44 @@ export const landingPages: LandingPage[] = [
     },
     "gallery": [
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop1-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 1"
+        "src": "/images/projects/events/hikma.webp",
+        "alt": "Hikma event stage with LED screens, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop-rusibo1xasb121esdpj69j7bmhnl9i7uug53lqa4rk.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 2"
+        "src": "/images/projects/events/iris.webp",
+        "alt": "I.R.I.S event stage with LED screens and seating, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop7-600x380-2-rusia3nlwq5tpfopj15k3xfnzddkfnzymozyt4lr4w.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 3"
+        "src": "/images/projects/events/etihad.webp",
+        "alt": "Etihad event hall with LED screen and stage set, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop17-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 4"
+        "src": "/images/projects/events/microsoft.webp",
+        "alt": "Microsoft event stage with LED screen and branded lectern, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop16-rusibjcqcm4lfzlm55i1f2e0nkar70p75svo7ch3mo.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 5"
+        "src": "/images/projects/events/newbridge.webp",
+        "alt": "NewBridge event stage and gala seating, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop15-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 6"
+        "src": "/images/projects/events/rkg.webp",
+        "alt": "RKG outdoor event stage with LED screen and dining tables, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop14-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 7"
+        "src": "/images/projects/events/iris-stage.webp",
+        "alt": "I.R.I.S event hall with stage and LED screens, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop11-rusibkakjg5vrlk8znwnzk5h8y64epsxhxj5omfpgg.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 8"
+        "src": "/images/projects/events/mea.webp",
+        "alt": "MEA event room with LED screen and seating, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop9-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 9"
+        "src": "/images/projects/events/tiger.webp",
+        "alt": "Tiger outdoor event branding and hoarding walkway, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop8-rusibl8eqa7637ivu6bak1wxuc1hmewnu26n5weba8.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 10"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop6-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 11"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Event-Backdrop4-rusibn433y9qqfg5j74jp1fv13s81t44ibhm4gbixs.jpg",
-        "alt": "Event production, stage and backdrop setup by Professional Neon, photo 12"
+        "src": "/images/projects/events/toothpick.webp",
+        "alt": "Toothpick branded exhibition cube, by Professional Neon"
       }
     ],
     "article": [

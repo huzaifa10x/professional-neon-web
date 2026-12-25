@@ -17,3 +17,10 @@ export const eventServices = [
 
 /** Heading of the FAQ block, as the document gives it. */
 export const eventFaqHeading = "Frequently Asked Questions About Event Production in Dubai";
+
+/** Heading block above the service cards, in the client's exact wording. */
+export const eventServicesHeading = {
+  label: "PROFESSIONAL NEON • EVENT PRODUCTION",
+  title: "Complete Event Production & Management Solutions Across UAE",
+  text: "Creative design, in-house fabrication, and seamless event production from concept to reality.",
+};

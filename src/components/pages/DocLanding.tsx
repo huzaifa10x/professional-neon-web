@@ -40,6 +40,8 @@ const serviceCols: Record<number, string> = { 5: "lg:grid-cols-5", 6: "lg:grid-c
 export function DocLanding({
   page,
   services,
+  servicesHeading,
+  masonryCards = false,
   serviceName,
   faqHeading = "",
   portraitIntro = false,
@@ -47,6 +49,10 @@ export function DocLanding({
   page: LandingPage;
   /** Service cards: the document's service names, each with its photo. */
   services: { title: string; image: string }[];
+  /** Centred heading block above the service cards. */
+  servicesHeading?: { label: string; title: string; text: string };
+  /** Balance the article's service cards so a short card is not stretched beside a much longer one. */
+  masonryCards?: boolean;
   /** Name for the Service schema. */
   serviceName: string;
   /** Heading of the FAQ block, as the document gives it. */
@@ -140,6 +146,13 @@ export function DocLanding({
       {/* Services: photo cards, then the project carousel */}
       <section className="bg-surface py-16 md:py-24">
         <div className="container-site">
+          {servicesHeading && (
+            <div className="mx-auto mb-10 max-w-[860px] text-center md:mb-12">
+              <p className="font-heading text-[12px] font-bold uppercase tracking-[0.14em] text-gold-ink md:text-[14px]">{servicesHeading.label}</p>
+              <h2 className="mt-3 font-heading text-[26px] font-bold leading-[1.2] tracking-[-0.02em] text-ink-2 md:text-[38px]">{servicesHeading.title}</h2>
+              <p className={`mt-3 ${body}`}>{servicesHeading.text}</p>
+            </div>
+          )}
           <ul className={`grid grid-cols-2 gap-3 md:gap-5 ${serviceCols[services.length] ?? "lg:grid-cols-4"}`}>
             {services.map((s) => (
               <li key={s.title} className="overflow-hidden rounded-2xl bg-white shadow-[0_6px_22px_-10px_rgba(13,23,29,0.25)] max-lg:last:odd:col-span-2">
@@ -163,6 +176,7 @@ export function DocLanding({
 
       <ArticleSections
         article={page.article}
+        masonryCards={masonryCards}
         listImage={{
           src: "/wp-content/uploads/2025/10/17-01-Large-1024x501.jpg",
           alt: "Retail kiosks, exhibition stands and event display projects by Professional Neon",
