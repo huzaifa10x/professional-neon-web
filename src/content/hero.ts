@@ -272,12 +272,13 @@ const printing: HeroTheme = {
  * so its centre clears the fade behind the copy. focus: CSS object-position for the photo
  * (which part stays in view when the screen is narrower than the photo).
  * bleed: the photo fills the whole banner, behind the copy too, with no fade over it.
+ * fill: the photo fills the whole banner too, under a dark tint on the copy side that keeps white text readable.
  */
-export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string; shift?: number; bleed?: boolean }[] = [
+export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string; shift?: number; bleed?: boolean; fill?: boolean }[] = [
   { image: "/images/hero/banner-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "70% 50%" },
   { image: "/images/hero/banner-events.webp", alt: "Event venue production and staging by Professional Neon", theme: events, shift: 12, dark: true, focus: "60% 50%" },
   { image: "/images/hero/banner-signage.webp", alt: "Illuminated DAMAC rooftop sign on a Dubai tower at dusk", theme: signage, shift: 10, dark: true, focus: "70% 50%" },
   { image: "/images/hero/banner-fence.webp", alt: "Printed site hoarding and steel-braced boundary fencing in the UAE", theme: fencing, bleed: true, focus: "50% 0%" },
   { image: "/images/hero/banner-hoarding.webp", alt: "Large-scale site hoarding being installed with mobile cranes in the UAE", theme: hoarding, dark: true, focus: "62% 50%" },
-  { image: "/images/hero/banner-printing.webp", alt: "Branded van, large format printer, flags and printed banner rolls in a Professional Neon print workshop", theme: printing, shift: 14, focus: "62% 50%" },
+  { image: "/images/hero/banner-printing.webp", alt: "Branded van, large format printer, flags and printed banner rolls in a Professional Neon print workshop", theme: printing, fill: true, dark: true, focus: "50% 50%" },
 ];

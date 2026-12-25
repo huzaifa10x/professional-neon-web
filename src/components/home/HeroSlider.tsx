@@ -53,6 +53,10 @@ const TONES = {
 } as const;
 type Tone = Record<keyof (typeof TONES)["light"], string>;
 
+/** Dark tint for a photo that fills the whole banner: strong behind the copy, clear by the right half. */
+const FILL_TINT =
+  "linear-gradient(90deg, rgba(13,20,24,0.9) 0%, rgba(13,20,24,0.82) 30%, rgba(13,20,24,0.55) 48%, rgba(13,20,24,0.18) 64%, rgba(13,20,24,0) 78%)";
+
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
 const overlay = (rgb: string) =>
@@ -185,9 +189,9 @@ export function HeroSlider() {
                 }}
               >
                 <div
-                  className={s.bleed ? "absolute inset-0" : "absolute inset-y-0 aspect-[1865/544]"}
+                  className={s.bleed || s.fill ? "absolute inset-0" : "absolute inset-y-0 aspect-[1865/544]"}
                   style={
-                    s.bleed
+                    s.bleed || s.fill
                       ? undefined
                       : {
                           right: `-${s.shift ?? 0}%`,
@@ -214,9 +218,7 @@ export function HeroSlider() {
                   aria-hidden="true"
                   className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
                   style={{
-                    background: overlay(
-                      s.dark ? TONES.dark.fade : TONES.light.fade,
-                    ),
+                    background: s.fill ? FILL_TINT : overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
                   }}
                 />
               </div>
