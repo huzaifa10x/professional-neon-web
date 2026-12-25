@@ -142,7 +142,7 @@ export const homeServices: {
       points: ["Sticker & Banner Printing", "Vehicle Branding", "Flex & UV Printing"],
       image: "/images/home/services/printing.webp",
       icon: "print",
-      href: "/portfolios/",
+      href: "/printing-dubai/",
     },
   ];
 

@@ -18,8 +18,8 @@ export default {
     },
     {
       "path": "/contact-us/",
-      "hash": "21dc045e92dee94f7668e3cd15a91c81a595fd81",
-      "lastmod": "2026-12-25T11:33:10.314Z"
+      "hash": "b70b8b0c05001934b8c3342a87d7639d743f360b",
+      "lastmod": "2026-12-25T12:57:38.378Z"
     },
     {
       "path": "/event-production-dubai/",
@@ -55,6 +55,11 @@ export default {
       "path": "/portfolios/video/",
       "hash": "8a80c4fa9598ad43084d2fb3a27af5f4b12bce2d",
       "lastmod": "2026-12-25T11:33:10.314Z"
+    },
+    {
+      "path": "/printing-dubai/",
+      "hash": "cf86f62e78e6b173639c327fe2925d45014663c8",
+      "lastmod": "2026-12-25T12:57:38.378Z"
     },
     {
       "path": "/products/",

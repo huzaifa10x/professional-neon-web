@@ -248,7 +248,7 @@ const printing: HeroTheme = {
     { value: "100%", label: "In-House Sharjah Facility", icon: "pr-facility" },
   ],
   cta: { label: "Request for Quote Now", href: "/contact-us/" },
-  secondaryCta: { label: "View Branding Projects", href: "/portfolios/" },
+  secondaryCta: { label: "View Branding Projects", href: "/printing-dubai/" },
   featuresStyle: "buttons",
   features: [
     { label: "Sticker Printing", icon: "pb-sticker" },

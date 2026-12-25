@@ -98,7 +98,7 @@ export const serviceLinks = [
   { label: "Exhibition Stands", href: "/exhibition-stands-dubai/", icon: "/images/icons/svc-exhibition.svg" },
   { label: "Signage", href: "/signage/", icon: "/images/icons/svc-signage.svg" },
   { label: "Hoarding", href: "/hoarding-dubai/", icon: "/images/icons/svc-hoarding.svg" },
-  { label: "Branding", href: "/contact-us/", icon: "/images/icons/svc-branding.svg" },
+  { label: "Printing", href: "/printing-dubai/", icon: "/images/icons/svc-branding.svg" },
 ] as const;
 
 export const footerLinks: NavLink[] = [

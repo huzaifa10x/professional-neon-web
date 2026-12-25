@@ -31,6 +31,7 @@ function Arrow() {
 }
 
 const serviceCols: Record<number, string> = { 5: "lg:grid-cols-5", 6: "lg:grid-cols-3", 10: "lg:grid-cols-5" };
+// 11 cards fall back to four columns (4 + 4 + 3).
 
 /**
  * A service page that follows its client document from the banner down: about block, service
