@@ -11,6 +11,7 @@ export function PageBanner({
   titleAs: Title = "h2",
   overlay = false,
   photo = false,
+  plain = false,
 }: {
   image: string;
   title: string;
@@ -23,6 +24,8 @@ export function PageBanner({
   /** A plain photo (not a designed banner): placed on the right, with a solid dark area for the
    *  text on the left and a soft fade between them, like the home hero. */
   photo?: boolean;
+  /** No dark shade over the photo at any width; the title keeps a soft shadow so it stays readable. */
+  plain?: boolean;
 }) {
   if (photo)
     return (
@@ -79,12 +82,14 @@ export function PageBanner({
           quality={75}
           className="-z-10 object-cover object-[75%_center] md:object-right"
         />
-        <div
-          aria-hidden="true"
-          className={`absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,8,11,0.92)_0%,rgba(5,8,11,0.78)_55%,rgba(5,8,11,0.35)_100%)] ${
-            overlay ? "md:bg-[linear-gradient(90deg,rgba(5,8,11,0.9)_0%,rgba(5,8,11,0.75)_45%,rgba(5,8,11,0.2)_100%)]" : "md:hidden"
-          }`}
-        />
+        {!plain && (
+          <div
+            aria-hidden="true"
+            className={`absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,8,11,0.92)_0%,rgba(5,8,11,0.78)_55%,rgba(5,8,11,0.35)_100%)] ${
+              overlay ? "md:bg-[linear-gradient(90deg,rgba(5,8,11,0.9)_0%,rgba(5,8,11,0.75)_45%,rgba(5,8,11,0.2)_100%)]" : "md:hidden"
+            }`}
+          />
+        )}
         <div className="container-site flex min-h-[230px] flex-col justify-center py-12 md:min-h-[clamp(280px,19.8vw,380px)]">
           {eyebrow ? (
             <p className="flex items-center gap-3 font-heading text-[14px] font-semibold uppercase tracking-[0.08em] md:text-[20px]">
@@ -94,8 +99,10 @@ export function PageBanner({
           ) : (
             <span className="block h-[3px] w-10 bg-brand md:w-[56px]" aria-hidden="true" />
           )}
-          <Title className="mt-2 font-heading text-[34px] font-bold leading-[1.1] tracking-[-0.01em] md:text-[52px]">{title}</Title>
-          <Breadcrumbs crumbs={crumbs} />
+          <Title className={`mt-2 font-heading text-[34px] font-bold leading-[1.1] tracking-[-0.01em] md:text-[52px] ${plain ? "[text-shadow:0_2px_14px_rgba(0,0,0,0.75),0_1px_3px_rgba(0,0,0,0.6)]" : ""}`}>{title}</Title>
+          <div className={plain ? "[text-shadow:0_1px_3px_rgba(0,0,0,0.95),0_0_12px_rgba(0,0,0,0.9)]" : undefined}>
+            <Breadcrumbs crumbs={crumbs} />
+          </div>
         </div>
       </section>
     </>

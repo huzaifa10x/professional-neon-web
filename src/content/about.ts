@@ -3,9 +3,9 @@
 
 export const aboutPage = {
   path: "/about-us/",
-  title: "About Professional Neon | Signage Company Since 2006",
+  title: "About Professional Neon | Signage Company Since 2007",
   description:
-    "Professional Neon is a Sharjah signage company, founded in 2006, making signs, hoardings, exhibition stands and event setups in our own factory.",
+    "Professional Neon is a Sharjah signage company, founded in 2007, making signs, hoardings, exhibition stands and event setups in our own factory.",
   company: {
     heading: "About The Company",
     text: "Advertising is about communication to persuade and to draw the attention of your targeted customers/clients to the products and services offered by your company. Through advertising , the company creates awareness and information necessary for the people to decide whether they will buy or avail of the products and services they needed. Different kinds of advertising tools have been used all over the world. It is very important to choose the best tools that suite to your company in order to reach your intended customers/clients.",
@@ -31,7 +31,7 @@ export const aboutPage = {
       icon: "/images/icons/pages/gear.webp",
       paragraphs: [
         "Professional Neon Advertising offers a wide variety of outdoor and indoor signs for your company. Our products include hoardings, company signboards, 3D metal signs, LED signs, Neon signs, flex face signs, metal signs, exhibition and display stands, large format digital printing, flex face signs, vehicle branding or graphics, flags, banners, acrylic works, traffic and way-finding signs, metal etching/engraving, and other customized signs according to the clients’ preferences. We also offer design services and repair and maintenance of existing signs.",
-        "Professional Neon Advertising has been in the business since 2006. Our goal is to give best products and services to our valued customers. We are team of young, energetic and highly motivated professionals who aim to achieve best customers’ satisfaction that we can offer. We have served prestigious and high profile companies in the country. For a small span of time, we are one of the key players in the signage industries today and continue in aiming to be the best. Whatever your signage requirements, we will make it for you.",
+        "Professional Neon Advertising has been in the business since 2007. Our goal is to give best products and services to our valued customers. We are team of young, energetic and highly motivated professionals who aim to achieve best customers’ satisfaction that we can offer. We have served prestigious and high profile companies in the country. For a small span of time, we are one of the key players in the signage industries today and continue in aiming to be the best. Whatever your signage requirements, we will make it for you.",
       ],
     },
   ],

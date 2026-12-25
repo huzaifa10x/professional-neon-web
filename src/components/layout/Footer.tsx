@@ -93,28 +93,25 @@ export function Footer() {
 
         <div>
           <p className={headingCls}>Location</p>
-          <a
-            href={contact.mapsUrl}
-            target="_blank"
-            rel="noopener"
-            className="block overflow-hidden rounded-xl border border-white/10"
-            aria-label="Open our location in Google Maps"
-          >
-            <Image
-              src="/images/location-map.webp"
-              alt="Professional Neon location in Emirates Industrial City, Sharjah"
-              width={528}
-              height={391}
-              sizes="(min-width: 1024px) 264px, (min-width: 640px) 45vw, 90vw"
-              className="h-auto w-full transition-transform duration-500 hover:scale-105"
+          <div className="overflow-hidden rounded-xl border border-white/10">
+            <iframe
+              src={`https://www.google.com/maps?q=${contact.geo.lat},${contact.geo.lng}&z=14&hl=en&output=embed`}
+              title="Professional Neon location in Emirates Industrial City, Sharjah"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="block aspect-[4/3] w-full border-0"
             />
+          </div>
+          <a href={contact.mapsUrl} target="_blank" rel="noopener" className="mt-3 inline-flex items-center gap-2 hover:text-brand">
+            <Image src="/images/icons/ft-pin.svg" alt="" width={14} height={14} />
+            Open in Google Maps
           </a>
         </div>
       </div>
 
       <div className="container-site flex flex-col items-center gap-2 border-t border-white/10 py-6 text-[12.5px] text-white/50 md:flex-row md:justify-between">
         <p className="text-[11.5px] font-semibold uppercase tracking-[0.14em]">PROFESSIONAL NEON ADVERTISING</p>
-        <p>Copyright © {process.env.BUILD_YEAR}. All rights reserved.</p>
+        <p>Copyright © 2027. All rights reserved.</p>
         <p>
           Developed by{" "}
           <a href="https://www.10xdigital.ae/" target="_blank" rel="noopener" className="font-semibold text-brand">

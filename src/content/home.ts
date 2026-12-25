@@ -151,7 +151,7 @@ export const whyChoose = {
   intro:
     "Among various service providers, Professional Neon has the best choice. Our experience and complete service provision have earned us the reputation of being one of the premier signage suppliers in Dubai.",
   points: [
-    { icon: "/images/icons/why-award.svg", text: "Our signage company in Sharjah has been providing services since 2006, giving us a wealth of experience of 19 years." },
+    { icon: "/images/icons/why-award.svg", text: "Our signage company in Sharjah has been providing services since 2007, giving us a wealth of experience of 20+ years." },
     { icon: "/images/icons/why-gear.svg", text: "We are fully equipped with the very latest in capable CNC routing, laser cutting, large-format printing, and water-jet cutting." },
     { icon: "/images/icons/why-folder.svg", text: "Check out our strong portfolio built over the years. A significant number of completed projects across retail, real estate, hospitality, and events." },
     { icon: "/images/icons/why-layers.svg", text: "Get service provision with our signage company in Sharjah. We offer everything from signage design and fabrication to exhibition stands, branding, and AV production." },
@@ -266,4 +266,4 @@ export const reviews: { name: string; text: string; when?: string }[] = [
 ];
 
 export const footerAbout =
-  "Professional Neon Advertising has been serving clients since 2006, bringing over 17 years of expertise in the industry. We specialize in Signage, Hoarding & Fencing, Events, Exhibition Booths, A/V Equipment, Outdoor & Indoor Advertising and Construction.";
+  "Professional Neon Advertising has been serving clients since 2007, bringing 20+ years of expertise in the industry. We specialize in Signage, Hoarding & Fencing, Events, Exhibition Booths, A/V Equipment, Outdoor & Indoor Advertising and Construction.";

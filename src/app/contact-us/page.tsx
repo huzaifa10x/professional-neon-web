@@ -19,11 +19,17 @@ export const metadata = pageMetadata({ path, title, description });
 const crumbs = breadcrumbTrail(path);
 
 /** Live page's Google Maps link for the office pin. */
-const mapLink = "https://www.google.com/maps?ll=25.34488,55.619277&z=10&t=m&hl=en-GB&gl=US&mapclient=embed&cid=7123751669701349842";
+const mapLink = contact.mapsUrl;
 
 const cards = [
   { title: "Office Location", icon: "pin", text: contact.address, href: mapLink, external: true },
-  { title: "Give us a Call", icon: "phone", text: contact.phones.landline.display, href: contact.phones.landline.href },
+  {
+    title: "Give us a Call",
+    icon: "phone",
+    text: contact.phones.landline.display,
+    href: contact.phones.landline.href,
+    more: { text: contact.phones.mobile2.display, href: contact.phones.mobile2.href },
+  },
   { title: "Send Us A Message", icon: "mail", text: contact.email, href: `mailto:${contact.email}` },
 ];
 
@@ -82,6 +88,11 @@ export default function ContactPage() {
                 >
                   {c.text}
                 </a>
+                {"more" in c && c.more && (
+                  <a href={c.more.href} className="mt-1 block text-[14.5px] leading-snug text-white/85 underline underline-offset-2 hover:text-brand">
+                    {c.more.text}
+                  </a>
+                )}
               </div>
             </li>
           ))}
@@ -118,21 +129,16 @@ export default function ContactPage() {
           <div className="absolute inset-0 bg-[linear-gradient(90deg,var(--color-navy)_0%,rgba(22,34,44,0.55)_35%,rgba(22,34,44,0.15)_100%)]" />
         </div>
         <div className="container-site grid items-center gap-10 lg:grid-cols-[1fr_300px]">
-          <a
-            href={mapLink}
-            target="_blank"
-            rel="noopener"
-            className="block overflow-hidden rounded-[24px] border-[3px] border-brand"
-          >
-            <Image
-              src="/images/pages/contact-map.webp"
-              alt="Map of Professional Neon in Emirates Industrial City, Sharjah – open in Google Maps"
-              width={1366}
-              height={392}
-              sizes="(min-width: 1024px) 860px, 92vw"
-              className="h-[220px] w-full object-cover md:h-auto"
+          {/* Satellite view of the office area. Google's keyless embed has no tilted 3D mode. */}
+          <div className="overflow-hidden rounded-[24px] border-[3px] border-brand">
+            <iframe
+              src={`https://www.google.com/maps?q=${contact.geo.lat},${contact.geo.lng}&z=17&t=k&hl=en&output=embed`}
+              title="Satellite map of Professional Neon in Emirates Industrial City, Sharjah"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="block h-[300px] w-full border-0 md:h-[420px]"
             />
-          </a>
+          </div>
           <div>
             <Image src="/images/icons/pages/pin.webp" alt="" width={64} height={64} className="size-14 object-contain" />
             <h2 className="mt-4 font-heading text-[26px] font-bold md:text-[30px]">Our Location</h2>

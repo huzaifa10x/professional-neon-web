@@ -2,9 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { about, faqLinkPattern, faqs, homeServices, projects, reviews, services, whyChoose } from "@/content/home";
-import { HeroFeatureIcon } from "@/components/icons";
 import { contact } from "@/lib/site";
-import { CountUp, Expandable, FaqAccordion, ReviewTrack, VideoFacade } from "./Interactive";
+import { Expandable, FaqAccordion, ReviewTrack, VideoFacade } from "./Interactive";
 
 export function ConsultationCard({ className = "" }: { className?: string }) {
   return (
@@ -91,14 +90,6 @@ export function OurServices() {
                   />
                 </span>
 
-                {/* Round icon over the photo's lower edge */}
-                <span
-                  className={`relative z-10 mx-auto -mt-5 grid size-10 place-items-center rounded-full ring-[3px] ring-white shadow-[0_4px_12px_rgba(0,0,0,0.16)] md:-mt-7 md:size-14 md:ring-4 lg:-mt-6 lg:size-12 ${
-                    s.popular ? "bg-brand text-ink" : "bg-navy text-brand"
-                  }`}
-                >
-                  <HeroFeatureIcon name={s.icon} className="size-5 md:size-7 lg:size-6" />
-                </span>
 
                 <p className="mt-2 px-2 font-heading text-[15px] font-bold leading-tight text-ink md:mt-3 md:px-3 md:text-[20px] lg:min-h-[44px] lg:text-[16px] xl:text-[18px]">
                   {s.title}
@@ -147,7 +138,7 @@ export function AboutSection() {
   return (
     <section className="relative isolate">
       <Blob className="left-[-214px] top-[-40px] size-[428px]" />
-      <div className="container-site grid items-center gap-12 py-8 md:py-24 lg:grid-cols-[1fr_572px] lg:gap-16">
+      <div className="container-site grid items-center gap-12 py-8 md:py-24 lg:grid-cols-[1fr_440px] lg:gap-16">
         <div className="order-2 lg:order-none">
           {/* One h1 per page: this label is plain text, the heading below is the page's h1. */}
           <p className="eyebrow text-ink-2">
@@ -158,8 +149,8 @@ export function AboutSection() {
           </h1>
           <div className={`mt-5 space-y-4 ${bodyText}`}>
             <p>
-              Established in 2006, Professional Neon is the leading signage company Sharjah. We have been delivering innovative and
-              impactful branding solutions in the UAE for 19 years. Our company operates from a fully equipped factory in Emirates
+              Established in 2007, Professional Neon is the leading signage company Sharjah. We have been delivering innovative and
+              impactful branding solutions in the UAE for 20+ years. Our company operates from a fully equipped factory in Emirates
               Industrial City, Sharjah and delivers quality signage,{" "}
               <Link href="/exhibition-stands-dubai/" className="prose-link">
                 exhibition
@@ -176,7 +167,7 @@ export function AboutSection() {
           </div>
         </div>
 
-        <div className="relative order-1 pb-8 lg:order-none">
+        <div className="relative order-1 mx-auto w-full max-w-[440px] pb-8 lg:order-none">
           <div className="relative aspect-[574/358] overflow-hidden rounded-[18px]">
             <VideoFacade {...about.video} />
           </div>
@@ -257,17 +248,6 @@ export function WhyChoose() {
           </p>
         </div>
 
-        <dl className="mt-8 grid grid-cols-2 border-t border-white/10 md:grid-cols-4">
-          {whyChoose.stats.map((stat, idx) => (
-            <div key={stat.label} className={`flex flex-col-reverse gap-2 py-7 ${idx % 2 ? "pl-6 md:pl-0" : ""}`}>
-              <dt className="font-heading text-[11.5px] font-bold uppercase tracking-[0.14em] text-white/55">{stat.label}</dt>
-              <dd className="font-heading text-[36px] font-bold leading-none md:text-[46px]">
-                <CountUp value={stat.value} />
-                <span className="text-brand">+</span>
-              </dd>
-            </div>
-          ))}
-        </dl>
       </div>
     </section>
   );

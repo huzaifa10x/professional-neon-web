@@ -137,7 +137,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
         })}
       />
       <BreadcrumbSchema path={page.path} title={page.crumb} />
-      <PageBanner image={page.bannerImage} title={page.banner} titleAs={page.bannerAs} crumbs={crumbs} overlay />
+      <PageBanner image={page.bannerImage} title={page.banner} titleAs={page.bannerAs} crumbs={crumbs} plain />
 
       {/* Intro + image */}
       <section className="relative isolate overflow-hidden">
@@ -255,7 +255,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
                   <circle cx="12" cy="8" r="5" />
                   <path d="M8.5 12.5 7 21l5-2.5L17 21l-1.5-8.5" />
                 </svg>
-                <p className="mt-3 font-heading text-[18px] font-bold text-ink-2 md:text-[20px]">Since 2006</p>
+                <p className="mt-3 font-heading text-[18px] font-bold text-ink-2 md:text-[20px]">Since 2007</p>
                 <p className="mt-1 text-[14px] text-muted md:text-[15px]">Company experience</p>
               </li>
 

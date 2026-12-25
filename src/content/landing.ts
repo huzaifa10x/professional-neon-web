@@ -114,7 +114,7 @@ export const specialties = [
 ];
 
 export const whyPoints = [
-  "17+ years of proven expertise in the UAE market",
+  "20+ years of proven expertise in the UAE market",
   "Full-service production — from design to installation",
   "Fast delivery and high-quality craftsmanship",
   "Competitive pricing and reliable support",
@@ -142,7 +142,7 @@ export const landingPages: LandingPage[] = [
     "introHeading": "Your Trusted Exhibition Stand Design & Build Partner in Dubai",
     "intro": {
       "text": "Creative exhibition stands, custom fabrication and professional installation across the UAE.",
-      "image": { "src": "/images/pages/exhibition-stand-about.webp", "alt": "Two-level exhibition stand with illuminated signage and a curved red display wall", "caption": "Real completed exhibition project" },
+      "image": { "src": "/images/pages/exhibition-stand-about.webp", "alt": "Curved white exhibition stand with green wall panels, display screen and seating, built by Professional Neon", "caption": "Real completed exhibition project" },
       "second": { "label": "View Projects", "href": "/portfolio/event-backdrop/" },
       "facts": [
         { "icon": "award", "title": "Since 2007", "note": "Company experience" },
@@ -155,14 +155,6 @@ export const landingPages: LandingPage[] = [
       "heading": "💡 Exhibition Stand Suppliers in Dubai - Our Exhibition Solutions"
     },
     "gallery": [
-      {
-        "src": "/images/projects/booths/kabi-2026.webp",
-        "alt": "Kabi exhibition stand by Professional Neon"
-      },
-      {
-        "src": "/images/projects/booths/pure-booth-2026.webp",
-        "alt": "Pure Booth exhibition stand by Professional Neon"
-      },
       {
         "src": "/images/projects/booths/gilead-2026.webp",
         "alt": "Gilead exhibition stand by Professional Neon"
@@ -576,7 +568,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon offers reliable solutions for construction fencing in Dubai. We have experience working with [contractors](/exhibition-stands-dubai/), developers, and construction companies all over the UAE. With over 19 years of experience in construction and industrial products, we are experts at providing fencing. We offer an efficient and compliant solution all while making sure the site is safe for trailers, scopes of work, and the public."
+        "text": "Professional Neon offers reliable solutions for construction fencing in Dubai. We have experience working with [contractors](/exhibition-stands-dubai/), developers, and construction companies all over the UAE. With 20+ years of experience in construction and industrial products, we are experts at providing fencing. We offer an efficient and compliant solution all while making sure the site is safe for trailers, scopes of work, and the public."
       },
       {
         "type": "p",
@@ -636,7 +628,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "With close to two decades of experience and advanced machinery at our disposal, clients can have confidence that Professional Neon will be on-site delivering reliable fencing the moment it is needed. No matter if it is a small-scale task or a complicated development, we ensure every installation will assist in the safety and security of a site. We are your reliable choice for temporary fencing in Dubai and the UAE."
+        "text": "With 20+ years of experience and advanced machinery at our disposal, clients can have confidence that Professional Neon will be on-site delivering reliable fencing the moment it is needed. No matter if it is a small-scale task or a complicated development, we ensure every installation will assist in the safety and security of a site. We are your reliable choice for temporary fencing in Dubai and the UAE."
       },
       {
         "type": "h3",
@@ -733,7 +725,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon is a prominent outdoor signage companies in Dubai. We are well-versed in creating tough, high-visibility durable signs that are effective in building brand recognition throughout the UAE. With over 19 years in business, Professional Neon has completed numerous external signage programs for companies in retail, hospitality, real estate and events."
+        "text": "Professional Neon is a prominent outdoor signage companies in Dubai. We are well-versed in creating tough, high-visibility durable signs that are effective in building brand recognition throughout the UAE. With 20+ years in business, Professional Neon has completed numerous external signage programs for companies in retail, hospitality, real estate and events."
       },
       {
         "type": "p",
@@ -818,7 +810,7 @@ export const landingPages: LandingPage[] = [
       "image": { "src": "/images/pages/fence/about.webp", "alt": "Branded Professional Neon site fencing being installed along a road" },
       "second": { "label": "View Portfolio", "href": "/portfolio/pvc-fence/" },
       "facts": [
-        { "icon": "award", "title": "Since 2006", "note": "Company experience" },
+        { "icon": "award", "title": "Since 2007", "note": "Company experience" },
         { "icon": "fence", "title": "In-House Fabrication", "note": "Custom design & production" },
         { "icon": "pin", "title": "Across UAE", "note": "Delivery & installation" }
       ]
@@ -890,7 +882,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted fencing company in Dubai, UAE, specializing in custom fencing design, fabrication, supply and installation. Established in 2006, we bring 20+ years of industry experience in delivering professional fencing, construction hoarding and perimeter protection solutions for businesses, contractors and construction projects across the UAE."
+        "text": "Professional Neon Advertising is a trusted fencing company in Dubai, UAE, specializing in custom fencing design, fabrication, supply and installation. Established in 2007, we bring 20+ years of industry experience in delivering professional fencing, construction hoarding and perimeter protection solutions for businesses, contractors and construction projects across the UAE."
       },
       {
         "type": "p",
@@ -1406,7 +1398,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2006, serving businesses and construction projects with professional advertising, fencing and site solutions."
+        "text": "**20+ Years of Experience:** Established in 2007, serving businesses and construction projects with professional advertising, fencing and site solutions."
       },
       {
         "type": "li",
@@ -1518,7 +1510,7 @@ export const landingPages: LandingPage[] = [
       "image": { "src": "/images/pages/signage/about.webp", "alt": "Illuminated Professional Neon sign being installed on a building facade", "caption": "Signage Manufacturing & installation Project" },
       "second": { "label": "View Portfolio", "href": "/portfolios/" },
       "facts": [
-        { "icon": "award", "title": "Since 2006", "note": "Company experience" },
+        { "icon": "award", "title": "Since 2007", "note": "Company experience" },
         { "icon": "factory", "title": "In-House Fabrication", "note": "Custom design & production" },
         { "icon": "pin", "title": "Across UAE", "note": "Delivery & installation" }
       ]
@@ -1531,6 +1523,14 @@ export const landingPages: LandingPage[] = [
     "solutionTileIcon": "sign",
     "solutionTiles": [{ "title": "3D Illuminated Signage", "note": "Precision 3D letters & halo-lit logos" }, { "title": "Facade & Rooftop Signage", "note": "High-rise rooftop & architectural signs" }, { "title": "Pylons & Wayfinding", "note": "External directional & pylon totems" }, { "title": "Indoor & Safety Signage", "note": "Office directories & HSE compliant signs" }, { "title": "Building Facade Signage", "note": "Full-scale exterior facade branding" }, { "title": "ACP Cladding", "note": "Architectural composite panel facade wraps" }, { "title": "Lightboxes & Flex Face", "note": "Evenly backlit signage & lightboxes" }, { "title": "Totem Signs", "note": "Freestanding totem & monument signs" }, { "title": "Neon & LED Signs", "note": "Custom glass neon, flexible LED signs & LED digital displays" }, { "title": "Parking & Traffic Signage", "note": "Parking lot guides, poles & traffic signage" }],
     "gallery": [
+      {
+        "src": "/images/projects/signage-work/00.webp",
+        "alt": "Illuminated DAMAC rooftop sign on a Dubai tower at dusk, by Professional Neon"
+      },
+      {
+        "src": "/images/projects/signage-work/18.webp",
+        "alt": "Signage project by Professional Neon, photo 18"
+      },
       {
         "src": "/images/projects/signage-work/01.webp",
         "alt": "Signage project by Professional Neon, photo 1"
@@ -1554,14 +1554,6 @@ export const landingPages: LandingPage[] = [
       {
         "src": "/images/projects/signage-work/06.webp",
         "alt": "Signage project by Professional Neon, photo 6"
-      },
-      {
-        "src": "/images/projects/signage-work/07.webp",
-        "alt": "Signage project by Professional Neon, photo 7"
-      },
-      {
-        "src": "/images/projects/signage-work/08.webp",
-        "alt": "Signage project by Professional Neon, photo 8"
       },
       {
         "src": "/images/projects/signage-work/09.webp",
@@ -1598,10 +1590,6 @@ export const landingPages: LandingPage[] = [
       {
         "src": "/images/projects/signage-work/17.webp",
         "alt": "Signage project by Professional Neon, photo 17"
-      },
-      {
-        "src": "/images/projects/signage-work/18.webp",
-        "alt": "Signage project by Professional Neon, photo 18"
       }
     ],
     "articleLayout": "sections",
@@ -1616,7 +1604,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted signage company in Dubai, UAE, specializing in custom signage design, manufacturing, fabrication and installation. Established in 2006, we bring 20+ years of industry experience in delivering innovative signage and advertising solutions for businesses across the UAE."
+        "text": "Professional Neon Advertising is a trusted signage company in Dubai, UAE, specializing in custom signage design, manufacturing, fabrication and installation. Established in 2007, we bring 20+ years of industry experience in delivering innovative signage and advertising solutions for businesses across the UAE."
       },
       {
         "type": "p",
@@ -1904,7 +1892,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2006, serving businesses with professional signage and advertising solutions."
+        "text": "**20+ Years of Experience:** Established in 2007, serving businesses with professional signage and advertising solutions."
       },
       {
         "type": "li",
@@ -2069,7 +2057,7 @@ export const landingPages: LandingPage[] = [
       "facts": [
         {
           "icon": "award",
-          "title": "Since 2006",
+          "title": "Since 2007",
           "note": "Company experience"
         },
         {
@@ -2120,14 +2108,6 @@ export const landingPages: LandingPage[] = [
       {
         "src": "/images/projects/events/mea.webp",
         "alt": "MEA event room with LED screen and seating, by Professional Neon"
-      },
-      {
-        "src": "/images/projects/events/tiger.webp",
-        "alt": "Tiger outdoor event branding and hoarding walkway, by Professional Neon"
-      },
-      {
-        "src": "/images/projects/events/toothpick.webp",
-        "alt": "Toothpick branded exhibition cube, by Professional Neon"
       }
     ],
     "article": [
@@ -2141,7 +2121,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Established in 2006, we bring over 20 years of industry experience in signage, advertising, event production and branding solutions. Our team combines creative ideas, professional fabrication and technical expertise to deliver customized event setups that bring your brand to life."
+        "text": "Established in 2007, we bring 20+ years of industry experience in signage, advertising, event production and branding solutions. Our team combines creative ideas, professional fabrication and technical expertise to deliver customized event setups that bring your brand to life."
       },
       {
         "type": "p",
@@ -2421,7 +2401,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Industry Experience:** Established in 2006, providing signage, advertising, branding and event production solutions."
+        "text": "**20+ Years of Industry Experience:** Established in 2007, providing signage, advertising, branding and event production solutions."
       },
       {
         "type": "li",
@@ -2461,7 +2441,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "With over 20 years of industry experience since 2006, we understand the importance of quality, creativity and professional execution."
+        "text": "With 20+ years of industry experience since 2007, we understand the importance of quality, creativity and professional execution."
       },
       {
         "type": "p",
@@ -2532,7 +2512,7 @@ export const landingPages: LandingPage[] = [
       "facts": [
         {
           "icon": "award",
-          "title": "Since 2006",
+          "title": "Since 2007",
           "note": "Company experience"
         },
         {
@@ -2617,24 +2597,12 @@ export const landingPages: LandingPage[] = [
         "alt": "Hoarding project by Professional Neon, photo 3"
       },
       {
-        "src": "/images/projects/hoarding-work/04.webp",
-        "alt": "Hoarding project by Professional Neon, photo 4"
-      },
-      {
         "src": "/images/projects/hoarding-work/05.webp",
         "alt": "Hoarding project by Professional Neon, photo 5"
       },
       {
         "src": "/images/projects/hoarding-work/06.webp",
         "alt": "Hoarding project by Professional Neon, photo 6"
-      },
-      {
-        "src": "/images/projects/hoarding-work/07.webp",
-        "alt": "Hoarding project by Professional Neon, photo 7"
-      },
-      {
-        "src": "/images/projects/hoarding-work/08.webp",
-        "alt": "Hoarding project by Professional Neon, photo 8"
       },
       {
         "src": "/images/projects/hoarding-work/09.webp",
@@ -2645,12 +2613,8 @@ export const landingPages: LandingPage[] = [
         "alt": "Hoarding project by Professional Neon, photo 10"
       },
       {
-        "src": "/images/projects/hoarding-work/11.webp",
-        "alt": "Hoarding project by Professional Neon, photo 11"
-      },
-      {
-        "src": "/images/projects/hoarding-work/12.webp",
-        "alt": "Hoarding project by Professional Neon, photo 12"
+        "src": "/images/projects/hoarding-work/13.webp",
+        "alt": "BCI villa renovation project hoarding in Dubai Hills, by Professional Neon"
       }
     ],
     "article": [
@@ -2664,7 +2628,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted hoarding company in Dubai, UAE, specializing in custom hoarding design, manufacturing, fabrication, supply and installation. Established in 2006, we bring 20+ years of industry experience in delivering professional construction hoarding, advertising hoarding, branded hoarding and temporary site hoarding solutions for businesses, contractors and construction projects across the UAE."
+        "text": "Professional Neon Advertising is a trusted hoarding company in Dubai, UAE, specializing in custom hoarding design, manufacturing, fabrication, supply and installation. Established in 2007, we bring 20+ years of industry experience in delivering professional construction hoarding, advertising hoarding, branded hoarding and temporary site hoarding solutions for businesses, contractors and construction projects across the UAE."
       },
       {
         "type": "p",
@@ -3320,7 +3284,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2006, serving businesses, contractors and construction projects with professional advertising and hoarding solutions."
+        "text": "**20+ Years of Experience:** Established in 2007, serving businesses, contractors and construction projects with professional advertising and hoarding solutions."
       },
       {
         "type": "li",

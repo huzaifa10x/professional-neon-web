@@ -1,7 +1,7 @@
 import { contact, SITE_NAME, SITE_URL } from "@/lib/site";
 
 export const organizationDescription =
-  "Professional Neon is a signage, hoarding and event production company in Sharjah, UAE. Since 2006 we have designed, manufactured and installed signs, construction fencing, exhibition stands and event backdrops across Dubai, Sharjah and Abu Dhabi.";
+  "Professional Neon is a signage, hoarding and event production company in Sharjah, UAE. Since 2007 we have designed, manufactured and installed signs, construction fencing, exhibition stands and event backdrops across Dubai, Sharjah and Abu Dhabi.";
 
 /** The page language, shared by <html lang> and the schema's inLanguage. */
 export const LANGUAGE = "en-AE";

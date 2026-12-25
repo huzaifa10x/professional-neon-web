@@ -87,7 +87,7 @@ export function DocLanding({
         })}
       />
       <BreadcrumbSchema path={page.path} title={page.crumb} />
-      <PageBanner image={page.bannerImage} title={page.banner} titleAs={page.bannerAs} crumbs={breadcrumbTrail(page.path, page.crumb)} overlay />
+      <PageBanner image={page.bannerImage} title={page.banner} titleAs={page.bannerAs} crumbs={breadcrumbTrail(page.path, page.crumb)} plain />
 
       {/* About block */}
       <section className="relative isolate overflow-hidden">

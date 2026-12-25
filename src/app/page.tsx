@@ -6,7 +6,6 @@ import {
   OurServices,
   ProjectsSection,
   ReviewsSection,
-  ServiceCards,
   SignageSolutions,
   WhyChoose,
 } from "@/components/home/Sections";
@@ -86,7 +85,6 @@ export default function HomePage() {
       <AboutSection />
       <SignageSolutions />
       <WhyChoose />
-      <ServiceCards />
       <FaqSection />
       <ProjectsSection />
       <ReviewsSection />

@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import { useId, useRef, useState, type FormEvent } from "react";
 import { contact } from "@/lib/site";
 import {
@@ -18,7 +17,7 @@ import { useRecaptcha } from "./useRecaptcha";
  * The site's one contact / inquiry form. Every form on the site should be this component,
  * so they all share the same validation, CAPTCHA and submission (see lib/inquiry.ts).
  *
- * - variant "default": white card style with icon boxes (Contact Us page).
+ * - variant "default": white card style, two columns from `sm` up (Contact Us page).
  * - variant "compact": plain inputs, name and email side by side from `sm` up.
  * - variant "dark": like compact, for dark sections.
  */
@@ -32,18 +31,71 @@ type Props = {
   className?: string;
 };
 
-const fields: {
-  name: Exclude<InquiryField, "message">;
-  label: string;
-  type: string;
-  icon: string;
-  autoComplete: string;
-  required: boolean;
-}[] = [
-  { name: "name", label: "Name", type: "text", icon: "person", autoComplete: "name", required: true },
-  { name: "email", label: "Email Address", type: "email", icon: "mail", autoComplete: "email", required: true },
-  { name: "phone", label: "Phone Number", type: "tel", icon: "phone", autoComplete: "tel", required: false },
+/** Services offered in the "Choose Service" list. */
+const SERVICES = ["Exhibition Stands", "Event Production", "Signage", "Fencing", "Hoarding", "Printing", "Other"];
+
+/** Dialling codes for the phone and WhatsApp fields; the UAE is first and the default. */
+const DIAL_CODES: [flag: string, country: string, code: string][] = [
+  ["🇦🇪", "United Arab Emirates", "+971"],
+  ["🇸🇦", "Saudi Arabia", "+966"],
+  ["🇶🇦", "Qatar", "+974"],
+  ["🇰🇼", "Kuwait", "+965"],
+  ["🇧🇭", "Bahrain", "+973"],
+  ["🇴🇲", "Oman", "+968"],
+  ["🇪🇬", "Egypt", "+20"],
+  ["🇯🇴", "Jordan", "+962"],
+  ["🇱🇧", "Lebanon", "+961"],
+  ["🇮🇶", "Iraq", "+964"],
+  ["🇹🇷", "Turkey", "+90"],
+  ["🇮🇳", "India", "+91"],
+  ["🇵🇰", "Pakistan", "+92"],
+  ["🇧🇩", "Bangladesh", "+880"],
+  ["🇱🇰", "Sri Lanka", "+94"],
+  ["🇳🇵", "Nepal", "+977"],
+  ["🇵🇭", "Philippines", "+63"],
+  ["🇨🇳", "China", "+86"],
+  ["🇯🇵", "Japan", "+81"],
+  ["🇰🇷", "South Korea", "+82"],
+  ["🇸🇬", "Singapore", "+65"],
+  ["🇲🇾", "Malaysia", "+60"],
+  ["🇮🇩", "Indonesia", "+62"],
+  ["🇹🇭", "Thailand", "+66"],
+  ["🇦🇺", "Australia", "+61"],
+  ["🇳🇿", "New Zealand", "+64"],
+  ["🇬🇧", "United Kingdom", "+44"],
+  ["🇮🇪", "Ireland", "+353"],
+  ["🇫🇷", "France", "+33"],
+  ["🇩🇪", "Germany", "+49"],
+  ["🇮🇹", "Italy", "+39"],
+  ["🇪🇸", "Spain", "+34"],
+  ["🇵🇹", "Portugal", "+351"],
+  ["🇳🇱", "Netherlands", "+31"],
+  ["🇧🇪", "Belgium", "+32"],
+  ["🇨🇭", "Switzerland", "+41"],
+  ["🇦🇹", "Austria", "+43"],
+  ["🇸🇪", "Sweden", "+46"],
+  ["🇳🇴", "Norway", "+47"],
+  ["🇩🇰", "Denmark", "+45"],
+  ["🇵🇱", "Poland", "+48"],
+  ["🇬🇷", "Greece", "+30"],
+  ["🇷🇺", "Russia", "+7"],
+  ["🇺🇦", "Ukraine", "+380"],
+  ["🇺🇸", "United States", "+1"],
+  ["🇨🇦", "Canada", "+1"],
+  ["🇲🇽", "Mexico", "+52"],
+  ["🇧🇷", "Brazil", "+55"],
+  ["🇿🇦", "South Africa", "+27"],
+  ["🇳🇬", "Nigeria", "+234"],
+  ["🇰🇪", "Kenya", "+254"],
+  ["🇪🇹", "Ethiopia", "+251"],
+  ["🇲🇦", "Morocco", "+212"],
+  ["🇹🇳", "Tunisia", "+216"],
+  ["🇩🇿", "Algeria", "+213"],
+  ["🇸🇩", "Sudan", "+249"],
+  ["🇺🇬", "Uganda", "+256"],
 ];
+const UAE = "United Arab Emirates";
+const codeOf = (country: string) => DIAL_CODES.find((d) => d[1] === country)?.[2] ?? "+971";
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -85,9 +137,10 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
   const id = useId();
   const fid = (name: string) => `${id}-${name}`;
   const s = styles[variant];
-  const withIcons = variant === "default";
 
   const [values, setValues] = useState<InquiryValues>(emptyInquiry);
+  // Extra fields the CMS form has no slot for: they are sent inside the phone and message text.
+  const [extra, setExtra] = useState({ service: "", phoneCountry: UAE, whatsapp: "", whatsappCountry: UAE });
   const [errors, setErrors] = useState<InquiryErrors>({});
   const [status, setStatus] = useState<Status>("idle");
   const [feedback, setFeedback] = useState("");
@@ -136,8 +189,17 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
     setFeedback("");
     try {
       // Real POST to the CMS form; success is only shown when the server accepts it.
-      const data = await submitInquiry(values);
+      const details = [
+        extra.service && `Service: ${extra.service}`,
+        extra.whatsapp.trim() && `WhatsApp: ${codeOf(extra.whatsappCountry)} ${extra.whatsapp.trim()}`,
+      ].filter(Boolean);
+      const data = await submitInquiry({
+        ...values,
+        phone: values.phone.trim() ? `${codeOf(extra.phoneCountry)} ${values.phone.trim()}` : "",
+        message: details.length ? `${details.join("\n")}\n\n${values.message}` : values.message,
+      });
       setValues(emptyInquiry);
+      setExtra({ service: "", phoneCountry: UAE, whatsapp: "", whatsappCountry: UAE });
       setErrors({});
       setAttempted(false);
       resetCaptcha();
@@ -166,55 +228,120 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
     <form ref={formRef} onSubmit={onSubmit} noValidate aria-busy={submitting} className={`relative ${className}`}>
       {title && <p className={`mb-5 ${s.title}`}>{title}</p>}
 
-      <fieldset disabled={submitting} className={`min-w-0 ${variant === "default" ? "space-y-4" : "grid gap-3 sm:grid-cols-2"}`}>
-        {fields.map((f) => (
-          <div key={f.name} className={variant !== "default" && f.name === "phone" ? "sm:col-span-2" : undefined}>
-            <div className={withIcons ? "flex gap-3" : undefined}>
-              {withIcons && (
-                <span className="grid size-[52px] shrink-0 place-items-center rounded-lg border border-line bg-white" aria-hidden="true">
-                  <Image src={`/images/icons/pages/${f.icon}.webp`} alt="" width={26} height={26} className="size-[26px] object-contain" />
-                </span>
-              )}
-              <label className="sr-only" htmlFor={fid(f.name)}>
-                {f.label}
-                {f.required ? "" : " (optional)"}
-              </label>
-              <input
-                id={fid(f.name)}
-                name={f.name}
-                type={f.type}
-                inputMode={f.type === "tel" ? "tel" : undefined}
-                placeholder={f.label}
-                autoComplete={f.autoComplete}
-                required={f.required}
-                maxLength={f.name === "name" ? 200 : 254}
-                value={values[f.name]}
-                onChange={(e) => update(f.name, e.target.value)}
-                aria-invalid={!!visibleErrors[f.name]}
-                aria-describedby={describe(f.name)}
-                className={s.input}
-              />
-            </div>
-            {errorText(f.name, withIcons ? "ml-16" : "")}
-          </div>
-        ))}
+      <fieldset disabled={submitting} className="grid min-w-0 gap-3 sm:grid-cols-2">
+        <div>
+          <label className="sr-only" htmlFor={fid("name")}>
+            Enter Your Name
+          </label>
+          <input
+            id={fid("name")}
+            name="name"
+            type="text"
+            placeholder="Enter Your Name *"
+            autoComplete="name"
+            required
+            maxLength={200}
+            value={values.name}
+            onChange={(e) => update("name", e.target.value)}
+            aria-invalid={!!visibleErrors.name}
+            aria-describedby={describe("name")}
+            className={s.input}
+          />
+          {errorText("name")}
+        </div>
 
-        <div className={variant === "default" ? undefined : "sm:col-span-2"}>
-          {withIcons ? (
-            <div className={s.textareaWrap}>
-              <span className="grid w-[52px] shrink-0 place-items-center" aria-hidden="true">
-                <Image src="/images/icons/pages/chat.webp" alt="" width={26} height={26} className="size-[26px] object-contain" />
-              </span>
-              <MessageBox fid={fid} value={values.message} onChange={(v) => update("message", v)} invalid={!!visibleErrors.message} describedBy={describe("message")} className={s.textarea} />
-            </div>
-          ) : (
-            <MessageBox fid={fid} value={values.message} onChange={(v) => update("message", v)} invalid={!!visibleErrors.message} describedBy={describe("message")} className={s.textarea} />
-          )}
+        <div>
+          <label className="sr-only" htmlFor={fid("email")}>
+            Enter Your Email Address
+          </label>
+          <input
+            id={fid("email")}
+            name="email"
+            type="email"
+            placeholder="Enter Your Email Address *"
+            autoComplete="email"
+            required
+            maxLength={254}
+            value={values.email}
+            onChange={(e) => update("email", e.target.value)}
+            aria-invalid={!!visibleErrors.email}
+            aria-describedby={describe("email")}
+            className={s.input}
+          />
+          {errorText("email")}
+        </div>
+
+        <div>
+          <label className="sr-only" htmlFor={fid("service")}>
+            Choose Service (optional)
+          </label>
+          <select
+            id={fid("service")}
+            name="service"
+            value={extra.service}
+            onChange={(e) => setExtra((x) => ({ ...x, service: e.target.value }))}
+            className={`${s.input} appearance-none bg-[length:12px] bg-[right_16px_center] bg-no-repeat pr-10 ${extra.service ? "" : variant === "dark" ? "text-white/60" : "text-muted/80"}`}
+            style={{
+              backgroundImage:
+                "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='%235b6873' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1 1.5 5 5 5-5'/%3E%3C/svg%3E\")",
+            }}
+          >
+            <option value="">Choose Service</option>
+            {SERVICES.map((sv) => (
+              <option key={sv} value={sv} className="text-ink">
+                {sv}
+              </option>
+            ))}
+          </select>
+        </div>
+
+        <div>
+          <PhoneRow
+            id={fid("phone")}
+            label="Phone Number (optional)"
+            name="phone"
+            autoComplete="tel-national"
+            country={extra.phoneCountry}
+            onCountry={(c) => setExtra((x) => ({ ...x, phoneCountry: c }))}
+            value={values.phone}
+            onChange={(v) => update("phone", v)}
+            invalid={!!visibleErrors.phone}
+            describedBy={describe("phone")}
+            inputCls={s.input}
+          />
+          {errorText("phone")}
+        </div>
+
+        <div className="sm:col-span-2">
+          <label htmlFor={fid("whatsapp")} className={`mb-1.5 block text-[13.5px] font-semibold ${variant === "dark" ? "text-white/85" : "text-ink-2"}`}>
+            WhatsApp Number (Optional for UAE)
+          </label>
+          <PhoneRow
+            id={fid("whatsapp")}
+            name="whatsapp"
+            autoComplete="off"
+            country={extra.whatsappCountry}
+            onCountry={(c) => setExtra((x) => ({ ...x, whatsappCountry: c }))}
+            value={extra.whatsapp}
+            onChange={(v) => setExtra((x) => ({ ...x, whatsapp: v.replace(/[^\d\s()-]/g, "").slice(0, 20) }))}
+            inputCls={s.input}
+          />
+        </div>
+
+        <div className="sm:col-span-2">
+          <MessageBox
+            fid={fid}
+            value={values.message}
+            onChange={(v) => update("message", v)}
+            invalid={!!visibleErrors.message}
+            describedBy={describe("message")}
+            className={variant === "default" ? styles.compact.textarea : s.textarea}
+          />
           {errorText("message")}
         </div>
 
         {captchaOn && (
-          <div className={variant === "default" ? undefined : "sm:col-span-2"}>
+          <div className="sm:col-span-2">
             {/* Google renders the "I'm not a robot" checkbox into this box (304×78). */}
             <div ref={captchaRef} className="min-h-[78px]" />
             {errorText("captcha")}
@@ -276,13 +403,13 @@ function MessageBox({
   return (
     <>
       <label className="sr-only" htmlFor={fid("message")}>
-        Message
+        Your Query / Feedback
       </label>
       <textarea
         id={fid("message")}
         name="message"
         rows={4}
-        placeholder="Message"
+        placeholder="Your Query / Feedback *"
         required
         maxLength={5000}
         value={value}
@@ -292,5 +419,80 @@ function MessageBox({
         className={className}
       />
     </>
+  );
+}
+
+/** A phone input with a country dialling-code picker in front (flag and code, UAE by default). */
+function PhoneRow({
+  id,
+  label,
+  name,
+  autoComplete,
+  country,
+  onCountry,
+  value,
+  onChange,
+  invalid = false,
+  describedBy,
+  inputCls,
+}: {
+  id: string;
+  /** Screen-reader label; omit when a visible label points at `id`. */
+  label?: string;
+  name: string;
+  autoComplete: string;
+  country: string;
+  onCountry: (country: string) => void;
+  value: string;
+  onChange: (value: string) => void;
+  invalid?: boolean;
+  describedBy?: string;
+  inputCls: string;
+}) {
+  const current = DIAL_CODES.find((d) => d[1] === country) ?? DIAL_CODES[0];
+  return (
+    <div className="flex">
+      {label && (
+        <label className="sr-only" htmlFor={id}>
+          {label}
+        </label>
+      )}
+      <span className={`relative flex shrink-0 items-center gap-1.5 !w-auto !rounded-r-none !border-r-0 !px-3 ${inputCls}`}>
+        <span aria-hidden="true" className="text-[18px] leading-none">
+          {current[0]}
+        </span>
+        <span aria-hidden="true" className="text-[15px]">
+          {current[2]}
+        </span>
+        <svg viewBox="0 0 12 8" className="size-2.5 opacity-60" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="m1 1.5 5 5 5-5" />
+        </svg>
+        <select
+          aria-label="Country code"
+          value={country}
+          onChange={(e) => onCountry(e.target.value)}
+          className="absolute inset-0 cursor-pointer opacity-0"
+        >
+          {DIAL_CODES.map(([flag, c, code]) => (
+            <option key={c} value={c} className="text-ink">
+              {flag} {c} ({code})
+            </option>
+          ))}
+        </select>
+      </span>
+      <input
+        id={id}
+        name={name}
+        type="tel"
+        inputMode="tel"
+        autoComplete={autoComplete}
+        maxLength={20}
+        value={value}
+        onChange={(e) => onChange(e.target.value)}
+        aria-invalid={invalid}
+        aria-describedby={describedBy}
+        className={`${inputCls} min-w-0 !rounded-l-none`}
+      />
+    </div>
   );
 }

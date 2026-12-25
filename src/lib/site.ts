@@ -7,10 +7,14 @@ export const SITE_NAME = "Professional Neon";
  */
 export const contact = {
   address: "Emirates Industrial City - Alsajaa Industrial - Sharjah - United Arab Emirates",
-  mapsUrl: "https://goo.gl/maps/YqdsSfPdi5ri2NWe9",
+  /** Google Maps link for the office pin, as used on the main site (professionalneon.ae). */
+  mapsUrl: "https://www.google.com/maps?ll=25.34488,55.619277&z=10&t=m&hl=en-GB&gl=US&mapclient=embed&cid=7123751669701349842",
+  /** Office pin, for embedded maps. */
+  geo: { lat: 25.34488, lng: 55.619277 },
   phones: {
     landline: { display: "+971 6 544 2282", spaced: "+971 6 544 2282", consult: "+971 6 544 2282", href: "tel:+97165442282" },
     mobile: { display: "+971 50 679 0264", spaced: "+971 50 679 0264", href: "tel:+971506790264" },
+    mobile2: { display: "+971 54 474 6604", spaced: "+971 54 474 6604", href: "tel:+971544746604" },
   },
   email: "info@professionalneon.com",
   whatsapp: "https://wa.me/+971506790264",
@@ -75,7 +79,6 @@ export const mainNav: NavItem[] = [
       { label: "Video", href: "/portfolios/video/", image: "/images/pages/video-poster.webp", links: [] },
     ],
   },
-  { label: "Products", href: "/products/" },
   { label: "Our Clients", href: "/our-clients/" },
   {
     label: "Download",
@@ -101,7 +104,6 @@ export const serviceLinks = [
 export const footerLinks: NavLink[] = [
   { label: "About Us", href: "/about-us/" },
   { label: "Portfolios", href: "/portfolios/" },
-  { label: "Products", href: "/products/" },
   { label: "Our Clients", href: "/our-clients/" },
   { label: "Contact Us", href: "/contact-us/" },
 ];

@@ -81,9 +81,9 @@ export type HeroTheme = {
 };
 
 /** Full-colour client logos only (the grey venue files stay unused until colour artwork arrives). */
-const EVENT_CLIENTS: ClientLogo[] = ["dwtc", "jumeirah", "doubletree", "adnoc", "emaar-mark"];
+const EVENT_CLIENTS: ClientLogo[] = ["jumeirah", "doubletree", "adnoc", "emaar-mark"];
 const BRAND_CLIENTS: ClientLogo[] = ["damac", "emaar-mark", "adnoc", "azizi", "jumeirah"];
-const DEVELOPERS: ClientLogo[] = ["damac", "emaar-mark", "nakheel", "majid-al-futtaim", "sobha", "azizi", "deyaar"];
+const DEVELOPERS: ClientLogo[] = ["nakheel", "majid-al-futtaim", "sobha", "azizi", "deyaar"];
 
 const exhibition: HeroTheme = {
   badge: { text: "Designed to make your brand stand out", icon: "star" },
@@ -109,7 +109,7 @@ const exhibition: HeroTheme = {
   clients: {
     caption: "Trusted contractor at major UAE venues & brands",
     style: "logos",
-    logos: ["dwtc", "adnoc", "emaar-mark", "jumeirah"],
+    logos: ["adnoc", "emaar-mark", "jumeirah"],
   },
 };
 
@@ -142,7 +142,7 @@ const signage: HeroTheme = {
   clients: {
     caption: "Trusted by leading brands & developers across the UAE",
     style: "logos",
-    logos: ["damac", "emaar-mark", "nakheel", "majid-al-futtaim", "sobha", "dwtc"],
+    logos: ["damac", "emaar-mark", "nakheel", "majid-al-futtaim", "sobha"],
   },
 };
 

@@ -22,7 +22,7 @@ export default function AboutPage() {
         data={pageGraph({ path: page.path, title: page.title, description: page.description, type: "AboutPage" })}
       />
       <BreadcrumbSchema path={page.path} />
-      <PageBanner image="/images/pages/about-banner.webp" title="About Us" titleAs="p" crumbs={crumbs} />
+      <PageBanner image="/images/pages/about-banner-stand.webp" title="About Us" titleAs="p" crumbs={crumbs} overlay />
 
       {/* About the company + downloads */}
       <section className="container-site grid items-center gap-12 py-16 md:py-24 lg:grid-cols-[1fr_700px] lg:gap-16">
@@ -79,7 +79,7 @@ export default function AboutPage() {
         ))}
       </section>
 
-      <StatsBand icons={page.statIcons} />
+      <StatsBand icons={page.statIcons} values={["10k", "1000", "10k", "10"]} />
 
       {/* Strengths */}
       <section className="container-site py-16 md:py-24">
