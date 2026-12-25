@@ -52,14 +52,13 @@ export default function ContactPage() {
             sizes="100vw"
             className="-z-10 object-cover object-[70%_top]"
           />
-          <div aria-hidden="true" className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,rgba(5,8,11,0.7)_0%,rgba(5,8,11,0)_60%)]" />
           <div className="container-site flex min-h-[300px] flex-col justify-center pb-28 pt-12 md:min-h-[clamp(380px,28vw,540px)] md:pb-36">
             <span className="block h-[3px] w-10 bg-brand md:w-[56px]" aria-hidden="true" />
-            <h1 className="mt-2 font-heading text-[34px] font-bold leading-[1.1] tracking-[-0.01em] md:text-[52px]">Contact Us</h1>
-            <nav aria-label="Breadcrumb" className="mt-3 font-heading text-[15px] font-bold md:text-[18px]">
+            <h1 className="mt-2 font-heading text-[34px] font-bold leading-[1.1] tracking-[-0.01em] [text-shadow:0_2px_14px_rgba(0,0,0,0.8),0_1px_3px_rgba(0,0,0,0.7)] md:text-[52px]">Contact Us</h1>
+            <nav aria-label="Breadcrumb" className="mt-3 font-heading text-[15px] font-bold [text-shadow:0_1px_3px_rgba(0,0,0,0.95),0_0_12px_rgba(0,0,0,0.9)] md:text-[18px]">
               <ol className="flex items-center gap-2">
                 <li>
-                  <Link href="/" className="text-white/75 hover:text-brand">
+                  <Link href="/" className="text-white hover:text-brand">
                     Home
                   </Link>
                 </li>
