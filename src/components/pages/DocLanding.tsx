@@ -30,7 +30,7 @@ function Arrow() {
   );
 }
 
-const serviceCols: Record<number, string> = { 5: "lg:grid-cols-5", 6: "lg:grid-cols-3" };
+const serviceCols: Record<number, string> = { 5: "lg:grid-cols-5", 6: "lg:grid-cols-3", 10: "lg:grid-cols-5" };
 
 /**
  * A service page that follows its client document from the banner down: about block, service
@@ -45,10 +45,11 @@ export function DocLanding({
   serviceName,
   faqHeading = "",
   portraitIntro = false,
+  hideFaqs = false,
 }: {
   page: LandingPage;
   /** Service cards: the document's service names, each with its photo. */
-  services: { title: string; image: string }[];
+  services: { title: string; image: string; note?: string }[];
   /** Centred heading block above the service cards. */
   servicesHeading?: { label: string; title: string; text: string };
   /** Balance the article's service cards so a short card is not stretched beside a much longer one. */
@@ -59,9 +60,11 @@ export function DocLanding({
   faqHeading?: string;
   /** The about photo is a portrait (taller than wide). */
   portraitIntro?: boolean;
+  /** Leave the page's stored FAQs off the page (they are not in its document). */
+  hideFaqs?: boolean;
 }) {
   const intro = page.intro!;
-  const faqs = page.faqs ?? [];
+  const faqs = hideFaqs ? [] : (page.faqs ?? []);
   return (
     <>
       <JsonLd
@@ -159,12 +162,24 @@ export function DocLanding({
                 <span className="relative block aspect-[16/10] overflow-hidden max-lg:[li:last-child:nth-child(odd)_&]:aspect-[16/6]">
                   <Image src={s.image} alt="" fill sizes="(min-width: 1024px) 285px, 46vw" quality={75} className="object-cover" />
                 </span>
-                <p className="flex items-start gap-2 px-3.5 py-3.5 font-heading text-[14px] font-bold leading-snug text-ink-2 md:gap-2.5 md:px-5 md:py-4 md:text-[16px]">
-                  <svg viewBox="0 0 16 16" className="mt-[3px] size-3.5 shrink-0 text-brand-dark md:size-4" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-                    <path d="M2.8 8.4 6.3 12l7-7.6" />
-                  </svg>
-                  {s.title}
-                </p>
+                {s.note ? (
+                  <div className="px-3.5 py-3.5 md:px-4 md:py-4">
+                    <p className="font-heading text-[14px] font-bold leading-snug text-ink-2 md:text-[16px]">{s.title}</p>
+                    <p className="mt-1.5 flex items-start gap-1.5 text-[12px] leading-snug text-muted md:text-[13.5px]">
+                      <svg viewBox="0 0 16 16" className="mt-0.5 size-3 shrink-0 text-brand-dark" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                        <path d="M2.8 8.4 6.3 12l7-7.6" />
+                      </svg>
+                      {s.note}
+                    </p>
+                  </div>
+                ) : (
+                  <p className="flex items-start gap-2 px-3.5 py-3.5 font-heading text-[14px] font-bold leading-snug text-ink-2 md:gap-2.5 md:px-5 md:py-4 md:text-[16px]">
+                    <svg viewBox="0 0 16 16" className="mt-[3px] size-3.5 shrink-0 text-brand-dark md:size-4" fill="none" stroke="currentColor" strokeWidth="2.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M2.8 8.4 6.3 12l7-7.6" />
+                    </svg>
+                    {s.title}
+                  </p>
+                )}
               </li>
             ))}
           </ul>

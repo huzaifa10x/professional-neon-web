@@ -815,7 +815,7 @@ export const landingPages: LandingPage[] = [
     "introHeading": "Your Trusted Fence Supplier In UAE",
     "intro": {
       "text": "Custom PVC site fencing, construction fence, chain link fence, branding for fence, hoarding and complete solutions across the UAE.",
-      "image": { "src": "/images/pages/card-pvc-fence.webp", "alt": "Branded site fencing installed along a road by Professional Neon" },
+      "image": { "src": "/images/pages/fence/about.webp", "alt": "Branded Professional Neon site fencing being installed along a road" },
       "second": { "label": "View Portfolio", "href": "/portfolio/pvc-fence/" },
       "facts": [
         { "icon": "award", "title": "Since 2006", "note": "Company experience" },
@@ -831,48 +831,52 @@ export const landingPages: LandingPage[] = [
     "solutionTiles": [{ "title": "PVC Echo Panel Fencing", "note": "Reusable noise-dampening PVC modular panels" }, { "title": "Temporary Site Fencing", "note": "Fast-deployment perimeter security mesh" }, { "title": "Construction Fence", "note": "Heavy-duty boundary security & framing" }, { "title": "Corrugated GI Fence", "note": "Weather-resistant galvanized sheet fencing" }, { "title": "Chain Link Fence", "note": "High-security galvanized & PVC-coated wire" }, { "title": "Fence Contractor", "note": "Certified installation & turnkey management" }, { "title": "Construction Hoarding", "note": "Branded hoarding walls & site enclosures" }, { "title": "PVC Fencing Installation", "note": "Expert assembly & site preparation" }, { "title": "Temporary Site Fencing Supply UAE", "note": "Rapid delivery & rental supply across UAE" }, { "title": "Fence Branding & Banner Printing", "note": "Large-format banner & fence wraps" }],
     "gallery": [
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-2-rushuo4zpn1d3w3mmv11obm8wnfn2jqlibg06lhfa8.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 1"
+        "src": "/images/projects/fence-work/01.webp",
+        "alt": "Fencing project by Professional Neon, photo 1"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-3-rushun75it02sa4zscmf3tusb9k9uumv66sipbitgg.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 2"
+        "src": "/images/projects/fence-work/02.webp",
+        "alt": "Fencing project by Professional Neon, photo 2"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-1-rushup2twh2nfi29hdfo8tdpi1b0a8ubug3hnvg140.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 3"
+        "src": "/images/projects/fence-work/03.webp",
+        "alt": "Fencing project by Professional Neon, photo 3"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-7-rushukdmyaw7tg938tejeckej3y67rbo5su29hmzz4.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 4"
+        "src": "/images/projects/fence-work/04.webp",
+        "alt": "Fencing project by Professional Neon, photo 4"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-6-rcgva2gud7f0i228k8wqxyebsje55bvx7zoquhjjxc.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 5"
+        "src": "/images/projects/fence-work/05.webp",
+        "alt": "Fencing project by Professional Neon, photo 5"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-8-rushujfsrguxhuageazwtusxxq2t027xto6ks7oe5c.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 6"
+        "src": "/images/projects/fence-work/06.webp",
+        "alt": "Fencing project by Professional Neon, photo 6"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-9-rushuihykmtn68btjsla9d1hcc7fsd47hjj3axpsbk.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 7"
+        "src": "/images/projects/fence-work/07.webp",
+        "alt": "Fencing project by Professional Neon, photo 7"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-10-rushuhk4dsscumd6pa6nova0qyc2ko0h5evltnr6hs.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 8"
+        "src": "/images/projects/fence-work/08.webp",
+        "alt": "Fencing project by Professional Neon, photo 8"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-11-rushugma6yr2j0ejurs14dik5kgpcywqta84cdsko0.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 9"
+        "src": "/images/projects/fence-work/09.webp",
+        "alt": "Fencing project by Professional Neon, photo 9"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-5-rushulbh54xi527q3bt5yubv4htjfgfehxhjqrllsw.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 10"
+        "src": "/images/projects/fence-work/10.webp",
+        "alt": "Fencing project by Professional Neon, photo 10"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-4-rushum9bbyysgo6cxu7sjc3bpvown5j4u25181k7mo.jpeg",
-        "alt": "PVC fence installed by Professional Neon, photo 11"
+        "src": "/images/projects/fence-work/11.webp",
+        "alt": "Fencing project by Professional Neon, photo 11"
+      },
+      {
+        "src": "/images/projects/fence-work/12.webp",
+        "alt": "Fencing project by Professional Neon, photo 12"
       }
     ],
     "article": [
@@ -1509,6 +1513,16 @@ export const landingPages: LandingPage[] = [
       "cta": "h2"
     },
     "introHeading": "Your Trusted Signage Manufacturing & Installation Partner in UAE",
+    "intro": {
+      "text": "Custom 3D illuminated letters, neon signs, building facade branding, pylon structures, and wayfinding solutions across the UAE.",
+      "image": { "src": "/images/pages/signage/about.webp", "alt": "Illuminated Professional Neon sign being installed on a building facade", "caption": "Signage Manufacturing & installation Project" },
+      "second": { "label": "View Portfolio", "href": "/portfolios/" },
+      "facts": [
+        { "icon": "award", "title": "Since 2006", "note": "Company experience" },
+        { "icon": "factory", "title": "In-House Fabrication", "note": "Custom design & production" },
+        { "icon": "pin", "title": "Across UAE", "note": "Delivery & installation" }
+      ]
+    },
 
     "solutions": {
       "eyebrow": "Signage",
@@ -1516,7 +1530,80 @@ export const landingPages: LandingPage[] = [
     },
     "solutionTileIcon": "sign",
     "solutionTiles": [{ "title": "3D Illuminated Signage", "note": "Precision 3D letters & halo-lit logos" }, { "title": "Facade & Rooftop Signage", "note": "High-rise rooftop & architectural signs" }, { "title": "Pylons & Wayfinding", "note": "External directional & pylon totems" }, { "title": "Indoor & Safety Signage", "note": "Office directories & HSE compliant signs" }, { "title": "Building Facade Signage", "note": "Full-scale exterior facade branding" }, { "title": "ACP Cladding", "note": "Architectural composite panel facade wraps" }, { "title": "Lightboxes & Flex Face", "note": "Evenly backlit signage & lightboxes" }, { "title": "Totem Signs", "note": "Freestanding totem & monument signs" }, { "title": "Neon & LED Signs", "note": "Custom glass neon, flexible LED signs & LED digital displays" }, { "title": "Parking & Traffic Signage", "note": "Parking lot guides, poles & traffic signage" }],
-    "gallery": [],
+    "gallery": [
+      {
+        "src": "/images/projects/signage-work/01.webp",
+        "alt": "Signage project by Professional Neon, photo 1"
+      },
+      {
+        "src": "/images/projects/signage-work/02.webp",
+        "alt": "Signage project by Professional Neon, photo 2"
+      },
+      {
+        "src": "/images/projects/signage-work/03.webp",
+        "alt": "Signage project by Professional Neon, photo 3"
+      },
+      {
+        "src": "/images/projects/signage-work/04.webp",
+        "alt": "Signage project by Professional Neon, photo 4"
+      },
+      {
+        "src": "/images/projects/signage-work/05.webp",
+        "alt": "Signage project by Professional Neon, photo 5"
+      },
+      {
+        "src": "/images/projects/signage-work/06.webp",
+        "alt": "Signage project by Professional Neon, photo 6"
+      },
+      {
+        "src": "/images/projects/signage-work/07.webp",
+        "alt": "Signage project by Professional Neon, photo 7"
+      },
+      {
+        "src": "/images/projects/signage-work/08.webp",
+        "alt": "Signage project by Professional Neon, photo 8"
+      },
+      {
+        "src": "/images/projects/signage-work/09.webp",
+        "alt": "Signage project by Professional Neon, photo 9"
+      },
+      {
+        "src": "/images/projects/signage-work/10.webp",
+        "alt": "Signage project by Professional Neon, photo 10"
+      },
+      {
+        "src": "/images/projects/signage-work/11.webp",
+        "alt": "Signage project by Professional Neon, photo 11"
+      },
+      {
+        "src": "/images/projects/signage-work/12.webp",
+        "alt": "Signage project by Professional Neon, photo 12"
+      },
+      {
+        "src": "/images/projects/signage-work/13.webp",
+        "alt": "Signage project by Professional Neon, photo 13"
+      },
+      {
+        "src": "/images/projects/signage-work/14.webp",
+        "alt": "Signage project by Professional Neon, photo 14"
+      },
+      {
+        "src": "/images/projects/signage-work/15.webp",
+        "alt": "Signage project by Professional Neon, photo 15"
+      },
+      {
+        "src": "/images/projects/signage-work/16.webp",
+        "alt": "Signage project by Professional Neon, photo 16"
+      },
+      {
+        "src": "/images/projects/signage-work/17.webp",
+        "alt": "Signage project by Professional Neon, photo 17"
+      },
+      {
+        "src": "/images/projects/signage-work/18.webp",
+        "alt": "Signage project by Professional Neon, photo 18"
+      }
+    ],
     "articleLayout": "sections",
     "article": [
       {
@@ -2435,8 +2522,8 @@ export const landingPages: LandingPage[] = [
     "intro": {
       "text": "Custom construction site hoardings, branded perimeter hoardings, mall & retail fit-out hoardings, building wraps, and complete solutions across the UAE.",
       "image": {
-        "src": "/images/pages/hoarding-install.webp",
-        "alt": "Large site hoarding being installed with mobile cranes in the UAE"
+        "src": "/images/pages/hoarding/about.webp",
+        "alt": "Large branded Professional Neon hoarding on a steel frame at a development site"
       },
       "second": {
         "label": "View Portfolio",
@@ -2518,52 +2605,52 @@ export const landingPages: LandingPage[] = [
     ],
     "gallery": [
       {
-        "src": "/wp-content/uploads/elementor/thumbs/1FH-rusi7kh9hsp0f9d5bfqqw2fyczuyp0xzy5pv9acxwg.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 1"
+        "src": "/images/projects/hoarding-work/01.webp",
+        "alt": "Hoarding project by Professional Neon, photo 1"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/2FH-rusi7kh9hsp0f9d5bfqqw2fyczuyp0xzy5pv9acxwg.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 2"
+        "src": "/images/projects/hoarding-work/02.webp",
+        "alt": "Hoarding project by Professional Neon, photo 2"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/3FH-rusi7jjfaynq3neigxc4bkohrlzlhbu9m12ds0ec2o.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 3"
+        "src": "/images/projects/hoarding-work/03.webp",
+        "alt": "Hoarding project by Professional Neon, photo 3"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/4FH-rusi7jjfaynq3neigxc4bkohrlzlhbu9m12ds0ec2o.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 4"
+        "src": "/images/projects/hoarding-work/04.webp",
+        "alt": "Hoarding project by Professional Neon, photo 4"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/5FH-rusi7ill44mfs1fvmexhr2x168489mqj9wewaqfq8w.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 5"
+        "src": "/images/projects/hoarding-work/05.webp",
+        "alt": "Hoarding project by Professional Neon, photo 5"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/6FH-rusi7hnqxal5gfh8rwiv6l5kku8v1xmsxrretgh4f4.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 6"
+        "src": "/images/projects/hoarding-work/06.webp",
+        "alt": "Hoarding project by Professional Neon, photo 6"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/7FH-rusi7hnqxal5gfh8rwiv6l5kku8v1xmsxrretgh4f4.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 7"
+        "src": "/images/projects/hoarding-work/07.webp",
+        "alt": "Hoarding project by Professional Neon, photo 7"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/8FH-rusi7gpwqgjv4tilxe48m3e3zgdhu8j2ln3xc6iilc.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 8"
+        "src": "/images/projects/hoarding-work/08.webp",
+        "alt": "Hoarding project by Professional Neon, photo 8"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/9FH-rusi7gpwqgjv4tilxe48m3e3zgdhu8j2ln3xc6iilc.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 9"
+        "src": "/images/projects/hoarding-work/09.webp",
+        "alt": "Hoarding project by Professional Neon, photo 9"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/10FH-rusi7gpwqgjv4tilxe48m3e3zgdhu8j2ln3xc6iilc.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 10"
+        "src": "/images/projects/hoarding-work/10.webp",
+        "alt": "Hoarding project by Professional Neon, photo 10"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/11FH-rusi7fs2jmikt7jz2vpm1lmne2i4mjfc9igfuwjwrk.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 11"
+        "src": "/images/projects/hoarding-work/11.webp",
+        "alt": "Hoarding project by Professional Neon, photo 11"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/12FH-rusi7eu8cshahllc8dazh3v6somreublxdsydmlaxs.jpg",
-        "alt": "Site hoarding project by Professional Neon, photo 12"
+        "src": "/images/projects/hoarding-work/12.webp",
+        "alt": "Hoarding project by Professional Neon, photo 12"
       }
     ],
     "article": [

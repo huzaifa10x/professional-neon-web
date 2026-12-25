@@ -55,9 +55,9 @@ const bar = "before:mb-5 before:block before:h-1 before:w-14 before:bg-brand bef
 const body = "text-[15px] leading-[1.75] md:text-[16px]";
 const split = "container-site grid items-start gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:gap-16";
 
-function Ticks({ items, dark = false }: { items: string[]; dark?: boolean }) {
+function Ticks({ items, dark = false, wide = false }: { items: string[]; dark?: boolean; wide?: boolean }) {
   return (
-    <ul>
+    <ul className={wide && items.length > 8 ? "sm:columns-2 sm:gap-x-8 [&>li]:break-inside-avoid" : undefined}>
       {items.map((t) => (
         <li key={t} className={`relative border-b py-3 pl-9 ${body} ${dark ? "border-white/12 text-white/85 [&_strong]:text-white" : "border-line text-muted"}`}>
           <span aria-hidden="true" className="absolute left-0 top-[15px] grid size-5 place-items-center rounded-full bg-brand text-ink">
@@ -73,12 +73,12 @@ function Ticks({ items, dark = false }: { items: string[]; dark?: boolean }) {
 }
 
 /** Paragraphs, with all-bold ones as a note (light) or a small label (dark cards). */
-function Copy({ blocks, dark = false }: { blocks: Block[]; dark?: boolean }) {
+function Copy({ blocks, dark = false, wide = false }: { blocks: Block[]; dark?: boolean; wide?: boolean }) {
   return (
     <div className={`space-y-4 ${body} ${dark ? "text-white/75" : "text-muted"}`}>
       {blocks.map((b, i) =>
         b.type === "ul" ? (
-          <Ticks key={i} items={b.items} dark={dark} />
+          <Ticks key={i} items={b.items} dark={dark} wide={wide} />
         ) : isBold(b.text) ? (
           dark ? (
             <p key={i} className="!mt-6 font-heading text-[13px] font-bold uppercase tracking-[0.08em] text-brand">
@@ -185,7 +185,7 @@ export function ArticleSections({
                             )}
                           </div>
                           <div className="mt-4 md:mt-0">
-                            <Copy blocks={cut > 0 ? g.blocks.slice(cut) : g.blocks} dark />
+                            <Copy blocks={cut > 0 ? g.blocks.slice(cut) : g.blocks} dark wide />
                           </div>
                         </>
                       ) : (
