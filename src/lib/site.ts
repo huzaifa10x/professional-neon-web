@@ -70,7 +70,7 @@ export const mainNav: NavItem[] = [
           { label: "Event Production", href: "/event-production-dubai/", image: "/images/pages/event-production-stage.webp" },
         ],
       },
-      { label: "Fencing Hoardings", href: "/portfolio/fencing-hoardings/", image: "/images/pages/card-hoarding.webp", links: [{ label: "PVC Fence", href: "/portfolio/pvc-fence/", image: "/images/pages/card-pvc-fence.webp" }, { label: "Hoarding", href: "/hoarding-dubai/", image: "/images/pages/hoarding-install.webp" }] },
+      { label: "Fencing Hoardings", href: "/portfolio/fencing-hoardings/", image: "/images/pages/card-hoarding.webp", links: [{ label: "PVC Fence", href: "/pvc-fencing-dubai/", image: "/images/pages/card-pvc-fence.webp" }, { label: "Hoarding", href: "/hoarding-dubai/", image: "/images/pages/hoarding-install.webp" }] },
       { label: "Audio Visuals", href: "/portfolio/audio-visual/", image: "/images/pages/card-audio-visual.webp", links: [] },
       { label: "Video", href: "/portfolios/video/", image: "/images/pages/video-poster.webp", links: [] },
     ],
