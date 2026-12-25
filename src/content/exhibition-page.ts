@@ -11,3 +11,10 @@ export const exhibitionServices = [
   { title: "Full-Service Production", image: `${dir}/10971.jpg` },
   { title: "Trusted by Clients", image: `${dir}/06erwe6.jpg` },
 ];
+
+/** Heading block above the service cards, in the client's exact wording. */
+export const exhibitionServicesHeading = {
+  label: "PROFESSIONAL NEON • EXHIBITION STANDS",
+  title: "Custom Exhibition Stand Design & Build Solutions Across UAE",
+  text: "Creative design, custom fabrication, and turnkey exhibition stand solutions that make your brand stand out.",
+};

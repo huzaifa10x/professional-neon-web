@@ -156,48 +156,120 @@ export const landingPages: LandingPage[] = [
     },
     "gallery": [
       {
-        "src": "/images/projects/exhibition-stand/0117.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 1"
+        "src": "/images/projects/booths/kabi-2026.webp",
+        "alt": "Kabi exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/047.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 2"
+        "src": "/images/projects/booths/pure-booth-2026.webp",
+        "alt": "Pure Booth exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/02.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 3"
+        "src": "/images/projects/booths/gilead-2026.webp",
+        "alt": "Gilead exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/08rw2.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 4"
+        "src": "/images/projects/booths/royal-booth.webp",
+        "alt": "Royal Booth exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/0312.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 5"
+        "src": "/images/projects/booths/astrazeneca-2026.webp",
+        "alt": "Astrazeneca exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/05.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 6"
+        "src": "/images/projects/booths/hta-2026.webp",
+        "alt": "HTA exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/01.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 7"
+        "src": "/images/projects/booths/bookfair-2025.webp",
+        "alt": "Bookfair exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/04.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 8"
+        "src": "/images/projects/booths/bookfair-gate-2026.webp",
+        "alt": "Bookfair Gate exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/06.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 9"
+        "src": "/images/projects/booths/golfood-expo-2026.webp",
+        "alt": "Golfood Expo exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/03.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 10"
+        "src": "/images/projects/booths/sma-2026.webp",
+        "alt": "SMA exhibition stand by Professional Neon"
       },
       {
-        "src": "/images/projects/exhibition-stand/07.jpg",
-        "alt": "Exhibition stand built by Professional Neon, photo 11"
+        "src": "/images/projects/booths/sma-2-2026.webp",
+        "alt": "SMA exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/sesco-2026.webp",
+        "alt": "SESCO exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/whx-2025.webp",
+        "alt": "WHX exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/msd-festival-2026.webp",
+        "alt": "MSD Festival exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/nokia-2025.webp",
+        "alt": "Nokia exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/biovico.webp",
+        "alt": "BIOVICO exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/ehs-2026.webp",
+        "alt": "EHS exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/golfood-manoufatory.webp",
+        "alt": "GOLFOOD MANOUFATORY exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/hive-furniture-2026.webp",
+        "alt": "Hive Furniture exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/golfood-2026.webp",
+        "alt": "Golfood exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/25-kiosk.webp",
+        "alt": "25 Kiosk exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/kabi-2025.webp",
+        "alt": "Kabi exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/msd-2-2026.webp",
+        "alt": "MSD exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/new-bridge-2026.webp",
+        "alt": "New Bridge exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/new-bridge-festival-2026.webp",
+        "alt": "New Bridge Festival exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/global-scoor-2026.webp",
+        "alt": "Global Scoor exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/red-2026.webp",
+        "alt": "RED exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/sha-2026.webp",
+        "alt": "SHA exhibition stand by Professional Neon"
+      },
+      {
+        "src": "/images/projects/booths/astrazeneca-2.webp",
+        "alt": "Astrazeneca exhibition stand by Professional Neon"
       }
     ],
     "article": [
