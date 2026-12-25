@@ -1986,7 +1986,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "From creative concepts to professional production and installation, we help bring your events to life."
+        "text": "**From creative concepts to professional production and installation, we help bring your events to life.**"
       },
       {
         "type": "h2",
@@ -2254,31 +2254,31 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "20+ Years of Industry Experience: Established in 2006, providing signage, advertising, branding and event production solutions."
+        "text": "**20+ Years of Industry Experience:** Established in 2006, providing signage, advertising, branding and event production solutions."
       },
       {
         "type": "li",
-        "text": "Complete Event Solutions: From event branding and backdrop printing to fabrication and installation."
+        "text": "**Complete Event Solutions:** From event branding and backdrop printing to fabrication and installation."
       },
       {
         "type": "li",
-        "text": "Customized Event Designs: Solutions tailored to your brand identity and event requirements."
+        "text": "**Customized Event Designs:** Solutions tailored to your brand identity and event requirements."
       },
       {
         "type": "li",
-        "text": "Professional Fabrication: Quality manufacturing, printing and finishing capabilities."
+        "text": "**Professional Fabrication:** Quality manufacturing, printing and finishing capabilities."
       },
       {
         "type": "li",
-        "text": "Experienced Project Support: Assistance with event production, installation and coordination."
+        "text": "**Experienced Project Support:** Assistance with event production, installation and coordination."
       },
       {
         "type": "li",
-        "text": "Competitive Pricing: Customized quotations based on project specifications."
+        "text": "**Competitive Pricing:** Customized quotations based on project specifications."
       },
       {
         "type": "li",
-        "text": "UAE-Wide Coverage: Serving Dubai, Sharjah, Abu Dhabi and other UAE locations."
+        "text": "**UAE-Wide Coverage:** Serving Dubai, Sharjah, Abu Dhabi and other UAE locations."
       },
       {
         "type": "h2",
@@ -2302,7 +2302,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Let's create an event experience that makes your brand stand out."
+        "text": "**Let's create an event experience that makes your brand stand out.**"
       }
     ],
     "faqs": [

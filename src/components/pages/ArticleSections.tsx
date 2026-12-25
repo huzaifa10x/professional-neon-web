@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { RichText } from "@/components/pages/RichText";
 import type { LandingPage } from "@/content/landing";
@@ -33,6 +34,16 @@ function toSections(article: LandingPage["article"]): Section[] {
   }
   return sections;
 }
+
+/** Card icons for groups whose titles carry no number of their own (numbers are never added by us). */
+const cardIcons = [
+  "M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6M9 11h.01M15 11h.01",
+  "M4 5h16v11H4zM8 20h8M12 16v4M8 9h8M8 12h5",
+  "M3 20h18M5 20V9h14v11M3 9l9-5 9 5M9 20v-6h6v6",
+  "M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z",
+  "M4 6h13v12H4zM17 10l4-2v8l-4-2M8 10h5",
+  "M14 7l3 3M5 19l9.5-9.5a2.5 2.5 0 1 0-3.5-3.5L3 15.5V19h2ZM14 19h7",
+];
 
 /** A paragraph the document set entirely in bold: shown as a label or a highlighted note. */
 const isBold = (t: string) => /^\*\*[^*]+\*\*$/.test(t);
@@ -93,8 +104,16 @@ function Copy({ blocks, dark = false }: { blocks: Block[]; dark?: boolean }) {
  * heading beside its copy, dark cards for the grouped services, ticked lists, and a closing quote card.
  * The wording is the page's article, unchanged.
  */
-export function ArticleSections({ article }: { article: LandingPage["article"] }) {
+export function ArticleSections({
+  article,
+  listImage,
+}: {
+  article: LandingPage["article"];
+  /** Photo shown under the heading of the last heading-and-list section. */
+  listImage?: { src: string; alt: string; width: number; height: number };
+}) {
   const sections = toSections(article);
+  const lastList = sections.findLastIndex((s) => hasList(s.lead) && !s.groups.some((g) => hasList(g.blocks)));
   return (
     <>
       {sections.map((s, i) => {
@@ -114,7 +133,13 @@ export function ArticleSections({ article }: { article: LandingPage["article"] }
                   return (
                     <article key={g.title} className="rounded-2xl border border-white/10 bg-navy p-6 md:p-9">
                       <span className="grid size-11 place-items-center rounded-[10px] bg-brand font-heading text-[17px] font-bold text-ink" aria-hidden="true">
-                        {String(m ? m[1] : n + 1).padStart(2, "0")}
+                        {m ? (
+                          m[1].padStart(2, "0")
+                        ) : (
+                          <svg viewBox="0 0 24 24" className="size-6" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+                            <path d={cardIcons[n % cardIcons.length]} />
+                          </svg>
+                        )}
                       </span>
                       <h3 className="mt-5 font-heading text-[20px] font-bold leading-snug tracking-[-0.01em] md:text-[24px]">
                         {m ? <span className="sr-only">{m[1]}. </span> : null}
@@ -153,26 +178,36 @@ export function ArticleSections({ article }: { article: LandingPage["article"] }
             </section>
           );
 
-        if (hasList(s.lead))
+        if (hasList(s.lead)) {
+          // Copy up to the first list sits beside the heading; the list and anything after it go in the card.
+          const cut = s.lead.findIndex((b) => b.type === "ul");
           return (
             <section key={i} className="bg-surface py-16 md:py-24">
               <div className={split}>
                 <div className="lg:sticky lg:top-28">
                   <h2 className={`${h2} ${bar} text-ink-2`}>{s.title}</h2>
                   <div className="mt-5">
-                    <Copy blocks={s.lead.filter((b) => b.type === "p")} />
+                    <Copy blocks={s.lead.slice(0, cut)} />
                   </div>
+                  {listImage && i === lastList && (
+                    <Image
+                      src={listImage.src}
+                      alt={listImage.alt}
+                      width={listImage.width}
+                      height={listImage.height}
+                      sizes="(min-width: 1024px) 480px, 92vw"
+                      quality={65}
+                      className="mt-8 h-auto w-full rounded-2xl"
+                    />
+                  )}
                 </div>
-                <div className="rounded-2xl bg-white px-6 py-3 shadow-[0_6px_22px_-12px_rgba(13,23,29,0.25)] md:px-8 md:py-4 [&_li:last-child]:border-b-0 [&_strong]:text-ink-2">
-                  {s.lead
-                    .filter((b) => b.type === "ul")
-                    .map((b, n) => (
-                      <Ticks key={n} items={b.items} />
-                    ))}
+                <div className="rounded-2xl bg-white px-6 py-3 shadow-[0_6px_22px_-12px_rgba(13,23,29,0.25)] md:px-8 md:py-4 [&_strong]:text-ink-2 [&_ul:last-child_li:last-child]:border-b-0 [&_ul+p]:pb-3">
+                  <Copy blocks={s.lead.slice(cut)} />
                 </div>
               </div>
             </section>
           );
+        }
 
         return (
           <section key={i} className="border-t border-line py-16 first:border-t-0 md:py-24">

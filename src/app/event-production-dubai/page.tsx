@@ -1,4 +1,5 @@
-import { landingMetadata, ServiceLanding } from "@/components/pages/ServiceLanding";
+import { EventLanding } from "@/components/pages/EventLanding";
+import { landingMetadata } from "@/components/pages/ServiceLanding";
 import { getLandingPage } from "@/content/landing";
 
 const page = getLandingPage("event-production-dubai")!;
@@ -6,5 +7,5 @@ const page = getLandingPage("event-production-dubai")!;
 export const metadata = landingMetadata(page);
 
 export default function Page() {
-  return <ServiceLanding page={page} />;
+  return <EventLanding page={page} />;
 }
