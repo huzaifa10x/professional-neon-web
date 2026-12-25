@@ -17,6 +17,8 @@ export type LandingPage = {
   banner: string;
   bannerAs: "h1" | "h2";
   bannerImage: string;
+  /** Optional image used in the landing page article section. */
+  sectionImage?: string;
   crumb: string;
   /** Heading level of each repeated block, matching the live page. */
   tags: { aboutEyebrow: HeadingTag; introHeading: HeadingTag; consult: HeadingTag; eyebrow: HeadingTag; why: HeadingTag; cta: HeadingTag };
@@ -50,29 +52,64 @@ export type LandingPage = {
 /** "We also specialize in" cards shared by all landing pages. */
 export const specialties = [
   {
-    "title": "Hoarding & Fencing",
-    "href": "/portfolio/fencing-hoardings/",
-    "image": "/wp-content/uploads/2022/11/26FH.jpg"
+    "title": "3D Illuminated Signage",
+    "description": "Precision 3D letters & halo-lit logos",
+    "href": "/portfolio/3d-letters/",
+    "image": "/wp-content/uploads/2025/10/signboard-15-768x576.jpeg"
   },
   {
-    "title": "Events & Exhibition Booths",
-    "href": "/exhibition-stands-dubai/",
-    "image": "/wp-content/uploads/2022/11/11EE.jpg"
+    "title": "Facade & Rooftop Signage",
+    "description": "High-rise rooftop & architectural signs",
+    "href": "/portfolio/external-signage/",
+    "image": "/wp-content/uploads/2025/10/damac-sign-3-768x810.jpg"
   },
   {
-    "title": "A/V Equipment Rental & Setup",
-    "href": "/portfolio/audio-visual/",
-    "image": "/wp-content/uploads/2022/11/banner-2-768x432.jpeg"
+    "title": "Pylons & Wayfinding",
+    "description": "External directional & pylon totems",
+    "href": "/portfolio/directional-sign/",
+    "image": "/wp-content/uploads/2025/10/direction-sign-4.jpg"
   },
   {
-    "title": "Outdoor & Indoor Advertising",
-    "href": "/outdoor-signage-dubai/",
-    "image": "/wp-content/uploads/2022/11/banner-5-768x432.jpeg"
+    "title": "Indoor & Safety Signage",
+    "description": "Office directories & HSE compliant signs",
+    "href": "/portfolio/emg-caution-signs/",
+    "image": "/wp-content/uploads/2022/11/Emg-Caution9.jpg"
   },
   {
-    "title": "Construction Branding Solutions",
-    "href": "/portfolio/construction-sign/",
-    "image": "/wp-content/uploads/2022/11/Construction-Sign2.jpg"
+    "title": "Building Facade Signage",
+    "description": "Full-scale exterior facade branding",
+    "href": "/portfolio/building-directory-sign/",
+    "image": "/wp-content/uploads/2022/11/Building-Dirctory4.jpg"
+  },
+  {
+    "title": "ACP Cladding",
+    "description": "Architectural composite panel facade wraps",
+    "href": "/portfolio/acp-cladding/",
+    "image": "/wp-content/uploads/2025/10/acp-cladding.jpg"
+  },
+  {
+    "title": "Lightboxes & Flex Face",
+    "description": "Evenly backlit signage & lightboxes",
+    "href": "/portfolio/acrylic-sign/",
+    "image": "/wp-content/uploads/2025/10/indoor-sticker-4-768x576.jpeg"
+  },
+  {
+    "title": "Totem Signs",
+    "description": "Freestanding totem & monument signs",
+    "href": "/portfolio/totem-signs/",
+    "image": "/wp-content/uploads/2022/11/Metal-Sign9.jpg"
+  },
+  {
+    "title": "Neon & LED Signs",
+    "description": "Custom glass neon & flexible LED signs",
+    "href": "/portfolio/restaurant-sign/",
+    "image": "/wp-content/uploads/2025/10/siganage-21-768x576.jpeg"
+  },
+  {
+    "title": "Parking & Traffic Signage",
+    "description": "Parking lot guides, poles & traffic signage",
+    "href": "/portfolio/traffic-car-parking-signs/",
+    "image": "/wp-content/uploads/2025/10/traffic-sign.jpeg"
   }
 ];
 
@@ -703,7 +740,7 @@ export const landingPages: LandingPage[] = [
       "heading": "Comprehensive Fencing & Hoarding Solutions across UAE",
       "text": "State-of-the-art in-house design, fabrication, and installation for construction, events, and perimeter security"
     },
-    "solutionTiles": [{"title": "PVC Echo Panel Fencing", "note": "Reusable noise-dampening PVC modular panels"}, {"title": "Temporary Site Fencing", "note": "Fast-deployment perimeter security mesh"}, {"title": "Construction Fence", "note": "Heavy-duty boundary security & framing"}, {"title": "Corrugated GI Fence", "note": "Weather-resistant galvanized sheet fencing"}, {"title": "Chain Link Fence", "note": "High-security galvanized & PVC-coated wire"}, {"title": "Fence Contractor", "note": "Certified installation & turnkey management"}, {"title": "Construction Hoarding", "note": "Branded hoarding walls & site enclosures"}, {"title": "PVC Fencing Installation", "note": "Expert assembly & site preparation"}, {"title": "Temporary Site Fencing Supply UAE", "note": "Rapid delivery & rental supply across UAE"}, {"title": "Fence Branding & Banner Printing", "note": "Large-format banner & fence wraps"}],
+    "solutionTiles": [{ "title": "PVC Echo Panel Fencing", "note": "Reusable noise-dampening PVC modular panels" }, { "title": "Temporary Site Fencing", "note": "Fast-deployment perimeter security mesh" }, { "title": "Construction Fence", "note": "Heavy-duty boundary security & framing" }, { "title": "Corrugated GI Fence", "note": "Weather-resistant galvanized sheet fencing" }, { "title": "Chain Link Fence", "note": "High-security galvanized & PVC-coated wire" }, { "title": "Fence Contractor", "note": "Certified installation & turnkey management" }, { "title": "Construction Hoarding", "note": "Branded hoarding walls & site enclosures" }, { "title": "PVC Fencing Installation", "note": "Expert assembly & site preparation" }, { "title": "Temporary Site Fencing Supply UAE", "note": "Rapid delivery & rental supply across UAE" }, { "title": "Fence Branding & Banner Printing", "note": "Large-format banner & fence wraps" }],
     "gallery": [
       {
         "src": "/wp-content/uploads/elementor/thumbs/PVC-Fencing-2-rushuo4zpn1d3w3mmv11obm8wnfn2jqlibg06lhfa8.jpeg",
@@ -1369,10 +1406,11 @@ export const landingPages: LandingPage[] = [
     "slug": "signage",
     "path": "/signage/",
     "title": "Signage Company in Dubai | Professional Neon",
-    "description": "Signage company in Dubai and Sharjah: 3D letters, acrylic, external, directory, wayfinding, restaurant and metal signs, all made in our own workshop.",
+    "description": "Custom 3D illuminated letters, neon signs, building facade branding, pylon structures, and wayfinding solutions across the UAE.",
     "banner": "Signage Company In UAE",
     "bannerAs": "h1",
     "bannerImage": "/images/hero/banner-signage.webp",
+    "sectionImage": "/images/images/about-fsfsd.jpeg",
     "crumb": "Signage",
     "tags": {
       "aboutEyebrow": "p",
@@ -1382,13 +1420,14 @@ export const landingPages: LandingPage[] = [
       "why": "h2",
       "cta": "h2"
     },
-    "introHeading": "Dubai’s Trusted Signage & Advertising Experts Since 2007",
+    "introHeading": "Your Trusted Signage Manufacturing & Installation Partner in UAE",
+
     "solutions": {
       "eyebrow": "Signage",
       "heading": "💡 Our Signage Solutions"
     },
     "solutionTileIcon": "sign",
-    "solutionTiles": [{"title": "3D Illuminated Signage", "note": "Precision 3D letters & halo-lit logos"}, {"title": "Facade & Rooftop Signage", "note": "High-rise rooftop & architectural signs"}, {"title": "Pylons & Wayfinding", "note": "External directional & pylon totems"}, {"title": "Indoor & Safety Signage", "note": "Office directories & HSE compliant signs"}, {"title": "Building Facade Signage", "note": "Full-scale exterior facade branding"}, {"title": "ACP Cladding", "note": "Architectural composite panel facade wraps"}, {"title": "Lightboxes & Flex Face", "note": "Evenly backlit signage & lightboxes"}, {"title": "Totem Signs", "note": "Freestanding totem & monument signs"}, {"title": "Neon & LED Signs", "note": "Custom glass neon, flexible LED signs & LED digital displays"}, {"title": "Parking & Traffic Signage", "note": "Parking lot guides, poles & traffic signage"}],
+    "solutionTiles": [{ "title": "3D Illuminated Signage", "note": "Precision 3D letters & halo-lit logos" }, { "title": "Facade & Rooftop Signage", "note": "High-rise rooftop & architectural signs" }, { "title": "Pylons & Wayfinding", "note": "External directional & pylon totems" }, { "title": "Indoor & Safety Signage", "note": "Office directories & HSE compliant signs" }, { "title": "Building Facade Signage", "note": "Full-scale exterior facade branding" }, { "title": "ACP Cladding", "note": "Architectural composite panel facade wraps" }, { "title": "Lightboxes & Flex Face", "note": "Evenly backlit signage & lightboxes" }, { "title": "Totem Signs", "note": "Freestanding totem & monument signs" }, { "title": "Neon & LED Signs", "note": "Custom glass neon, flexible LED signs & LED digital displays" }, { "title": "Parking & Traffic Signage", "note": "Parking lot guides, poles & traffic signage" }],
     "gallery": [],
     "articleLayout": "sections",
     "article": [

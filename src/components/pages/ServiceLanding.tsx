@@ -158,14 +158,13 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             </H>
             {page.intro ? (
               <>
-                <p className={`mt-5 max-w-[540px] ${body}`}>{page.intro.text}</p>
+                {/* <p className={`mt-5 max-w-[540px] ${body}`}>{page.intro.text}</p> */}
                 <QuoteButtons second={page.intro.second.label} secondHref={page.intro.second.href} />
               </>
             ) : (
               <>
                 <p className={`mt-5 max-w-[540px] ${body}`}>
-                  Professional Neon Advertising delivers premium signage, hoardings, event setups, and complete indoor &amp; outdoor
-                  branding solutions — all crafted with over 17 years of experience.
+                  {page.description}
                 </p>
                 <QuoteButtons second="Let’s Start Your Project" />
               </>
@@ -307,9 +306,9 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
 
 
       {/* Solutions: project carousel, or category cards on the Signage page */}
-      <section className="relative isolate overflow-hidden bg-surface py-16 md:py-24">
+      {/* <section className="relative isolate overflow-hidden bg-surface py-16 md:py-24">
         <div className="container-site">
-          {/* <div className="mx-auto max-w-[820px] text-center">
+          <div className="mx-auto max-w-[820px] text-center">
             <H as={page.tags.eyebrow} className="eyebrow">
               {page.solutions.eyebrow}
             </H>
@@ -319,9 +318,9 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             <p className={`mt-3 ${body}`}>
               {page.solutions.text ?? "Bring your brand to life with custom-made, high-quality signs for every business need:"}
             </p>
-          </div> */}
+          </div>
 
-          {/* {page.solutionTiles && (
+          {page.solutionTiles && (
             <ul className={`mt-10 grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 ${page.solutionTiles.length % 5 === 0 ? "lg:grid-cols-5" : "lg:grid-cols-4"}`}>
               {page.solutionTiles.map((t) => (
                 <li
@@ -339,7 +338,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
                 </li>
               ))}
             </ul>
-          )} */}
+          )}
 
           {page.cards ? (
             <ul className="mt-10 grid grid-cols-2 gap-4 md:grid-cols-3 md:gap-6 lg:grid-cols-4">
@@ -375,7 +374,49 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             From creative design to professional installation — we handle it all with precision and speed.
           </p>
         </div>
+      </section> */}
+
+
+      {/* Other services */}
+      <section className="bg-surface py-16 md:py-24">
+        <div className="container-site">
+          <div className="mx-auto max-w-[820px] text-center">
+            <H as={page.tags.eyebrow} className="eyebrow">
+              Professional Neon
+            </H>
+            <h2 className="mt-3 font-heading text-[26px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[38px]">
+              {page.specialize}
+            </h2>
+            <p className={`mt-3 ${body}`}>We also specialize in:</p>
+          </div>
+          <ul className={`mt-10 grid grid-cols-2 gap-4 md:gap-6 ${others.length > 4 ? "lg:grid-cols-5" : "md:grid-cols-4"}`}>
+            {others.map((s) => (
+              <li key={s.href}>
+                <Link href={s.href} className="group block overflow-hidden rounded-2xl bg-white shadow-[0_6px_22px_-8px_rgba(13,23,29,0.25)]">
+                  <span className="relative block aspect-[4/3] overflow-hidden">
+                    <Image
+                      src={s.image}
+                      alt=""
+                      fill
+                      sizes="(min-width: 1024px) 230px, 46vw"
+                      quality={60}
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </span>
+                  <span className="flex items-center justify-between gap-2 px-4 py-3.5 font-heading text-[14px] font-bold leading-snug text-ink-2 md:text-[15px]">
+                    {s.title}
+                    <Arrow className="size-4 shrink-0 text-gold-ink transition-transform group-hover:translate-x-1" />
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+          <p className="mt-10 text-center font-heading text-[17px] font-semibold text-ink-2 md:text-[20px]">
+            One partner for all your visibility and branding needs.
+          </p>
+        </div>
       </section>
+
 
       {/* Long-form copy */}
       {page.articleLayout === "sections" && <ArticleSections article={page.article} />}
@@ -420,47 +461,6 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
           )}
         </section>
       )}
-
-      {/* Other services */}
-      <section className="bg-surface py-16 md:py-24">
-        <div className="container-site">
-          <div className="mx-auto max-w-[820px] text-center">
-            <H as={page.tags.eyebrow} className="eyebrow">
-              Professional Neon
-            </H>
-            <h2 className="mt-3 font-heading text-[26px] font-bold leading-[1.25] tracking-[-0.01em] text-ink-2 md:text-[38px]">
-              {page.specialize}
-            </h2>
-            <p className={`mt-3 ${body}`}>We also specialize in:</p>
-          </div>
-          <ul className={`mt-10 grid grid-cols-2 gap-4 md:gap-6 ${others.length > 4 ? "lg:grid-cols-5" : "md:grid-cols-4"}`}>
-            {others.map((s) => (
-              <li key={s.href}>
-                <Link href={s.href} className="group block overflow-hidden rounded-2xl bg-white shadow-[0_6px_22px_-8px_rgba(13,23,29,0.25)]">
-                  <span className="relative block aspect-[4/3] overflow-hidden">
-                    <Image
-                      src={s.image}
-                      alt=""
-                      fill
-                      sizes="(min-width: 1024px) 230px, 46vw"
-                      quality={60}
-                      className="object-cover transition-transform duration-500 group-hover:scale-105"
-                    />
-                  </span>
-                  <span className="flex items-center justify-between gap-2 px-4 py-3.5 font-heading text-[14px] font-bold leading-snug text-ink-2 md:text-[15px]">
-                    {s.title}
-                    <Arrow className="size-4 shrink-0 text-gold-ink transition-transform group-hover:translate-x-1" />
-                  </span>
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-10 text-center font-heading text-[17px] font-semibold text-ink-2 md:text-[20px]">
-            One partner for all your visibility and branding needs.
-          </p>
-        </div>
-      </section>
-
 
       {/* Why choose us */}
       <section className="relative isolate overflow-hidden bg-ink py-16 text-white md:py-24">
