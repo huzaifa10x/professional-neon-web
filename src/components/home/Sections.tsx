@@ -149,20 +149,14 @@ export function AboutSection() {
           </h1>
           <div className={`mt-5 space-y-4 ${bodyText}`}>
             <p>
-              Established in 2007, Professional Neon is the leading signage company Sharjah. We have been delivering innovative and
-              impactful branding solutions in the UAE for 20+ years. Our company operates from a fully equipped factory in Emirates
-              Industrial City, Sharjah and delivers quality signage,{" "}
-              <Link href="/exhibition-stands-dubai/" className="prose-link">
-                exhibition
-              </Link>{" "}
-              and event production across Dubai, Sharjah and the UAE.
+              Established in 2006, Professional Neon Advertising is a leading signage and advertising company in Sharjah, UAE, with
+              20+ years of industry experience. Based in Emirates Industrial City, Sharjah, we specialize in signage manufacturing,
+              exhibition stands, event production, hoarding, fencing, large-format printing and complete branding solutions.
             </p>
             <p>
-              Over the last number of years, Professional Neon has developed into one of the top signage companies in Dubai who are
-              trusted for creativity, innovative technology and executing projects of any scale. As reliable signage suppliers Dubai,
-              we take pride in partnering with businesses of all sizes to assist them in what they require. From exciting outdoor signs
-              to sizable exhibition stands, our signage company in Sharjah turns ideas into visual moments to help our customers be
-              recognized.
+              With advanced machinery, in-house manufacturing facilities and an experienced team, we deliver high-quality solutions
+              to our clients. We proudly serve businesses across Dubai, Sharjah and the UAE, transforming ideas into impactful visual
+              experiences.
             </p>
           </div>
         </div>

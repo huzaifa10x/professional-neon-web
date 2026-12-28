@@ -145,7 +145,7 @@ export const landingPages: LandingPage[] = [
       "image": { "src": "/images/pages/exhibition-stand-about.webp", "alt": "Curved white exhibition stand with green wall panels, display screen and seating, built by Professional Neon", "caption": "Real completed exhibition project" },
       "second": { "label": "View Projects", "href": "/portfolio/event-backdrop/" },
       "facts": [
-        { "icon": "award", "title": "Since 2007", "note": "Company experience" },
+        { "icon": "award", "title": "Since 2006", "note": "Company experience" },
         { "icon": "factory", "title": "Fabrication", "note": "Production capabilities" },
         { "icon": "pin", "title": "Across UAE", "note": "Service coverage" }
       ]
@@ -498,7 +498,7 @@ export const landingPages: LandingPage[] = [
       "why": "p",
       "cta": "h2"
     },
-    "introHeading": "Dubai's trusted Construction Fencing Experts Since 2007",
+    "introHeading": "Dubai's trusted Construction Fencing Experts Since 2006",
     "solutions": {
       "eyebrow": "Construction Fencing",
       "heading": "💡 Our Professional Construction Fencing in Dubai"
@@ -671,7 +671,7 @@ export const landingPages: LandingPage[] = [
       "why": "p",
       "cta": "h2"
     },
-    "introHeading": "Dubai's trusted Outdoor Signage Experts Since 2007",
+    "introHeading": "Dubai's trusted Outdoor Signage Experts Since 2006",
     "solutions": {
       "eyebrow": "Outdoor Signage",
       "heading": "💡 Our Outdoor Signage Solutions"
@@ -810,7 +810,7 @@ export const landingPages: LandingPage[] = [
       "image": { "src": "/images/pages/fence/about.webp", "alt": "Branded Professional Neon site fencing being installed along a road" },
       "second": { "label": "View Portfolio", "href": "/portfolio/pvc-fence/" },
       "facts": [
-        { "icon": "award", "title": "Since 2007", "note": "Company experience" },
+        { "icon": "award", "title": "Since 2006", "note": "Company experience" },
         { "icon": "fence", "title": "In-House Fabrication", "note": "Custom design & production" },
         { "icon": "pin", "title": "Across UAE", "note": "Delivery & installation" }
       ]
@@ -882,7 +882,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted fencing company in Dubai, UAE, specializing in custom fencing design, fabrication, supply and installation. Established in 2007, we bring 20+ years of industry experience in delivering professional fencing, construction hoarding and perimeter protection solutions for businesses, contractors and construction projects across the UAE."
+        "text": "Professional Neon Advertising is a trusted fencing company in Dubai, UAE, specializing in custom fencing design, fabrication, supply and installation. Established in 2006, we bring 20+ years of industry experience in delivering professional fencing, construction hoarding and perimeter protection solutions for businesses, contractors and construction projects across the UAE."
       },
       {
         "type": "p",
@@ -1398,7 +1398,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2007, serving businesses and construction projects with professional advertising, fencing and site solutions."
+        "text": "**20+ Years of Experience:** Established in 2006, serving businesses and construction projects with professional advertising, fencing and site solutions."
       },
       {
         "type": "li",
@@ -1510,7 +1510,7 @@ export const landingPages: LandingPage[] = [
       "image": { "src": "/images/pages/signage/about.webp", "alt": "Illuminated Professional Neon sign being installed on a building facade", "caption": "Signage Manufacturing & installation Project" },
       "second": { "label": "View Portfolio", "href": "/portfolios/" },
       "facts": [
-        { "icon": "award", "title": "Since 2007", "note": "Company experience" },
+        { "icon": "award", "title": "Since 2006", "note": "Company experience" },
         { "icon": "factory", "title": "In-House Fabrication", "note": "Custom design & production" },
         { "icon": "pin", "title": "Across UAE", "note": "Delivery & installation" }
       ]
@@ -1604,7 +1604,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted signage company in Dubai, UAE, specializing in custom signage design, manufacturing, fabrication and installation. Established in 2007, we bring 20+ years of industry experience in delivering innovative signage and advertising solutions for businesses across the UAE."
+        "text": "Professional Neon Advertising is a trusted signage company in Dubai, UAE, specializing in custom signage design, manufacturing, fabrication and installation. Established in 2006, we bring 20+ years of industry experience in delivering innovative signage and advertising solutions for businesses across the UAE."
       },
       {
         "type": "p",
@@ -1892,7 +1892,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2007, serving businesses with professional signage and advertising solutions."
+        "text": "**20+ Years of Experience:** Established in 2006, serving businesses with professional signage and advertising solutions."
       },
       {
         "type": "li",
@@ -2057,7 +2057,7 @@ export const landingPages: LandingPage[] = [
       "facts": [
         {
           "icon": "award",
-          "title": "Since 2007",
+          "title": "Since 2006",
           "note": "Company experience"
         },
         {
@@ -2121,7 +2121,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Established in 2007, we bring 20+ years of industry experience in signage, advertising, event production and branding solutions. Our team combines creative ideas, professional fabrication and technical expertise to deliver customized event setups that bring your brand to life."
+        "text": "Established in 2006, we bring 20+ years of industry experience in signage, advertising, event production and branding solutions. Our team combines creative ideas, professional fabrication and technical expertise to deliver customized event setups that bring your brand to life."
       },
       {
         "type": "p",
@@ -2401,7 +2401,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Industry Experience:** Established in 2007, providing signage, advertising, branding and event production solutions."
+        "text": "**20+ Years of Industry Experience:** Established in 2006, providing signage, advertising, branding and event production solutions."
       },
       {
         "type": "li",
@@ -2441,7 +2441,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "With 20+ years of industry experience since 2007, we understand the importance of quality, creativity and professional execution."
+        "text": "With 20+ years of industry experience since 2006, we understand the importance of quality, creativity and professional execution."
       },
       {
         "type": "p",
@@ -2512,7 +2512,7 @@ export const landingPages: LandingPage[] = [
       "facts": [
         {
           "icon": "award",
-          "title": "Since 2007",
+          "title": "Since 2006",
           "note": "Company experience"
         },
         {
@@ -2628,7 +2628,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted hoarding company in Dubai, UAE, specializing in custom hoarding design, manufacturing, fabrication, supply and installation. Established in 2007, we bring 20+ years of industry experience in delivering professional construction hoarding, advertising hoarding, branded hoarding and temporary site hoarding solutions for businesses, contractors and construction projects across the UAE."
+        "text": "Professional Neon Advertising is a trusted hoarding company in Dubai, UAE, specializing in custom hoarding design, manufacturing, fabrication, supply and installation. Established in 2006, we bring 20+ years of industry experience in delivering professional construction hoarding, advertising hoarding, branded hoarding and temporary site hoarding solutions for businesses, contractors and construction projects across the UAE."
       },
       {
         "type": "p",
@@ -3284,7 +3284,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2007, serving businesses, contractors and construction projects with professional advertising and hoarding solutions."
+        "text": "**20+ Years of Experience:** Established in 2006, serving businesses, contractors and construction projects with professional advertising and hoarding solutions."
       },
       {
         "type": "li",
@@ -3393,7 +3393,7 @@ export const landingPages: LandingPage[] = [
       "facts": [
         {
           "icon": "award",
-          "title": "Since 2007",
+          "title": "Since 2006",
           "note": "Company experience"
         },
         {
@@ -3465,7 +3465,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted printing company in Dubai, UAE, specializing in professional printing, large-format printing, digital printing, UV printing, sticker printing, banner printing and customized advertising graphics. Established in 2007, we bring 20+ years of industry experience in delivering high-quality printing and branding solutions for businesses, construction companies, retail outlets, advertising agencies, exhibitions and commercial projects across the UAE."
+        "text": "Professional Neon Advertising is a trusted printing company in Dubai, UAE, specializing in professional printing, large-format printing, digital printing, UV printing, sticker printing, banner printing and customized advertising graphics. Established in 2006, we bring 20+ years of industry experience in delivering high-quality printing and branding solutions for businesses, construction companies, retail outlets, advertising agencies, exhibitions and commercial projects across the UAE."
       },
       {
         "type": "p",
@@ -4641,7 +4641,7 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2007, serving businesses and commercial projects with professional printing, advertising and branding solutions."
+        "text": "**20+ Years of Experience:** Established in 2006, serving businesses and commercial projects with professional printing, advertising and branding solutions."
       },
       {
         "type": "li",

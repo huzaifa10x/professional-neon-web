@@ -32,7 +32,7 @@ export type HeroIcon =
 export const about = {
   eyebrowLead: "About",
   eyebrowBrand: "PROFESSIONAL NEON",
-  heading: "Leading Signage Company in Sharjah | Professional Neon",
+  heading: "Leading Signage Company in UAE | Professional Neon",
   video: { youtubeId: "oruTJYM6i0w", label: "Event Setup", title: "Professional Neon", poster: "/images/home/video-event-setup.webp" },
 };
 
@@ -53,7 +53,7 @@ export const homeServices: {
       title: "Exhibition Stands",
       text: "Custom exhibition stand design, fabrication and installation across Dubai, Sharjah and the UAE.",
       points: ["Design and Fabrication", "From Design to Installation", "Competitive Pricing", "Full-Service Production", "Trusted by Clients"],
-      image: "/images/home/services/exhibition-stands.webp",
+      image: "/images/home/services/card-exhibition.webp",
       icon: "stand",
       href: "/exhibition-stands-dubai/",
     },
@@ -70,7 +70,7 @@ export const homeServices: {
         "On-Site Technical Support",
         "Trusted by Leading Clients",
       ],
-      image: "/images/home/services/event-production.webp",
+      image: "/images/home/services/card-event.webp",
       icon: "stage",
       href: "/event-production-dubai/",
     },
@@ -90,7 +90,7 @@ export const homeServices: {
         "Parking & Traffic Signage",
         "LED Digital Displays",
       ],
-      image: "/images/home/services/signage.webp",
+      image: "/images/home/services/card-signage.webp",
       icon: "sign",
       href: "/signage/",
     },
@@ -110,7 +110,7 @@ export const homeServices: {
         "Fence branding",
         "Banner printing",
       ],
-      image: "/images/home/services/Fencing.webp",
+      image: "/images/home/services/card-fencing.webp",
       icon: "fence",
       href: "/pvc-fencing-dubai/",
     },
@@ -131,7 +131,7 @@ export const homeServices: {
         "Corporate & Real Estate Hoardings",
         "Aluminum Composite Panel Hoarding",
       ],
-      image: "/images/home/services/hoarding.webp",
+      image: "/images/home/services/card-hoarding.webp",
       icon: "screen",
       href: "/hoarding-dubai/",
       popular: true,
@@ -140,7 +140,7 @@ export const homeServices: {
       title: "Printing Solutions",
       text: "Large format banner and sticker printing, produced in-house.",
       points: ["Sticker & Banner Printing", "Vehicle Branding", "Flex & UV Printing"],
-      image: "/images/home/services/printing.webp",
+      image: "/images/home/services/card-printing.webp",
       icon: "print",
       href: "/printing-dubai/",
     },
@@ -151,7 +151,7 @@ export const whyChoose = {
   intro:
     "Among various service providers, Professional Neon has the best choice. Our experience and complete service provision have earned us the reputation of being one of the premier signage suppliers in Dubai.",
   points: [
-    { icon: "/images/icons/why-award.svg", text: "Our signage company in Sharjah has been providing services since 2007, giving us a wealth of experience of 20+ years." },
+    { icon: "/images/icons/why-award.svg", text: "Our signage company in Sharjah has been providing services since 2006, giving us a wealth of experience of 20+ years." },
     { icon: "/images/icons/why-gear.svg", text: "We are fully equipped with the very latest in capable CNC routing, laser cutting, large-format printing, and water-jet cutting." },
     { icon: "/images/icons/why-folder.svg", text: "Check out our strong portfolio built over the years. A significant number of completed projects across retail, real estate, hospitality, and events." },
     { icon: "/images/icons/why-layers.svg", text: "Get service provision with our signage company in Sharjah. We offer everything from signage design and fabrication to exhibition stands, branding, and AV production." },
@@ -266,4 +266,4 @@ export const reviews: { name: string; text: string; when?: string }[] = [
 ];
 
 export const footerAbout =
-  "Professional Neon Advertising has been serving clients since 2007, bringing 20+ years of expertise in the industry. We specialize in Signage, Hoarding & Fencing, Events, Exhibition Booths, A/V Equipment, Outdoor & Indoor Advertising and Construction.";
+  "Professional Neon Advertising has been serving clients since 2006, bringing 20+ years of expertise in the industry. We specialize in Signage, Hoarding & Fencing, Events, Exhibition Booths, A/V Equipment, Outdoor & Indoor Advertising and Construction.";
