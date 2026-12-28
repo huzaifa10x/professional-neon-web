@@ -14,6 +14,7 @@ const nextConfig: NextConfig = {
   // Match the existing WordPress URLs (e.g. /about-us/) so indexed links keep working.
   trailingSlash: true,
   poweredByHeader: false,
+  experimental: { turbopackPluginRuntimeStrategy: 'workerThreads' },
   env: {
     BUILD_YEAR: String(new Date().getFullYear()),
   },
