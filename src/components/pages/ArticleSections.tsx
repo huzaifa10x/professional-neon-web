@@ -117,11 +117,14 @@ export function ArticleSections({
 }) {
   const sections = toSections(article);
   const lastList = sections.findLastIndex((s) => hasList(s.lead) && s.groups.length <= 1 && !s.groups.some((g) => hasList(g.blocks)));
+  const isCards = (x: Section) => x.groups.length > 1 || x.groups.some((g) => hasList(g.blocks));
   return (
     <>
       {sections.map((s, i) => {
         // Several sub-headed groups, or any group with a list, become cards.
-        const cards = s.groups.length > 1 || s.groups.some((g) => hasList(g.blocks));
+        const cards = isCards(s);
+        // A card section straight after another one is drawn light, so two dark bands never run together.
+        const light = cards && i > 0 && isCards(sections[i - 1]) && !s.groups.some((g) => hasList(g.blocks));
         const closing = i === sections.length - 1 && i > 0 && !cards && !hasList(s.lead);
 
         if (cards) {
@@ -140,10 +143,10 @@ export function ArticleSections({
             if (open >= 0) wideCards.add(open);
           }
           return (
-            <section key={i} className="bg-ink py-16 text-white md:py-24">
+            <section key={i} className={light ? "bg-surface py-16 md:py-24" : "bg-ink py-16 text-white md:py-24"}>
               <div className={`${split} lg:items-center`}>
-                <h2 className={`${h2} ${bar}`}>{s.title}</h2>
-                <Copy blocks={s.lead} dark />
+                <h2 className={`${h2} ${bar} ${light ? "text-ink-2" : ""}`}>{s.title}</h2>
+                <Copy blocks={s.lead} dark={!light} />
               </div>
               <div className="container-site mt-10 grid gap-5 md:mt-12 md:grid-cols-2 md:gap-6">
                 {s.groups.map((g, n) => {
@@ -163,7 +166,7 @@ export function ArticleSections({
                           </svg>
                         )}
                       </span>
-                      <h3 className="mt-5 font-heading text-[20px] font-bold leading-snug tracking-[-0.01em] md:text-[24px]">
+                      <h3 className={`mt-5 font-heading text-[20px] font-bold leading-snug tracking-[-0.01em] md:text-[24px] ${light ? "text-ink-2" : ""}`}>
                         {m ? <span className="sr-only">{m[1]}. </span> : null}
                         {m ? m[2] : g.title}
                       </h3>
@@ -172,7 +175,7 @@ export function ArticleSections({
                   return (
                     <article
                       key={g.title}
-                      className={`rounded-2xl border border-white/10 bg-navy p-6 md:p-9 ${wide ? "md:col-span-2 md:grid md:grid-cols-[0.85fr_1.15fr] md:items-start md:gap-12" : ""}`}
+                      className={`rounded-2xl p-6 md:p-9 ${light ? "bg-white shadow-[0_6px_22px_-12px_rgba(13,23,29,0.25)]" : "border border-white/10 bg-navy"} ${wide ? "md:col-span-2 md:grid md:grid-cols-[0.85fr_1.15fr] md:items-start md:gap-12" : ""}`}
                     >
                       {wide ? (
                         <>
@@ -180,19 +183,19 @@ export function ArticleSections({
                             {head}
                             {cut > 0 && (
                               <div className="mt-4">
-                                <Copy blocks={g.blocks.slice(0, cut)} dark />
+                                <Copy blocks={g.blocks.slice(0, cut)} dark={!light} />
                               </div>
                             )}
                           </div>
                           <div className="mt-4 md:mt-0">
-                            <Copy blocks={cut > 0 ? g.blocks.slice(cut) : g.blocks} dark wide />
+                            <Copy blocks={cut > 0 ? g.blocks.slice(cut) : g.blocks} dark={!light} wide />
                           </div>
                         </>
                       ) : (
                         <>
                           {head}
                           <div className="mt-4">
-                            <Copy blocks={g.blocks} dark />
+                            <Copy blocks={g.blocks} dark={!light} />
                           </div>
                         </>
                       )}

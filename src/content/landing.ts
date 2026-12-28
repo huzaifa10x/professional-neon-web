@@ -267,103 +267,115 @@ export const landingPages: LandingPage[] = [
     "article": [
       {
         "type": "h2",
-        "text": "Leading Exhibition Stand Contractor in UAE"
+        "text": "An Exhibition Stand Contractor That Helps You Get Noticed"
       },
       {
         "type": "p",
-        "text": "Professional Neon is a trusted exhibition stand contractor in UAE, providing professional exhibition stand design, fabrication and installation services for businesses across the UAE. As an experienced exhibition stand design company in Dubai, we create customized exhibition booths that help brands attract visitors, showcase their products and establish a strong presence at trade shows, exhibitions and corporate events."
+        "text": "You paid for the space. Don't let people walk straight past it. Your stand has that moment to say who you are and why it’s worth coming closer. As an exhibition stand contractor in UAE, Professional Neon designs it with that moment in mind."
       },
       {
         "type": "p",
-        "text": "Our team works closely with clients to understand their brand identity, business objectives and exhibition requirements. From creative concepts and 3D exhibition stand design to manufacturing and final installation, we deliver complete exhibition stand design and build solutions in Dubai that combine creativity, functionality and quality craftsmanship."
+        "text": "We are an exhibition stand design company in Dubai that takes your brand from first concept to 3D design, fabrication and installation. We’ve been in the signage and advertising industry since 2006, so graphics, lettering and lighting are familiar ground for us as an exhibition stand design and build company."
       },
       {
         "type": "p",
-        "text": "Whether you are looking for a reliable exhibition stand builder in Dubai, a custom exhibition booth manufacturer or a professional exhibition stand fabrication company, Professional Neon provides tailored solutions designed around your brand and project requirements."
+        "text": "Tell us what you’re launching, who you want to meet and how much space you’ve booked. A good exhibition stand builder in Dubai should ask those questions before drawing anything, whether you need a compact custom exhibition booth or a larger structure."
       },
       {
         "type": "h2",
-        "text": "Custom Exhibition Stand Design & Build in Dubai"
+        "text": "Custom Exhibition Stand Design in Dubai, Built Around Your Goals"
       },
       {
         "type": "p",
-        "text": "Professional Neon specializes in custom exhibition stand design in Dubai, developing unique exhibition booths that reflect your brand identity and create a memorable impression. Our process begins with a detailed consultation to understand your objectives, target audience, exhibition space, design preferences and budget."
+        "text": "A stand for collecting leads works differently from one for showing machinery or hosting meetings. We start with your objectives, audience, floor space, design preferences and budget."
       },
       {
         "type": "p",
-        "text": "Our creative team transforms your ideas into professional 3D exhibition stand designs, allowing you to visualize your booth before manufacturing begins. Every element, including booth layout, branding, display counters, lighting and visitor areas, is carefully planned to create an attractive and functional exhibition environment."
+        "text": "Our custom exhibition stand design in Dubai turns that brief into a 3D concept. Your exhibition booth design shows the layout, counters, lighting and visitor areas before manufacturing begins."
       },
       {
         "type": "p",
-        "text": "As a professional exhibition stand design and build company in Dubai, we focus on using quality materials and durable components to deliver visually appealing and practical exhibition structures. From lightweight aluminium frames and customized panels to premium finishes and branded display elements, our solutions are developed to meet different exhibition requirements."
+        "text": "Think about how a visitor moves. What do they see from the aisle, where do they stop, and where can a longer conversation happen? Those answers shape our trade show booth design in Dubai."
       },
       {
         "type": "p",
-        "text": "Whether you need a custom exhibition stand builder in Dubai for a major trade show, a modular exhibition booth for multiple events or a large-scale branded exhibition structure, we provide customized solutions to suit your business needs."
+        "text": "Materials come next. Lightweight aluminium frames, customised panels, premium finishes and branded displays can be combined to suit the stand and how you plan to use it."
       },
       {
         "type": "p",
-        "text": "We also integrate large-format printing, illuminated signage, LED lighting, creative graphics and audiovisual technology to enhance your exhibition booth. As one of the experienced exhibition stand suppliers in Dubai, our focus is on delivering exhibition stands that combine impressive visual presentation with practical functionality."
+        "text": "Printing, illuminated signage, LED lighting and audiovisual technology can be built into the exhibition stand fabrication from the start, so screens and graphics don’t feel like afterthoughts."
       },
       {
         "type": "h2",
-        "text": "Our Exhibition Stand Design & Fabrication Services"
+        "text": "From First Sketch to Show Floor"
       },
       {
         "type": "p",
-        "text": "As a full-service exhibition stand contractor in Dubai, Professional Neon offers comprehensive exhibition solutions, including custom booth design, stand manufacturing, fabrication, branding, transportation, installation and project management."
-      },
-      {
-        "type": "p",
-        "text": "Our exhibition services are designed to support businesses throughout the different stages of their exhibition projects, from the initial concept to the final installation."
+        "text": "As a full-service exhibition stand contractor in Dubai, we handle design, fabrication, branding, transport, installation and project management. Choose the part of the job you want to know more about."
       },
       {
         "type": "h3",
-        "text": "Trade Show Booth Design & Display Solutions"
+        "text": "Trade Show Booth Design That Gives People a Reason to Stop"
       },
       {
         "type": "p",
-        "text": "Trade shows and exhibitions provide valuable opportunities for businesses to introduce their products, connect with potential customers and strengthen their market presence. Professional Neon provides professional trade show booth design in Dubai, creating customized exhibition displays that help brands stand out in competitive exhibition environments."
+        "text": "A trade show puts you close to potential customers, with competitors just along the aisle. Our trade show booth design in Dubai plans layout, graphics and product displays to help your brand stand out. The aim is a booth that looks good and is easy to step into."
       },
       {
         "type": "p",
-        "text": "Our trade show exhibition solutions include branded exhibition booths, promotional backdrops, customized display counters, product presentation areas and attractive visual branding."
+        "text": "Good exhibition stand manufacturers in Dubai also think about the people working inside it. Your team needs room to greet visitors, demonstrate a product and talk without blocking the entrance. We plan lighting, materials and display arrangements around how you expect to use the space, whether it’s a simple promotional display or a fully branded booth."
       },
       {
-        "type": "p",
-        "text": "We carefully consider booth layout, graphics, lighting, materials and display arrangements to create an engaging exhibition space that represents your business professionally."
+        "type": "li",
+        "text": "Branded exhibition booths"
       },
       {
-        "type": "p",
-        "text": "Whether you require a custom trade show booth, promotional exhibition display or branded exhibition setup, our team provides tailored solutions to meet your event requirements."
+        "type": "li",
+        "text": "Promotional backdrops"
+      },
+      {
+        "type": "li",
+        "text": "Customised display counters"
+      },
+      {
+        "type": "li",
+        "text": "Product presentation areas"
+      },
+      {
+        "type": "li",
+        "text": "Visual branding and graphics"
       },
       {
         "type": "h3",
-        "text": "Exhibition Stand Manufacturing & Fabrication"
+        "text": "Exhibition Stand Manufacturing With Care in the Detail"
       },
       {
         "type": "p",
-        "text": "Professional Neon provides professional exhibition stand manufacturing in Dubai for businesses looking for customized exhibition structures and quality fabrication solutions."
+        "text": "Visitors see your stand up close, so joints, finishes and graphics matter. As an exhibition stand manufacturers in dubai, we build to your approved design. Quotations reflect booth size, complexity, materials, lighting and installation needs."
       },
       {
         "type": "p",
-        "text": "Our manufacturing capabilities include CNC routing, laser cutting, large-format printing and customized fabrication. These capabilities allow us to produce exhibition booth structures, display panels, branded components and customized exhibition elements according to approved designs."
+        "text": "Our exhibition stand fabrication covers everything from single display components to complete custom booths. Production follows the design you’ve approved, with attention to material selection, accurate fabrication and clean presentation. If your budget is fixed, tell us at the start so materials and complexity can be weighed before anything is built."
       },
       {
-        "type": "p",
-        "text": "As an experienced exhibition stand manufacturer in Dubai, we pay attention to material selection, fabrication accuracy, finishing and overall presentation throughout the production process."
+        "type": "li",
+        "text": "CNC routing and laser cutting"
       },
       {
-        "type": "p",
-        "text": "From individual exhibition display components to complete custom exhibition booths, our focus is on delivering professional manufacturing and finishing solutions."
+        "type": "li",
+        "text": "Large-format printing"
       },
       {
-        "type": "p",
-        "text": "We understand that every exhibition project has different requirements and budget considerations. Our exhibition stand fabrication quotations are tailored according to booth dimensions, design complexity, materials, branding, lighting and installation requirements."
+        "type": "li",
+        "text": "Booth structures and display panels"
       },
       {
-        "type": "p",
-        "text": "If you are searching for exhibition stand manufacturers in Dubai or reliable exhibition stand fabrication companies in UAE, contact Professional Neon to discuss your project and receive a customized quotation through our [Contact Us page](/contact-us/)."
+        "type": "li",
+        "text": "Custom branded components"
+      },
+      {
+        "type": "li",
+        "text": "Finishing to the approved design"
       },
       {
         "type": "h3",
@@ -371,111 +383,163 @@ export const landingPages: LandingPage[] = [
       },
       {
         "type": "p",
-        "text": "Professional Neon can also support customized exhibition stand requirements, including modular display structures and larger exhibition booth concepts, according to project specifications."
+        "text": "Exhibiting more than once? Modular exhibition stands can be reconfigured and reused for different spaces. For a larger floor area, double decker exhibition stands can add room for meetings and hospitality."
       },
       {
         "type": "p",
-        "text": "Modular exhibition stands offer flexible display solutions for businesses participating in multiple exhibitions and trade shows. Their adaptable layouts can help businesses reuse and reconfigure display components for different exhibition spaces."
+        "text": "The choice depends on your calendar as much as your floor plan. A modular custom exhibition booth suits a company that appears at several shows with different stand sizes. A double decker concept suits a larger space where product displays downstairs and quieter conversations need to happen side by side. We develop concepts according to your project specifications."
       },
       {
-        "type": "p",
-        "text": "For larger exhibition spaces, double decker exhibition stands provide additional opportunities for product displays, private meeting areas, hospitality spaces and brand presentations."
+        "type": "li",
+        "text": "Modular display structures"
       },
       {
-        "type": "p",
-        "text": "Our team can help develop suitable exhibition concepts based on your available space, brand requirements and project budget."
+        "type": "li",
+        "text": "Adaptable layouts for repeat events"
+      },
+      {
+        "type": "li",
+        "text": "Private meeting areas"
+      },
+      {
+        "type": "li",
+        "text": "Hospitality and presentation spaces"
+      },
+      {
+        "type": "li",
+        "text": "Concepts to suit your space and budget"
       },
       {
         "type": "h3",
-        "text": "Exhibition Stand Installation & Project Management"
+        "text": "Installation & Project Management Without the Loose Ends"
       },
       {
         "type": "p",
-        "text": "A successful exhibition stand requires more than creative design and quality manufacturing. Professional installation, transportation and project coordination are equally important."
+        "text": "A good design still has to arrive, fit together and be ready for visitors. Our exhibition stand installation in Dubai covers on-site coordination to the agreed scope. We can also plan for dismantling after the event."
       },
       {
         "type": "p",
-        "text": "Professional Neon provides exhibition stand installation in Dubai and project management support to help businesses organize their exhibition requirements efficiently."
+        "text": "As an exhibition stand design and build company, we can stay with the project from production planning to on-site setup. Structure, graphics, finishing and lighting are checked against the approved design, so your team can turn its attention to visitors. The exact services depend on the scope agreed for your event."
       },
       {
-        "type": "p",
-        "text": "Our services can include transportation, booth assembly, on-site installation, branding placement, lighting coordination and final presentation checks, depending on the agreed project scope."
+        "type": "li",
+        "text": "Transportation"
       },
       {
-        "type": "p",
-        "text": "Our team pays close attention to structural components, finishing, graphics and overall presentation to ensure that the completed exhibition stand reflects the approved design."
+        "type": "li",
+        "text": "Booth assembly and installation"
       },
       {
-        "type": "p",
-        "text": "From initial planning and production coordination to on-site setup and dismantling, we aim to provide a smooth and organized exhibition project experience."
+        "type": "li",
+        "text": "Branding placement and lighting coordination"
       },
       {
-        "type": "p",
-        "text": "If you need a reliable exhibition stand installation company in Dubai, Professional Neon can help coordinate your project requirements."
+        "type": "li",
+        "text": "Final presentation checks"
+      },
+      {
+        "type": "li",
+        "text": "Dismantling"
       },
       {
         "type": "h2",
-        "text": "Exhibition Stand Contractor Serving Dubai, Sharjah & Abu Dhabi"
+        "text": "Exhibition Stands in Dubai, Sharjah & Abu Dhabi"
+      },
+      {
+        "type": "h3",
+        "text": "Wherever You Exhibit, Professional Neon Shows Up Ready"
       },
       {
         "type": "p",
-        "text": "Professional Neon provides exhibition stand design and fabrication services across the UAE, serving businesses in Dubai, Sharjah, Abu Dhabi and other locations."
+        "text": "As an exhibition stand contractor in Dubai, we work across the UAE. You might be preparing for an international trade fair in Dubai, a corporate exhibition in Abu Dhabi or a promotional event in Sharjah."
       },
       {
         "type": "p",
-        "text": "Whether you are preparing for an international trade fair in Dubai, a corporate exhibition in Abu Dhabi or a promotional event in Sharjah, our team works to understand your requirements and develop suitable exhibition solutions."
+        "text": "We serve these cities and other UAE locations. Share the venue and dates early, and we can plan exhibition stand installation in Dubai or elsewhere around your event."
+      },
+      {
+        "type": "h3",
+        "text": "One Team for the Whole Look"
       },
       {
         "type": "p",
-        "text": "Our experience in signage manufacturing, branding, fabrication and event production also allows us to support different aspects of exhibition presentation."
+        "text": "Our background in signage, branding, fabrication and event production supports our work as an exhibition stand manufacturer in Dubai, so the parts of your stand fit together."
       },
       {
         "type": "p",
-        "text": "From customized exhibition booths and branded backdrops to display structures and integrated visual branding, we provide solutions that help businesses present their brands professionally."
-      },
-      {
-        "type": "p",
-        "text": "Choose Professional Neon when looking for an experienced exhibition stand contractor in Dubai, offering customized exhibition stand design, manufacturing, fabrication and installation solutions across the UAE."
+        "text": "If you want an exhibition stand design company in Dubai that can also make your lettering, backdrops and displays, start with a conversation about your space."
       },
       {
         "type": "h2",
-        "text": "Why Choose Professional Neon for Exhibition Stand Design in Dubai?"
+        "text": "Why Choose a Professional Neon for Your Exhibition Stand?"
       },
       {
         "type": "li",
-        "text": "Customized exhibition stand design based on your brand identity."
+        "text": "A UAE exhibition stand contractor with industry experience since 2006"
       },
       {
         "type": "li",
-        "text": "Creative 3D exhibition booth concepts."
+        "text": "Custom designs based on your brand identity"
       },
       {
         "type": "li",
-        "text": "Professional exhibition stand fabrication and manufacturing."
+        "text": "3D concepts you can see before manufacturing"
       },
       {
         "type": "li",
-        "text": "Branding, graphics and illuminated display solutions."
+        "text": "Fabrication with CNC routing, laser cutting and printing"
       },
       {
         "type": "li",
-        "text": "Exhibition transportation and installation coordination."
+        "text": "Branding, graphics and illuminated displays"
       },
       {
         "type": "li",
-        "text": "Solutions for trade shows, corporate events and exhibitions."
+        "text": "Transport, installation and project coordination"
       },
       {
         "type": "li",
-        "text": "Project support across Dubai, Sharjah and Abu Dhabi."
+        "text": "Support in Dubai, Sharjah, Abu Dhabi and across the UAE"
       },
       {
         "type": "h2",
-        "text": "Looking for a professional exhibition stand builder in Dubai?"
+        "text": "Looking for an Exhibition Stand Builder in Dubai?"
       },
       {
         "type": "p",
-        "text": "Contact Professional Neon today to discuss your exhibition requirements and request a customized quotation. Let our team help you create an exhibition stand that attracts attention, represents your brand and makes a lasting impression."
+        "text": "Contact Professional Neon, your exhibition stand contractor in UAE, with your event date, stand size and ideas. We’ll discuss your requirements and prepare a customised quotation."
+      },
+      {
+        "type": "h2",
+        "text": "Who We Build Stands For"
+      },
+      {
+        "type": "li",
+        "text": "Exhibitors at trade shows: product displays and branded booths"
+      },
+      {
+        "type": "li",
+        "text": "Corporate teams: exhibition and event presentation"
+      },
+      {
+        "type": "li",
+        "text": "Brands launching products: focused display areas"
+      },
+      {
+        "type": "li",
+        "text": "Repeat exhibitors: modular, reusable layouts"
+      },
+      {
+        "type": "li",
+        "text": "Companies with large floor space: double decker concepts"
+      },
+      {
+        "type": "li",
+        "text": "Businesses meeting clients on site: hospitality and meeting areas"
+      },
+      {
+        "type": "li",
+        "text": "Event marketers: promotional backdrops and branding"
       }
     ],
     "specialize": "Exhibition Stand Design Company in Dubai",
@@ -874,599 +938,267 @@ export const landingPages: LandingPage[] = [
     "article": [
       {
         "type": "h2",
-        "text": "Fence Suppliers in Dubai – Complete Fencing & Hoarding Solutions in UAE"
-      },
-      {
-        "type": "h3",
-        "text": "Professional Fencing Manufacturer, Supplier & Installer in Dubai"
+        "text": "PVC Fencing in Dubai That Draws the Line Clearly"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted fencing company in Dubai, UAE, specializing in custom fencing design, fabrication, supply and installation. Established in 2006, we bring 20+ years of industry experience in delivering professional fencing, construction hoarding and perimeter protection solutions for businesses, contractors and construction projects across the UAE."
+        "text": "A site without a proper edge invites questions. Where can people walk? Where does the work begin? Who is allowed past this point? PVC fencing in Dubai answers them before anyone has to ask."
       },
       {
         "type": "p",
-        "text": "We are experienced in providing temporary fencing, PVC site fencing, construction site hoarding, branded advertising hoarding, metal fencing, security perimeter barriers, event fencing and crowd control solutions."
+        "text": "Professional Neon is a fencing company in Dubai, established in 2006. As a PVC fence supplier in the UAE, we design, fabricate, supply and install PVC fencing for contractors, developers, businesses and construction projects."
       },
       {
         "type": "p",
-        "text": "From temporary construction site fencing and portable fence panels to customized advertising hoarding and large-scale perimeter fencing projects, we provide complete fencing and hoarding solutions tailored to your project requirements, site conditions and branding needs."
-      },
-      {
-        "type": "p",
-        "text": "Whether you are looking for fence suppliers in Dubai, fencing contractors in Sharjah, temporary fence manufacturers in UAE or professional construction hoarding installation, Professional Neon delivers customized solutions with quality materials and professional workmanship."
-      },
-      {
-        "type": "p",
-        "text": "**Looking for reliable fence suppliers in Dubai? Contact Professional Neon today for a free consultation and quotation.**"
+        "text": "You may need to close off a work zone, separate people from a restricted area or give a project boundary a tidier face. Tell us how long the line is, where people need to get in and how you want it to look, and we’ll start from there."
       },
       {
         "type": "h2",
-        "text": "Our Complete Fencing & Hoarding Solutions in Dubai & UAE"
+        "text": "PVC Fencing Services in Dubai Planned Around Your Site"
       },
       {
         "type": "p",
-        "text": "We offer a comprehensive range of temporary fencing, construction hoarding, security fencing, advertising barriers and event perimeter protection solutions for construction sites, commercial developments, industrial facilities, infrastructure projects and public events."
+        "text": "A fence that looks simple on a drawing has to deal with a real site: entrances, corners, footpaths and vehicles coming and going. We look at your dimensions and site conditions before suggesting a system."
       },
       {
         "type": "p",
-        "text": "As a professional fencing supplier and hoarding manufacturer in UAE, we provide customized fencing systems for different commercial, industrial and construction applications."
-      },
-      {
-        "type": "h3",
-        "text": "1. Temporary Fencing & Construction Site Fencing"
+        "text": "How long you need it matters too. Temporary PVC fencing suits a boundary that has a job to do for a set period. Modular and removable panels are worth considering when the layout of your site is likely to change."
       },
       {
         "type": "p",
-        "text": "Secure your construction site and control site access with professionally designed temporary fencing solutions. We provide practical temporary fence panels and construction fencing systems for building projects, infrastructure developments, commercial properties and temporary site boundaries."
+        "text": "Then comes the face of the fence. Plain panels may be all you need. If the boundary looks onto a busy street, printed PVC fence panels can carry your logo, project details or a promotional message."
       },
       {
         "type": "p",
-        "text": "Our temporary fencing solutions help establish clear site perimeters, separate restricted areas and improve construction site organization."
+        "text": "With in-house fabrication, the fence and its branding can be planned together, so graphics are designed with the panels in mind."
       },
       {
         "type": "p",
-        "text": "**Our temporary fencing and construction site fencing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Construction Site Fencing"
-      },
-      {
-        "type": "li",
-        "text": "PVC Temporary Site Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Fence Panels"
-      },
-      {
-        "type": "li",
-        "text": "Portable Temporary Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Modular Temporary Fence Systems"
-      },
-      {
-        "type": "li",
-        "text": "Construction Boundary Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Perimeter Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Removable Site Fence Panels"
-      },
-      {
-        "type": "li",
-        "text": "Heavy-Duty Temporary Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Safety Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Construction Fence Suppliers"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Site Security Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Construction Project Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Building Site Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Fence Installation"
-      },
-      {
-        "type": "h3",
-        "text": "2. Construction Hoarding & Advertising Hoarding"
-      },
-      {
-        "type": "p",
-        "text": "Create a professional construction site appearance while promoting your brand with customized construction hoarding and advertising hoarding solutions."
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon provides branded hoarding panels, printed construction barriers and customized perimeter hoarding for construction companies, property developers, contractors and commercial projects."
-      },
-      {
-        "type": "p",
-        "text": "Our construction hoarding solutions help conceal construction areas, improve site presentation and transform project boundaries into effective advertising and branding spaces."
-      },
-      {
-        "type": "p",
-        "text": "**Our construction and advertising hoarding services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Branded Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Printed Hoarding Solutions"
-      },
-      {
-        "type": "li",
-        "text": "PVC Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Metal Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "ACP Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Custom Hoarding Fabrication"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Project Branding Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Perimeter Hoarding Systems"
-      },
-      {
-        "type": "li",
-        "text": "Construction Boundary Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Hoarding Installation"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Panel Manufacturing"
-      },
-      {
-        "type": "li",
-        "text": "Site Hoarding and Fencing Solutions"
-      },
-      {
-        "type": "h3",
-        "text": "3. Metal, Steel & Security Fencing"
-      },
-      {
-        "type": "p",
-        "text": "Protect commercial, industrial and construction properties with durable metal and security fencing solutions. We provide customized fencing options designed to establish secure boundaries and support different site protection requirements."
-      },
-      {
-        "type": "p",
-        "text": "Our metal fencing solutions are suitable for industrial facilities, warehouses, commercial properties, construction sites, factories and infrastructure developments."
-      },
-      {
-        "type": "p",
-        "text": "**Our metal and security fencing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Metal Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Steel Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Galvanized Steel Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Welded Mesh Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Chain Link Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Industrial Perimeter Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Security Perimeter Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Heavy-Duty Metal Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Boundary Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Metal Fence Fabrication"
-      },
-      {
-        "type": "li",
-        "text": "Metal Fence Panels"
-      },
-      {
-        "type": "li",
-        "text": "Industrial Security Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Metal Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Steel Fence Manufacturing"
-      },
-      {
-        "type": "li",
-        "text": "Protective Perimeter Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Security Barriers"
-      },
-      {
-        "type": "h3",
-        "text": "4. Perimeter Barriers & Site Protection Solutions"
-      },
-      {
-        "type": "p",
-        "text": "Improve site security and manage access with customized perimeter barriers and temporary protection systems. Our solutions are suitable for construction projects, commercial developments, industrial properties and restricted-access areas."
-      },
-      {
-        "type": "p",
-        "text": "We provide practical barriers to help organize work zones, separate pedestrian areas and establish controlled site boundaries."
-      },
-      {
-        "type": "p",
-        "text": "**Our perimeter barrier and site protection services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Security Perimeter Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Safety Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Pedestrian Safety Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Access Control Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Site Boundary Protection"
-      },
-      {
-        "type": "li",
-        "text": "Industrial Safety Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Portable Barrier Systems"
-      },
-      {
-        "type": "li",
-        "text": "Restricted Area Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Project Perimeter Protection"
-      },
-      {
-        "type": "li",
-        "text": "Construction Perimeter Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Security Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Construction Boundary Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Site Protection Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Heavy-Duty Perimeter Barriers"
-      },
-      {
-        "type": "h3",
-        "text": "5. Event Fencing & Crowd Control Barriers"
-      },
-      {
-        "type": "p",
-        "text": "Manage event spaces and improve crowd organization with professional event fencing and crowd control barrier solutions."
-      },
-      {
-        "type": "p",
-        "text": "We provide temporary fencing and barrier systems for exhibitions, concerts, festivals, corporate events, outdoor activities and public gatherings."
-      },
-      {
-        "type": "p",
-        "text": "Our event fencing solutions help organize pedestrian movement, establish designated areas and maintain organized event perimeters."
-      },
-      {
-        "type": "p",
-        "text": "**Our event fencing and crowd control services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Event Temporary Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Crowd Control Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Portable Event Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Event Perimeter Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Concert & Festival Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Event Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Pedestrian Control Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Event Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Crowd Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Event Safety Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Event Security Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Crowd Control Fence Panels"
-      },
-      {
-        "type": "li",
-        "text": "Portable Metal Event Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Event Fence Panels"
-      },
-      {
-        "type": "h3",
-        "text": "6. Site Branding, Printed Fencing & Project Hoarding"
-      },
-      {
-        "type": "p",
-        "text": "Promote your construction project and strengthen brand visibility with customized printed fencing, branded site barriers and project hoarding solutions."
-      },
-      {
-        "type": "p",
-        "text": "We combine practical site boundary solutions with professional graphics and advertising displays to create attractive and informative construction environments."
-      },
-      {
-        "type": "p",
-        "text": "Our customized branding solutions are suitable for real estate developers, construction companies, contractors, infrastructure projects and commercial developments."
-      },
-      {
-        "type": "p",
-        "text": "**Our site branding and printed fencing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Branded Construction Site Fencing"
-      },
-      {
-        "type": "li",
-        "text": "Printed Temporary Fence Panels"
-      },
-      {
-        "type": "li",
-        "text": "Custom Advertising Fence Panels"
-      },
-      {
-        "type": "li",
-        "text": "Project Branding Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Fence Branding"
-      },
-      {
-        "type": "li",
-        "text": "Printed Perimeter Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Developer & Contractor Branding"
-      },
-      {
-        "type": "li",
-        "text": "Custom Project Information Boards"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Advertising Displays"
-      },
-      {
-        "type": "li",
-        "text": "Branded PVC Fence Panels"
-      },
-      {
-        "type": "li",
-        "text": "Printed Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Project Advertising"
-      },
-      {
-        "type": "li",
-        "text": "Custom Fence Branding Solutions"
+        "text": "Our team supports you from fabrication to supply and PVC fencing installation in Dubai, subject to your project requirements."
       },
       {
         "type": "h2",
-        "text": "Why Choose Professional Neon for Fencing & Hoarding in Dubai?"
+        "text": "Choose the PVC Fencing Your Project Needs"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising combines industry experience, fabrication capabilities and practical project solutions to deliver reliable fencing and hoarding services."
+        "text": "As a PVC fence supplier in Dubai, we cover temporary site boundaries, branded panels and hoarding. Start with the job your fence has to do."
+      },
+      {
+        "type": "h3",
+        "text": "Temporary PVC Fencing That Keeps Sites in Order"
+      },
+      {
+        "type": "p",
+        "text": "Building work needs a clear perimeter. Our PVC temporary site fencing services help separate restricted areas and keep the site organised. It can be planned for building, infrastructure and commercial projects."
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2006, serving businesses and construction projects with professional advertising, fencing and site solutions."
+        "text": "PVC temporary site fencing"
       },
       {
         "type": "li",
-        "text": "**In-House Fabrication:** Custom design, fabrication and production for different fencing and hoarding requirements."
+        "text": "Temporary construction fence panels"
       },
       {
         "type": "li",
-        "text": "**Customized Solutions:** Fencing and hoarding systems tailored to project dimensions, site conditions and business requirements."
+        "text": "Portable and modular fence systems"
       },
       {
         "type": "li",
-        "text": "**Quality Materials:** PVC, metal, steel, ACP and other suitable materials for different applications."
+        "text": "Removable site fence panels"
       },
       {
         "type": "li",
-        "text": "**Complete Project Solutions:** From design and fabrication to supply and professional installation."
+        "text": "Temporary fence installation"
+      },
+      {
+        "type": "h3",
+        "text": "Boundary and Perimeter Fencing With a Clear Purpose"
+      },
+      {
+        "type": "p",
+        "text": "Some boundaries guide people, while others mark where access stops. We plan perimeter fencing around your layout and the way people move near it. This helps establish controlled, clearly defined site boundaries."
       },
       {
         "type": "li",
-        "text": "**Branded Hoarding Solutions:** Customized printed panels and advertising hoarding to improve project visibility."
+        "text": "Construction boundary fencing"
       },
       {
         "type": "li",
-        "text": "**Professional Installation:** Experienced installation support for construction, commercial and event projects."
+        "text": "Temporary perimeter fencing"
       },
       {
         "type": "li",
-        "text": "**UAE-Wide Service:** Serving Dubai, Sharjah, Abu Dhabi and other Emirates."
+        "text": "Building site fencing"
+      },
+      {
+        "type": "li",
+        "text": "Construction project fencing"
+      },
+      {
+        "type": "li",
+        "text": "Site boundary protection"
+      },
+      {
+        "type": "h3",
+        "text": "Branded PVC Fence Panels People Actually Notice"
+      },
+      {
+        "type": "p",
+        "text": "A long, blank fence is a missed chance to introduce yourself. Branded PVC fence panels can show who is building and what is coming. Developers and contractors can use them to make the project easier to recognise."
+      },
+      {
+        "type": "li",
+        "text": "Printed temporary fence panels"
+      },
+      {
+        "type": "li",
+        "text": "Developer and contractor branding"
+      },
+      {
+        "type": "li",
+        "text": "Custom advertising fence panels"
+      },
+      {
+        "type": "li",
+        "text": "Construction site graphics"
+      },
+      {
+        "type": "li",
+        "text": "Project information boards"
+      },
+      {
+        "type": "h3",
+        "text": "PVC Hoarding Fence for a More Covered Boundary"
+      },
+      {
+        "type": "p",
+        "text": "When you want construction areas out of view, PVC hoarding panels are an option. A PVC hoarding fence helps improve how the site looks from outside. Printed panels can also turn the boundary into advertising space."
+      },
+      {
+        "type": "li",
+        "text": "PVC hoarding panels"
+      },
+      {
+        "type": "li",
+        "text": "Printed construction hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Custom hoarding fabrication"
+      },
+      {
+        "type": "li",
+        "text": "Perimeter hoarding systems"
+      },
+      {
+        "type": "li",
+        "text": "Construction hoarding installation"
       },
       {
         "type": "h2",
-        "text": "Professional Fence Supplier & Hoarding Company Serving Dubai, Sharjah & UAE"
+        "text": "PVC Fence Suppliers Serving Dubai, Sharjah & Abu Dhabi"
+      },
+      {
+        "type": "h3",
+        "text": "Where Your Fence Can Go"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is committed to providing customized fencing and hoarding solutions that help businesses protect project boundaries, organize construction sites and improve brand visibility."
+        "text": "As a PVC fence supplier in the UAE, we serve Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, subject to project requirements."
       },
       {
         "type": "p",
-        "text": "Whether you require temporary construction fencing, PVC site fencing, branded construction hoarding, metal fencing, security perimeter barriers or event crowd control solutions, our team can assist with your project requirements from concept to completion."
+        "text": "You might be securing the edge of a building project in Dubai, organising a work zone at a Sharjah property or branding a development boundary in Abu Dhabi. Share the location and measurements, and we’ll plan from there."
+      },
+      {
+        "type": "h3",
+        "text": "What to Send for a Quote"
       },
       {
         "type": "p",
-        "text": "We work with construction companies, property developers, contractors, industrial businesses, event organizers and commercial establishments to deliver practical fencing and hoarding solutions."
+        "text": "A few details help us plan your PVC fencing installation in Dubai."
       },
       {
         "type": "p",
-        "text": "As a fencing supplier serving Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, we support projects throughout the UAE, subject to project requirements."
+        "text": "Send your site location, approximate fence length and preferred height. Tell us where access is needed, how long the fence should stay and whether you want printed branding."
+      },
+      {
+        "type": "p",
+        "text": "A site plan or photos will help. If you don’t have every measurement yet, share what you know."
       },
       {
         "type": "h2",
-        "text": "Get a Free Quote for Fencing & Hoarding in Dubai"
+        "text": "Why Choose Professional Neon for PVC Fencing in UAE?"
+      },
+      {
+        "type": "li",
+        "text": "Experience in the industry since 2006"
+      },
+      {
+        "type": "li",
+        "text": "PVC fencing tailored to your project and site conditions"
+      },
+      {
+        "type": "li",
+        "text": "In-house design, fabrication and production"
+      },
+      {
+        "type": "li",
+        "text": "Supply and professional installation support"
+      },
+      {
+        "type": "li",
+        "text": "Printed and branded fence panel options"
+      },
+      {
+        "type": "li",
+        "text": "Solutions for contractors, developers and commercial businesses"
+      },
+      {
+        "type": "li",
+        "text": "UAE-wide service, including Dubai, Sharjah and Abu Dhabi"
+      },
+      {
+        "type": "h3",
+        "text": "Looking for PVC Fence Suppliers in Dubai?"
       },
       {
         "type": "p",
-        "text": "Looking for professional fence suppliers or construction hoarding contractors in Dubai?"
+        "text": "Contact Professional Neon, your PVC fence supplier in UAE, for a free consultation and quotation. Tell us what you need to enclose, and we’ll help you plan the fence around it."
       },
       {
-        "type": "p",
-        "text": "Contact Professional Neon Advertising today for customized fencing, temporary site fencing, construction hoarding, advertising barriers and perimeter protection solutions."
+        "type": "h2",
+        "text": "Who We Fence For in Dubai and UAE"
       },
       {
-        "type": "p",
-        "text": "Share your project requirements, site dimensions and preferred fencing specifications with our team to receive professional assistance and a customized quotation."
+        "type": "li",
+        "text": "Construction companies: site perimeters and work zones"
       },
       {
-        "type": "p",
-        "text": "**Professional Neon Advertising – Your Trusted Fencing & Hoarding Partner in UAE.**"
+        "type": "li",
+        "text": "Contractors: temporary and removable fence panels"
+      },
+      {
+        "type": "li",
+        "text": "Property developers: branded project boundaries"
+      },
+      {
+        "type": "li",
+        "text": "Infrastructure projects: temporary site fencing"
+      },
+      {
+        "type": "li",
+        "text": "Industrial businesses: separation of restricted areas"
+      },
+      {
+        "type": "li",
+        "text": "Commercial establishments: boundary and printed fencing"
+      },
+      {
+        "type": "li",
+        "text": "Event organisers: temporary fencing to mark out event areas"
       }
     ],
     "specialize": "Comprehensive Signage Advertising Solutions",
@@ -1596,363 +1328,247 @@ export const landingPages: LandingPage[] = [
     "article": [
       {
         "type": "h2",
-        "text": "Signage Company in Dubai – Complete Signage Solutions in UAE"
-      },
-      {
-        "type": "h3",
-        "text": "Professional Signage Manufacturer, Supplier & Installer in Dubai"
+        "text": "Leading Exhibition Stand Contractor in UAE"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted signage company in Dubai, UAE, specializing in custom signage design, manufacturing, fabrication and installation. Established in 2006, we bring 20+ years of industry experience in delivering innovative signage and advertising solutions for businesses across the UAE."
+        "text": "Maybe you're opening a café and the shopfront is still blank. Maybe visitors keep stopping at your reception to ask where to go, or one of your illuminated signs has gone dark and you notice it every evening. If you're searching for a signage company in Dubai, it probably started with a moment like that."
       },
       {
         "type": "p",
-        "text": "We specialize in 3D letter signage, illuminated signs, LED displays, neon signs, building facade signage, rooftop signs, pylon signs, wayfinding systems, corporate branding and industrial safety signage."
+        "text": "Professional Neon Advertising have been making signs since 2006, and we like to begin with simple questions. Where will people see it from? Will they be walking or driving? Does it need to work after dark? Your answers help decide whether you need 3D letter signage, LED displays, neon signs, building facade signage, pylon signs or clear wayfinding signage."
       },
       {
         "type": "p",
-        "text": "From customized business signs to large-scale commercial building signage, we provide complete signage solutions tailored to your brand identity, architectural requirements and business needs."
-      },
-      {
-        "type": "p",
-        "text": "Whether you need a signage manufacturer in Dubai, a custom signboard supplier in Sharjah or professional signage installation anywhere in the UAE, Professional Neon delivers creative designs, quality materials and professional workmanship."
-      },
-      {
-        "type": "p",
-        "text": "**Looking for a reliable signage company in Dubai? Contact Professional Neon today for a free consultation and quotation.**"
+        "text": "Then we get to work. As a signage supplier in Dubai and the UAE, with our own factory in Sharjah, we handle custom signage design, fabrication and signage installation. Whether you need a shopfront sign or a custom signboard supplier in Sharjah, a photo of the wall and a rough idea are a good place to start."
       },
       {
         "type": "h2",
-        "text": "Our Complete Signage Solutions in Dubai & UAE"
+        "text": "Custom Signage Design & Manufacturing in Dubai"
       },
       {
         "type": "p",
-        "text": "We offer a comprehensive range of indoor, outdoor, illuminated and architectural signage solutions for commercial buildings, retail outlets, offices, restaurants, hotels, shopping malls, construction projects and industrial facilities."
-      },
-      {
-        "type": "h3",
-        "text": "1. 3D Letters & Illuminated Signage"
+        "text": "Every sign starts with your site. A restaurant on a busy road needs something drivers can read in seconds, while an office reception can reward a closer look. We learn about your brand thoroughly then your building and your budget first, and then comes the design of a custom signage that fits all three."
       },
       {
         "type": "p",
-        "text": "Create a strong brand presence with premium-quality 3D letter signage and illuminated signs. We manufacture customized dimensional letters using acrylic, stainless steel, aluminum, brass and other suitable materials."
+        "text": "Letters are a big part of what we do. We make 3D channel letters that are front-lit, halo-lit, dual-lit or trimless, along with acrylic, stainless steel, aluminum and brass lettering. For shopfront signage, you can choose unlimited options like a mirror, brushed, gold or bronze look, or edge-lit and push-through acrylic."
       },
       {
         "type": "p",
-        "text": "Our 3D signage solutions are ideal for building facades, shopfronts, corporate offices, reception areas, retail stores and commercial establishments."
+        "text": "For brands and companies that want to glow, we offer glass neon signs, LED neon flex, LED screens, ticker signs and programmable menu boards. Outdoors, our work covers rooftop signs, building facade signage, lightboxes, pylon signs and totems, sized and positioned around how people approach your building."
       },
       {
         "type": "p",
-        "text": "**Our 3D letter and illuminated signage services include:**"
-      },
-      {
-        "type": "li",
-        "text": "3D Channel Letters (Front-lit, Backlit/Halo-lit, Dual-lit and Trimless)"
-      },
-      {
-        "type": "li",
-        "text": "3D Acrylic Letters"
-      },
-      {
-        "type": "li",
-        "text": "3D Stainless Steel Letters (Mirror, Brushed and PVC Gold/Bronze Finishes)"
-      },
-      {
-        "type": "li",
-        "text": "3D Aluminum & Brass Letters"
-      },
-      {
-        "type": "li",
-        "text": "Edge-Lit Signage"
-      },
-      {
-        "type": "li",
-        "text": "Push-Through Acrylic Signage"
-      },
-      {
-        "type": "li",
-        "text": "Reverse-Lit / Halo Signage"
-      },
-      {
-        "type": "h3",
-        "text": "2. Neon & LED Signage"
+        "text": "Some signs are there to guide and protect. We produce wayfinding signage, lobby directories, room nameplates, parking signs, fire exit maps and hazard warnings. Inside your business, we also take care of reception logos, wall graphics and glass frosting."
       },
       {
         "type": "p",
-        "text": "Enhance your brand visibility with modern neon and LED signage. We provide customized illuminated signs, digital displays and LED advertising solutions for indoor and outdoor applications."
-      },
-      {
-        "type": "p",
-        "text": "Our LED signage solutions help businesses attract attention, communicate promotions and create impressive visual experiences."
-      },
-      {
-        "type": "p",
-        "text": "**Our neon and LED signage services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Glass Neon Signs"
-      },
-      {
-        "type": "li",
-        "text": "LED Neon Flex Signs"
-      },
-      {
-        "type": "li",
-        "text": "3D LED Digital Displays"
-      },
-      {
-        "type": "li",
-        "text": "Indoor & Outdoor LED Screens"
-      },
-      {
-        "type": "li",
-        "text": "LED Message Boards / Ticker Signs"
-      },
-      {
-        "type": "li",
-        "text": "Programmable Menu Boards"
-      },
-      {
-        "type": "h3",
-        "text": "3. Building Facade & Outdoor Signage"
-      },
-      {
-        "type": "p",
-        "text": "Make your business stand out with professionally designed outdoor signage and architectural building signs. We manufacture and install durable external signage solutions that improve visibility and strengthen your corporate identity."
-      },
-      {
-        "type": "p",
-        "text": "Our outdoor signage is suitable for commercial towers, shopping centres, hotels, retail outlets, restaurants, industrial facilities and large-scale developments."
-      },
-      {
-        "type": "p",
-        "text": "**Our building facade and outdoor signage services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Rooftop Signage"
-      },
-      {
-        "type": "li",
-        "text": "Building Facade Signage"
-      },
-      {
-        "type": "li",
-        "text": "ACP / Cladding Fascia Signs"
-      },
-      {
-        "type": "li",
-        "text": "Shopfront / Storefront Signage"
-      },
-      {
-        "type": "li",
-        "text": "Lightboxes / Flex Face & Backlit Signs"
-      },
-      {
-        "type": "li",
-        "text": "Projecting / Blade Signs"
-      },
-      {
-        "type": "li",
-        "text": "Awning & Canopy Signage"
-      },
-      {
-        "type": "li",
-        "text": "Billboards & Spectaculars"
-      },
-      {
-        "type": "h3",
-        "text": "4. Pylons, Totems & Wayfinding Signage"
-      },
-      {
-        "type": "p",
-        "text": "Improve navigation and business visibility with customized pylon signs, monument signs, totem towers and directional signage."
-      },
-      {
-        "type": "p",
-        "text": "We design and manufacture freestanding signage and wayfinding systems for commercial properties, business parks, shopping malls, hospitals, hotels, residential communities and industrial facilities."
-      },
-      {
-        "type": "p",
-        "text": "**Our pylon, totem and wayfinding signage services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Pylon Signs / Monument Signs"
-      },
-      {
-        "type": "li",
-        "text": "Totem Signs / Freestanding Towers"
-      },
-      {
-        "type": "li",
-        "text": "Wayfinding Signage"
-      },
-      {
-        "type": "li",
-        "text": "Directional & Arrow Signage"
-      },
-      {
-        "type": "li",
-        "text": "Directory Boards / Lobby Directories"
-      },
-      {
-        "type": "li",
-        "text": "Room Nameplates & Door Signs"
-      },
-      {
-        "type": "li",
-        "text": "Parking & Traffic Signage"
-      },
-      {
-        "type": "h3",
-        "text": "5. Interior, Corporate & Retail Signage"
-      },
-      {
-        "type": "p",
-        "text": "Create an attractive and professional environment with customized indoor signage, office branding and retail display solutions."
-      },
-      {
-        "type": "p",
-        "text": "From reception logos and feature walls to glass frosting, wall graphics and promotional displays, we help businesses maintain a consistent and professional brand identity."
-      },
-      {
-        "type": "p",
-        "text": "**Our interior, corporate and retail signage services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Reception & Feature Wall Signage"
-      },
-      {
-        "type": "li",
-        "text": "Office Branding & Wall Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Glass Frosting & Privacy Decals"
-      },
-      {
-        "type": "li",
-        "text": "A-Frames & Pavement Signs"
-      },
-      {
-        "type": "li",
-        "text": "Hanging / Suspended Signs"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition & Event Backdrops"
-      },
-      {
-        "type": "h3",
-        "text": "6. Safety, Compliance & Industrial Signage"
-      },
-      {
-        "type": "p",
-        "text": "Promote workplace safety and improve site communication with professionally designed safety, compliance and industrial signage."
-      },
-      {
-        "type": "p",
-        "text": "We provide durable and clearly visible signage for construction sites, factories, warehouses, commercial buildings, industrial facilities and infrastructure projects."
-      },
-      {
-        "type": "p",
-        "text": "**Our safety, compliance and industrial signage services include:**"
-      },
-      {
-        "type": "li",
-        "text": "HSE / Safety Signage"
-      },
-      {
-        "type": "li",
-        "text": "Fire Exit & Evacuation Maps"
-      },
-      {
-        "type": "li",
-        "text": "Hazard & Warning Signs"
-      },
-      {
-        "type": "li",
-        "text": "Site Hoarding & Perimeter Signage"
-      },
-      {
-        "type": "li",
-        "text": "Asset & Equipment ID Tags"
+        "text": "Our Sharjah signage supplier factory is equipped for CNC routing, laser cutting, water-jet cutting and large-format printing. From there, our team delivers signage installation in Dubai and across the UAE. And when an existing sign needs attention, we provide signage maintenance too."
       },
       {
         "type": "h2",
-        "text": "Why Choose Professional Neon for Signage in Dubai?"
+        "text": "Our Signage Design & Fabrication Services"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising combines creativity, technical expertise and industry experience to deliver high-quality signage solutions."
+        "text": "As a full-service signage company in Dubai, Professional Neon provides custom signage design, manufacturing, fabrication and installation. Our signage services cover indoor and outdoor signage work for shops, offices, hotels, malls and industrial facilities. Choose the category below that fits your project."
+      },
+      {
+        "type": "h3",
+        "text": "3D Letters & Illuminated Signage"
+      },
+      {
+        "type": "p",
+        "text": "Raised letters give your business name depth and presence. They suit building facades, shopfronts, corporate offices and reception areas. We make them to match your brand, with a choice of materials, finishes and lighting styles."
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2006, serving businesses with professional signage and advertising solutions."
+        "text": "Front-lit, halo-lit, dual-lit and trimless channel letters"
       },
       {
         "type": "li",
-        "text": "**Complete Signage Manufacturing:** Design, fabrication, production and installation under one roof."
+        "text": "3D acrylic, aluminum and brass letters"
       },
       {
         "type": "li",
-        "text": "**Custom Signage Solutions:** Tailored designs to match your brand, building and business requirements."
+        "text": "Stainless steel letters in mirror or brushed finishes"
       },
       {
         "type": "li",
-        "text": "**Quality Materials:** Acrylic, stainless steel, aluminum, brass, LED and other suitable materials."
+        "text": "PVC gold and bronze finishes"
       },
       {
         "type": "li",
-        "text": "**Indoor & Outdoor Expertise:** Signage solutions for different commercial and industrial environments."
+        "text": "Edge-lit and push-through acrylic signage"
+      },
+      {
+        "type": "h3",
+        "text": "Neon & LED Signage"
+      },
+      {
+        "type": "p",
+        "text": "Neon and LED signs help your business get noticed indoors and out. Choose a fixed neon design for character, or a digital display for messages that change. Both can be planned around your space and what you want to promote."
       },
       {
         "type": "li",
-        "text": "**Professional Installation:** Experienced installation teams for various signage applications."
+        "text": "Glass neon signs"
       },
       {
         "type": "li",
-        "text": "**UAE-Wide Service:** Serving Dubai, Sharjah, Abu Dhabi and other Emirates."
+        "text": "LED neon flex signs"
+      },
+      {
+        "type": "li",
+        "text": "Indoor and outdoor LED screens"
+      },
+      {
+        "type": "li",
+        "text": "3D LED digital displays"
+      },
+      {
+        "type": "li",
+        "text": "Ticker signs and programmable menu boards"
+      },
+      {
+        "type": "h3",
+        "text": "Building Facade & Outdoor Signage"
+      },
+      {
+        "type": "p",
+        "text": "Outdoor signs need to be clear from the street and suited to the building. Our work covers commercial towers, shopping centres, hotels, restaurants and industrial sites. We use weather-resistant materials and finishes made for heat, dust and humidity."
+      },
+      {
+        "type": "li",
+        "text": "Rooftop and building facade signage"
+      },
+      {
+        "type": "li",
+        "text": "ACP cladding fascia and shopfront signs"
+      },
+      {
+        "type": "li",
+        "text": "Lightboxes and projecting blade signs"
+      },
+      {
+        "type": "li",
+        "text": "Pylon, monument and totem signs"
+      },
+      {
+        "type": "li",
+        "text": "Billboards, awnings and canopy signage"
+      },
+      {
+        "type": "h3",
+        "text": "Wayfinding, Interior & Safety Signage"
+      },
+      {
+        "type": "p",
+        "text": "Clear signs help visitors find their way and keep people informed on site. Inside your business, branding and wall graphics create a consistent look. For warehouses, factories and construction sites, we provide safety and compliance signage."
+      },
+      {
+        "type": "li",
+        "text": "Directional signs and lobby directories"
+      },
+      {
+        "type": "li",
+        "text": "Room nameplates, door and parking signs"
+      },
+      {
+        "type": "li",
+        "text": "Reception signage, wall graphics and glass frosting"
+      },
+      {
+        "type": "li",
+        "text": "HSE, hazard and warning signs"
+      },
+      {
+        "type": "li",
+        "text": "Fire exit and evacuation maps"
       },
       {
         "type": "h2",
-        "text": "Professional Signage Manufacturer & Supplier Serving UAE"
+        "text": "Professional Signage Suppliers in Dubai, Sharjah & Abu Dhabi"
+      },
+      {
+        "type": "h3",
+        "text": "Why Choose Professional Neon for Signage in Dubai"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is committed to delivering innovative signage solutions that help businesses improve visibility, attract customers and build stronger brand identities."
+        "text": "Signage design to installation, one team. A drawing can look right on screen and still be hard to build or fit. As a signage supplier in Dubai and the UAE, we design, make and install, so those questions can be raised early and you have one company to call."
       },
       {
         "type": "p",
-        "text": "Whether you require illuminated 3D letters, LED displays, building facade signage, rooftop signs, pylon towers, corporate branding or industrial safety signs, our team can provide customized solutions from concept to completion."
+        "text": "Custom signage made for your site. 3D letter signage with a halo-lit finish can suit a hotel entrance, while a roadside business may need pylon signs that read at speed. We weigh viewing distance, surroundings and budget before recommending an option."
       },
       {
         "type": "p",
-        "text": "We proudly serve businesses across Dubai, Sharjah, Abu Dhabi and the wider UAE."
+        "text": "Signage maintenance after installation. Outdoor signage faces heat, dust and humidity, and illuminated signs can need attention over time. We maintain existing signs, so you have somewhere to turn when something stops looking its best."
+      },
+      {
+        "type": "p",
+        "text": "Room to grow. Today you may need shopfront signage; later it could be vehicle branding, a hoarding or an exhibition stand. A signage company in Dubai that handles these too makes it easier to keep your branding consistent."
+      },
+      {
+        "type": "h3",
+        "text": "Before You Request a Quote for Your Custom Signage"
+      },
+      {
+        "type": "p",
+        "text": "Two signs with the same name on them can cost very different amounts. This section explains why, so you know what you're comparing when quotes arrive and where you can adjust to suit your budget."
+      },
+      {
+        "type": "p",
+        "text": "Size and height. A larger sign uses more material, and a higher one can need special access equipment to install. Bigger isn't always better if people will read it from a few steps away."
+      },
+      {
+        "type": "p",
+        "text": "Sign Lighting. A non-lit sign, front-lit letters and a halo effect are built differently. Decide whether you need the sign to work after dark before paying for light."
+      },
+      {
+        "type": "p",
+        "text": "Material and finish. Acrylic, aluminum, stainless steel and brass each give a different look. If one is beyond your budget, ask what else could achieve a similar effect."
+      },
+      {
+        "type": "p",
+        "text": "What the quote includes. Check whether design, fabrication, installation, approvals and maintenance are covered or charged separately. A lower figure may simply leave something out."
+      },
+      {
+        "type": "p",
+        "text": "Not sure what you need? Contact Professional Neon for a free consultation and quotation, and tell us the budget you want to work within."
       },
       {
         "type": "h2",
-        "text": "Get a Free Quote for Custom Signage in Dubai"
+        "text": "Businesses We Serve with Signage Company in Dubai"
       },
       {
-        "type": "p",
-        "text": "Looking for a professional signage company in Dubai?"
+        "type": "li",
+        "text": "Retail stores and shopping malls: shopfront signs and lightboxes"
       },
       {
-        "type": "p",
-        "text": "Contact Professional Neon Advertising today for expert advice, customized signage design, manufacturing and installation."
+        "type": "li",
+        "text": "Restaurants: illuminated signs and programmable menu boards"
       },
       {
-        "type": "p",
-        "text": "Share your project requirements with our team and let us help you create impactful signage for your business."
+        "type": "li",
+        "text": "Corporate offices: reception logos, wall graphics and door signs"
       },
       {
-        "type": "p",
-        "text": "**Professional Neon Advertising – Your Trusted Signage Partner in UAE.**"
+        "type": "li",
+        "text": "Hotels: facade signage and wayfinding"
+      },
+      {
+        "type": "li",
+        "text": "Hospitals: directional signs and lobby directories"
+      },
+      {
+        "type": "li",
+        "text": "Construction sites: hoarding and safety signage"
+      },
+      {
+        "type": "li",
+        "text": "Factories and warehouses: hazard signs and equipment ID tags"
       }
     ],
     "specialize": "🏗️ Beyond Signage – Complete Advertising Solutions",
@@ -2113,343 +1729,271 @@ export const landingPages: LandingPage[] = [
     "article": [
       {
         "type": "h2",
-        "text": "Professional Event Production & Event Setup Services in Dubai"
+        "text": "Professional Neon: The Event Production Company Behind the Moment"
       },
       {
         "type": "p",
-        "text": "Make every event memorable with Professional Neon, an experienced event production company in Dubai providing creative event setup, event branding, stage production, backdrop fabrication and audiovisual solutions across the UAE."
+        "text": "Your guests won’t remember the run sheet. They’ll remember what they walked into. As an event production company in Dubai, Professional Neon builds that first view: the backdrop behind your speaker, the stage under the lights and the branding people stand beside for photos."
       },
       {
         "type": "p",
-        "text": "Established in 2006, we bring 20+ years of industry experience in signage, advertising, event production and branding solutions. Our team combines creative ideas, professional fabrication and technical expertise to deliver customized event setups that bring your brand to life."
+        "text": "We’ve worked in signage and advertising since 2006, and we bring printing, fabrication and branding to corporate events, product launches, conferences, exhibitions and promotions."
       },
       {
         "type": "p",
-        "text": "From corporate events and product launches to conferences, exhibitions and promotional events, we provide complete event production solutions designed to create a professional and memorable experience."
-      },
-      {
-        "type": "p",
-        "text": "Whether you need a branded event backdrop, customized stage setup, promotional display or complete event branding solution, Professional Neon is your trusted event production partner in Dubai."
-      },
-      {
-        "type": "p",
-        "text": "**From creative concepts to professional production and installation, we help bring your events to life.**"
+        "text": "Tell us what the occasion is, where it’s happening and what you want people to leave remembering. A useful event contractor in Dubai starts there, not with a catalogue."
       },
       {
         "type": "h2",
-        "text": "Leading Event Production Company in Dubai"
+        "text": "Custom Event Setup, Planned Around Your Venue"
       },
       {
         "type": "p",
-        "text": "Professional Neon is a trusted event production company in Dubai, specializing in customized event setups, stage branding, event backdrops, promotional displays and complete event production support."
+        "text": "A hotel ballroom, an exhibition hall and an office foyer each ask for something different. We begin with your event concept, brand guidelines, venue dimensions and technical needs."
       },
       {
         "type": "p",
-        "text": "We understand that every event is an opportunity to showcase your brand, connect with your audience and create a lasting impression. Our team works closely with clients to understand their event objectives, branding requirements, venue specifications and production needs."
+        "text": "Then we shape the space. As an event setup company in Dubai, we look at what guests see on arrival, where eyes should go during the programme and where people are likely to gather."
       },
       {
         "type": "p",
-        "text": "As an experienced event contractor in Dubai, we focus on delivering creative, functional and visually appealing event environments that represent your business professionally."
+        "text": "Stages, media walls, displays and signs are planned as one look, so your brand doesn’t change style from one corner of the room to another."
       },
       {
         "type": "p",
-        "text": "Our event production capabilities combine signage, printing, fabrication and branding expertise to provide customized solutions for corporate functions, conferences, exhibitions, product launches and promotional campaigns."
+        "text": "Screens and lights need a place in that plan too. We can bring audiovisual equipment rental in Dubai into the setup according to your project requirements."
+      },
+      {
+        "type": "p",
+        "text": "Once the design is agreed, our event fabrication and installation support takes it from drawings to the venue."
       },
       {
         "type": "h2",
-        "text": "Custom Event Setup & Production Solutions"
+        "text": "Professional Neon’s Event Production & Setup Services"
       },
       {
         "type": "p",
-        "text": "Professional Neon provides customized event setup services in Dubai, helping businesses create attractive and professionally branded event spaces."
+        "text": "As an event setup company in Dubai, we work on everything from a single branded wall to a full stage environment. Choose the part of your event you need help with."
+      },
+      {
+        "type": "h3",
+        "text": "Corporate, Conference & Exhibition Setups"
       },
       {
         "type": "p",
-        "text": "Our process begins with understanding your event concept, branding guidelines, venue dimensions and technical requirements. We then develop suitable production solutions to transform your ideas into impressive event environments."
+        "text": "A conference, an award night and a trade show don’t share the same mood, but each should look unmistakably like your company. Our corporate event setup in Dubai covers seminars, business meetings, ceremonies and company functions."
       },
       {
         "type": "p",
-        "text": "Our customized event setup solutions can include:"
+        "text": "For exhibitions and gatherings, we create counters, booth structures and displays that give your team somewhere to present products and start conversations. Theme, brand identity and venue requirements guide the design."
       },
       {
         "type": "li",
-        "text": "Corporate event setups and branded environments."
+        "text": "Branded corporate environments"
       },
       {
         "type": "li",
-        "text": "Custom event backdrops and media walls."
+        "text": "Conference and seminar setups"
       },
       {
         "type": "li",
-        "text": "Stage branding and promotional displays."
+        "text": "Award ceremony displays"
       },
       {
         "type": "li",
-        "text": "Exhibition and conference setups."
+        "text": "Exhibition booth structures"
       },
       {
         "type": "li",
-        "text": "Product launch event branding."
+        "text": "Promotional counters and event signage"
       },
       {
-        "type": "li",
-        "text": "Customized display structures and signage."
-      },
-      {
-        "type": "li",
-        "text": "Event graphics and large-format printing."
-      },
-      {
-        "type": "li",
-        "text": "Audio visual and lighting integration."
+        "type": "h3",
+        "text": "Backdrops & Media Walls Made for the Camera"
       },
       {
         "type": "p",
-        "text": "From small corporate functions to large promotional events, we provide event production support tailored to your requirements."
+        "text": "The backdrop is often what travels furthest, through speaker photos, guest selfies and event coverage. It needs a clean layout and branding that stays readable in a crowded frame."
+      },
+      {
+        "type": "p",
+        "text": "We provide event backdrop printing in Dubai using large-format printing and custom fabrication. Designs can suit a formal conference stage, a launch or a relaxed photo corner."
+      },
+      {
+        "type": "li",
+        "text": "Corporate and conference backdrops"
+      },
+      {
+        "type": "li",
+        "text": "Stage backdrop design and printing"
+      },
+      {
+        "type": "li",
+        "text": "Media walls and branded photo walls"
+      },
+      {
+        "type": "li",
+        "text": "Step-and-repeat backdrops"
+      },
+      {
+        "type": "li",
+        "text": "Promotional display graphics"
+      },
+      {
+        "type": "h3",
+        "text": "Stages, 3D Sets & Branding That Hold Attention"
+      },
+      {
+        "type": "p",
+        "text": "The stage tells guests where to look. Our stage setup and branding in Dubai combines backdrops, panels, structures and graphics to suit speakers, performers and audiences."
+      },
+      {
+        "type": "p",
+        "text": "To carry the idea beyond the stage, we can add freestanding logos, 3D lettering, neon, flags and floor graphics. Wayfinding helps guests move through the venue with less guesswork."
+      },
+      {
+        "type": "li",
+        "text": "Custom stages and podiums"
+      },
+      {
+        "type": "li",
+        "text": "Entrance arches and 3D set pieces"
+      },
+      {
+        "type": "li",
+        "text": "Freestanding logos and 3D lettering"
+      },
+      {
+        "type": "li",
+        "text": "Neon, flags and floor graphics"
+      },
+      {
+        "type": "li",
+        "text": "LED screen framing and venue wayfinding"
+      },
+      {
+        "type": "h3",
+        "text": "AV, Fabrication & On-Site Delivery"
+      },
+      {
+        "type": "p",
+        "text": "A strong design still has to work on the day. We offer audiovisual equipment rental in Dubai, including screens, display systems, sound and lighting, according to your specifications."
+      },
+      {
+        "type": "p",
+        "text": "Our event fabrication and installation support can cover production coordination, transport, on-site setup and dismantling. Materials, finishes and branding placement are checked against the agreed requirements."
+      },
+      {
+        "type": "li",
+        "text": "LED screens and display systems"
+      },
+      {
+        "type": "li",
+        "text": "Sound and lighting"
+      },
+      {
+        "type": "li",
+        "text": "Custom structures and printed panels"
+      },
+      {
+        "type": "li",
+        "text": "Transport and installation"
+      },
+      {
+        "type": "li",
+        "text": "Project coordination and dismantling"
       },
       {
         "type": "h2",
-        "text": "Our Event Production & Setup Services"
-      },
-      {
-        "type": "p",
-        "text": "As a professional event setup company in Dubai, Professional Neon provides a range of services to support different event production and branding requirements."
+        "text": "Event Production in Dubai, Sharjah & Abu Dhabi"
       },
       {
         "type": "h3",
-        "text": "Corporate Event Setup & Branding"
+        "text": "Wherever You Host, Professional Neon Sets the Scene"
       },
       {
         "type": "p",
-        "text": "Corporate events require professional presentation and consistent branding. We provide corporate event setup services in Dubai, helping businesses create branded environments for conferences, business meetings, award ceremonies, seminars and company functions."
+        "text": "It might be a conference in Dubai, a product launch in Abu Dhabi or a promotion in Sharjah. We also take on project requirements elsewhere in the UAE, depending on the scope."
       },
       {
         "type": "p",
-        "text": "Our solutions include branded backdrops, stage graphics, promotional displays, media walls, signage and customized event structures."
-      },
-      {
-        "type": "p",
-        "text": "We carefully consider your brand identity, event theme and venue requirements to create a professional environment that represents your company."
+        "text": "Share the venue, date and floor plan so production can be planned around the real space."
       },
       {
         "type": "h3",
-        "text": "Event Backdrop Design & Printing"
+        "text": "One Event Manager and Partner for the Look of Your Event"
       },
       {
         "type": "p",
-        "text": "A professionally designed event backdrop helps establish your brand presence and creates an attractive focal point for guests, speakers and visitors."
+        "text": "Need stage setup and branding in Dubai along with printed displays and signage? We can bring those pieces together, so colours, logos and messages match from the entrance to the stage."
       },
       {
         "type": "p",
-        "text": "Professional Neon provides custom event backdrop design and printing in Dubai, offering customized branding solutions for corporate events, conferences, product launches, exhibitions and promotional activities."
-      },
-      {
-        "type": "p",
-        "text": "Our event backdrop solutions include:"
-      },
-      {
-        "type": "li",
-        "text": "Custom event backdrop printing."
-      },
-      {
-        "type": "li",
-        "text": "Corporate event backdrops."
-      },
-      {
-        "type": "li",
-        "text": "Stage backdrop design."
-      },
-      {
-        "type": "li",
-        "text": "Conference backdrop printing."
-      },
-      {
-        "type": "li",
-        "text": "Media walls and branded photo walls."
-      },
-      {
-        "type": "li",
-        "text": "Step-and-repeat backdrops."
-      },
-      {
-        "type": "li",
-        "text": "Promotional event display graphics."
-      },
-      {
-        "type": "li",
-        "text": "Event Backdrops & Media Walls"
-      },
-      {
-        "type": "li",
-        "text": "Custom Stage & 3D Set Fabrication (stages, podiums, entrance arches)"
-      },
-      {
-        "type": "li",
-        "text": "3D Lettering, Neon & Venue Wayfinding (freestanding logos, totems, flags, floor graphics)"
-      },
-      {
-        "type": "li",
-        "text": "LED Screen Framing & Event Production (AV integration, lighting, full installation across UAE)"
-      },
-      {
-        "type": "p",
-        "text": "We use professional large-format printing and customized fabrication techniques to create visually appealing event branding displays."
-      },
-      {
-        "type": "h3",
-        "text": "Stage Design, Setup & Branding"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon provides stage setup and branding solutions in Dubai for corporate events, conferences, product launches, award ceremonies and promotional events."
-      },
-      {
-        "type": "p",
-        "text": "Our stage branding services can include customized stage backdrops, branded panels, display structures, graphics, illuminated signage and LED screen integration."
-      },
-      {
-        "type": "p",
-        "text": "We focus on creating attractive stage environments that complement the event theme and provide a professional presentation for speakers, performers and audiences."
-      },
-      {
-        "type": "h3",
-        "text": "Exhibition & Conference Event Setup"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon provides customized exhibition and conference setup solutions for businesses participating in trade shows, corporate gatherings and promotional events."
-      },
-      {
-        "type": "p",
-        "text": "Our services include branded exhibition displays, conference backdrops, promotional counters, customized booth structures and event signage."
-      },
-      {
-        "type": "p",
-        "text": "Combining exhibition fabrication and event branding expertise, we help businesses create engaging spaces that showcase their products and communicate their brand message effectively."
-      },
-      {
-        "type": "h3",
-        "text": "Audio Visual Equipment & Event Production Support"
-      },
-      {
-        "type": "p",
-        "text": "Technical presentation plays an important role in creating successful events. Professional Neon can support event requirements with audiovisual equipment rental and setup solutions according to project specifications."
-      },
-      {
-        "type": "p",
-        "text": "Our event AV solutions can include LED screens, display systems, sound equipment, lighting and other technical components required for professional event presentations."
-      },
-      {
-        "type": "p",
-        "text": "From corporate conferences and presentations to promotional events and stage productions, our team can coordinate suitable audiovisual and branding elements to support your event setup."
-      },
-      {
-        "type": "h3",
-        "text": "Event Fabrication, Installation & Project Management"
-      },
-      {
-        "type": "p",
-        "text": "Successful event production requires careful planning, accurate fabrication and professional installation."
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon provides event fabrication and installation support, helping businesses manage their event branding and production requirements efficiently."
-      },
-      {
-        "type": "p",
-        "text": "Our capabilities include customized structures, branded panels, printed graphics, signage, display components and event backdrop fabrication."
-      },
-      {
-        "type": "p",
-        "text": "Depending on the project scope, our services can include production coordination, transportation, installation, on-site setup and dismantling."
-      },
-      {
-        "type": "p",
-        "text": "We pay attention to materials, finishing, branding placement and presentation to ensure every component meets the agreed project requirements."
+        "text": "As your event contractor in Dubai, we keep design, production and installation connected to the same brief."
       },
       {
         "type": "h2",
-        "text": "Event Production Services Across Dubai, Sharjah & Abu Dhabi"
+        "text": "Why Choose Professional Neon for Event Production?"
       },
       {
-        "type": "p",
-        "text": "Professional Neon provides event production, event setup, event branding and fabrication solutions across Dubai, Sharjah, Abu Dhabi and other locations throughout the UAE."
+        "type": "li",
+        "text": "More than 20 years of event production experience"
       },
       {
-        "type": "p",
-        "text": "Whether you are organizing a corporate conference in Dubai, a product launch in Abu Dhabi, a promotional event in Sharjah or an exhibition anywhere in the UAE, our team is ready to discuss your production and branding requirements."
+        "type": "li",
+        "text": "Designs and services tailored to your brand and event requirements"
       },
       {
-        "type": "p",
-        "text": "Our experience in signage, advertising, fabrication and customized display solutions allows us to support different industries and event types."
+        "type": "li",
+        "text": "Backdrop printing and custom fabrication provided"
       },
       {
-        "type": "p",
-        "text": "We work to deliver practical and creative event solutions that help businesses create professional environments and strengthen their brand visibility."
+        "type": "li",
+        "text": "Branding, staging and audiovisual support"
+      },
+      {
+        "type": "li",
+        "text": "Installation and project coordination"
+      },
+      {
+        "type": "li",
+        "text": "Customised quotations based on your scope"
+      },
+      {
+        "type": "li",
+        "text": "Coverage across Dubai, Sharjah, Abu Dhabi and the UAE"
       },
       {
         "type": "h2",
-        "text": "Why Choose Professional Neon for Event Production in Dubai?"
+        "text": "Looking for an Event Production Company in Dubai?"
       },
       {
         "type": "p",
-        "text": "Choosing the right event production company is important for delivering a successful and professionally presented event."
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon combines more than two decades of industry experience with creative design, manufacturing and branding expertise."
-      },
-      {
-        "type": "li",
-        "text": "**20+ Years of Industry Experience:** Established in 2006, providing signage, advertising, branding and event production solutions."
-      },
-      {
-        "type": "li",
-        "text": "**Complete Event Solutions:** From event branding and backdrop printing to fabrication and installation."
-      },
-      {
-        "type": "li",
-        "text": "**Customized Event Designs:** Solutions tailored to your brand identity and event requirements."
-      },
-      {
-        "type": "li",
-        "text": "**Professional Fabrication:** Quality manufacturing, printing and finishing capabilities."
-      },
-      {
-        "type": "li",
-        "text": "**Experienced Project Support:** Assistance with event production, installation and coordination."
-      },
-      {
-        "type": "li",
-        "text": "**Competitive Pricing:** Customized quotations based on project specifications."
-      },
-      {
-        "type": "li",
-        "text": "**UAE-Wide Coverage:** Serving Dubai, Sharjah, Abu Dhabi and other UAE locations."
+        "text": "Contact Professional Neon with your date, venue and ideas. We’ll discuss what your event needs and prepare a customised quotation."
       },
       {
         "type": "h2",
-        "text": "Professional Neon – Your Trusted Event Production Partner in Dubai"
+        "text": "Who We Produce Events For"
       },
       {
-        "type": "p",
-        "text": "Looking for a reliable event production company in Dubai for your next corporate event, conference, product launch or promotional activity?"
+        "type": "li",
+        "text": "Corporate teams: conferences, meetings and company functions"
       },
       {
-        "type": "p",
-        "text": "Professional Neon provides customized event setup, event branding, backdrop printing, stage branding and fabrication solutions to help businesses create impressive event experiences."
+        "type": "li",
+        "text": "Brands: product launches and promotional campaigns"
       },
       {
-        "type": "p",
-        "text": "With 20+ years of industry experience since 2006, we understand the importance of quality, creativity and professional execution."
+        "type": "li",
+        "text": "Exhibitors: branded displays and counters"
       },
       {
-        "type": "p",
-        "text": "Contact Professional Neon today to discuss your upcoming event and receive a customized quotation."
+        "type": "li",
+        "text": "Seminar hosts: stages and presentation backdrops"
       },
       {
-        "type": "p",
-        "text": "**Let's create an event experience that makes your brand stand out.**"
+        "type": "li",
+        "text": "Award organisers: ceremony setups and media walls"
       }
     ],
     "faqs": [
@@ -2620,743 +2164,283 @@ export const landingPages: LandingPage[] = [
     "article": [
       {
         "type": "h2",
-        "text": "Hoarding Company in Dubai – Complete Hoarding Solutions in UAE"
-      },
-      {
-        "type": "h3",
-        "text": "Professional Hoarding Manufacturer, Supplier & Installer in Dubai"
+        "text": "A Hoarding Company in Dubai for Sites People Walk Past"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted hoarding company in Dubai, UAE, specializing in custom hoarding design, manufacturing, fabrication, supply and installation. Established in 2006, we bring 20+ years of industry experience in delivering professional construction hoarding, advertising hoarding, branded hoarding and temporary site hoarding solutions for businesses, contractors and construction projects across the UAE."
+        "text": "Before a building has a front door, it has a hoarding. It keeps the site separate from the street, and for months it may be the only thing passers-by see of your project. As a hoarding company in Dubai, we think it should do both jobs well."
       },
       {
         "type": "p",
-        "text": "We are one of the professional hoarding suppliers in Dubai, providing customized hoarding solutions for construction companies, property developers, real estate companies, advertising agencies and commercial businesses."
+        "text": "Professional Neon has been in the industry since 2006. We design, fabricate, supply and install construction site hoarding, advertising hoarding and PVC fencing for contractors, property developers and businesses across the UAE."
       },
       {
         "type": "p",
-        "text": "We specialize in construction site hoarding, advertising hoarding panels, branded construction hoarding, printed hoarding, PVC hoarding, metal hoarding, ACP hoarding, promotional hoarding and customized perimeter hoarding systems."
-      },
-      {
-        "type": "p",
-        "text": "From temporary construction site hoarding and project branding panels to large-scale outdoor advertising hoarding and customized construction boundary hoarding, we provide complete hoarding solutions tailored to your project requirements, site dimensions and branding needs."
-      },
-      {
-        "type": "p",
-        "text": "Whether you are searching for hoarding contractors in Dubai, hoarding manufacturers in UAE, construction hoarding suppliers, advertising hoarding companies or professional hoarding installation services, Professional Neon delivers customized solutions with quality materials and professional workmanship."
-      },
-      {
-        "type": "p",
-        "text": "**Looking for reliable hoarding suppliers or a construction hoarding company in Dubai? Contact Professional Neon Advertising today for a free consultation and quotation.**"
+        "text": "Some sites need a plain, solid boundary. Others need printed panels that show what’s being built and who is building it. Tell us the length of your boundary, where the gates go and what you want people to see, and we’ll start from there."
       },
       {
         "type": "h2",
-        "text": "Our Complete Hoarding Solutions in Dubai & UAE"
+        "text": "Custom Hoarding Design That Fits How Your Site Works"
       },
       {
         "type": "p",
-        "text": "We offer a comprehensive range of construction hoarding, advertising hoarding, printed hoarding, branded site barriers and temporary perimeter hoarding solutions for construction sites, commercial developments, infrastructure projects, real estate developments and public events."
+        "text": "No two site boundaries behave the same way. One runs straight along an open road, another turns corners, works around access gates and sits beside a busy pavement. We look at your dimensions, site layout and conditions before recommending a hoarding system."
       },
       {
         "type": "p",
-        "text": "As a professional hoarding manufacturer, supplier and installation company in UAE, we provide customized hoarding systems for different commercial, industrial, construction and outdoor advertising applications."
-      },
-      {
-        "type": "h3",
-        "text": "1. Construction Site Hoarding & Temporary Construction Hoarding"
+        "text": "Purpose comes next. A renovation may call for temporary panels that can be removed, while a property launch may need branded hoarding with architectural visuals. Knowing how the boundary will be used helps us choose suitable materials and finishes."
       },
       {
         "type": "p",
-        "text": "Secure and enhance the appearance of your construction site with professionally designed construction hoarding solutions. We provide customized construction site hoarding panels for building projects, infrastructure developments, commercial properties, residential developments and large-scale construction sites."
+        "text": "Branding is planned around the panels, not stretched across them afterwards. Logos, project details and promotional messages need to stay readable for someone walking or driving past, so layout matters as much as print quality."
       },
       {
         "type": "p",
-        "text": "Our construction hoarding solutions help conceal construction activities, establish site boundaries, improve site presentation and create a more organized project environment."
+        "text": "As a hoarding manufacturer in the UAE with in-house fabrication, we keep hoarding design, printing and production connected. Questions about sizes, joints or graphics can be raised before the panels reach your site."
       },
       {
         "type": "p",
-        "text": "We provide temporary construction hoarding and building site hoarding tailored to project dimensions, site conditions and installation requirements."
-      },
-      {
-        "type": "p",
-        "text": "**Our construction site hoarding services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Hoarding Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Hoarding Suppliers"
-      },
-      {
-        "type": "li",
-        "text": "Building Site Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Boundary Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Project Perimeter Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Site Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Metal Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "PVC Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "ACP Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Galvanized Metal Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Heavy-Duty Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Modular Hoarding Systems"
-      },
-      {
-        "type": "li",
-        "text": "Removable Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Construction Hoarding Fabrication"
-      },
-      {
-        "type": "li",
-        "text": "Construction Hoarding Installation"
-      },
-      {
-        "type": "li",
-        "text": "Construction Hoarding Contractors"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Enclosure Panels"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Construction Site Barriers"
-      },
-      {
-        "type": "h3",
-        "text": "2. Advertising Hoarding & Outdoor Advertising Hoarding"
-      },
-      {
-        "type": "p",
-        "text": "Promote your business, development or project with customized advertising hoarding solutions. Professional Neon provides advertising hoarding design, fabrication, printing and installation for construction companies, property developers, real estate businesses, retail brands and commercial establishments."
-      },
-      {
-        "type": "p",
-        "text": "Our outdoor advertising hoarding solutions transform construction boundaries and outdoor spaces into effective advertising and promotional displays."
-      },
-      {
-        "type": "p",
-        "text": "We manufacture customized advertising hoarding panels featuring company logos, promotional messages, branding graphics, real estate project information and customized advertising designs."
-      },
-      {
-        "type": "p",
-        "text": "**Our advertising hoarding services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Hoarding Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Hoarding Suppliers"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Real Estate Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Project Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Branded Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Printed Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Large-Format Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Custom Advertising Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Promotional Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Marketing & Branding Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Hoarding Fabrication"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Hoarding Installation"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Advertising Displays"
-      },
-      {
-        "type": "h3",
-        "text": "3. Branded Construction Hoarding & Project Branding"
-      },
-      {
-        "type": "p",
-        "text": "Build brand awareness and create a professional project appearance with customized branded construction hoarding. We provide high-quality printed hoarding panels featuring company logos, project information, promotional graphics, architectural visuals and customized branding designs."
-      },
-      {
-        "type": "p",
-        "text": "Our branded hoarding solutions are ideal for real estate developers, construction companies, property management businesses, contractors and commercial developments looking to improve project visibility and brand recognition."
-      },
-      {
-        "type": "p",
-        "text": "**Our branded construction hoarding services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Branded Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Project Branding Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Developer Branding Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Contractor Branding Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Branding Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Branding Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Real Estate Project Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Custom Logo Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Printed Construction Barriers"
-      },
-      {
-        "type": "li",
-        "text": "Project Information Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Architectural Graphic Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Marketing Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Customized Site Branding Solutions"
-      },
-      {
-        "type": "li",
-        "text": "Branded Construction Site Panels"
-      },
-      {
-        "type": "h3",
-        "text": "4. PVC, Metal, Steel & ACP Hoarding Panels"
-      },
-      {
-        "type": "p",
-        "text": "Choose suitable materials for your construction site, advertising displays and project boundary requirements. We provide customized PVC, metal, steel and ACP hoarding panels designed for different applications, site conditions and project specifications."
-      },
-      {
-        "type": "p",
-        "text": "Our hoarding fabrication solutions combine practical functionality with professional finishing and customized branding options."
-      },
-      {
-        "type": "p",
-        "text": "Whether you require temporary hoarding panels, printed PVC hoarding or durable metal construction hoarding, we provide customized manufacturing and supply solutions."
-      },
-      {
-        "type": "p",
-        "text": "**Our hoarding panel solutions include:**"
-      },
-      {
-        "type": "li",
-        "text": "PVC Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Metal Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "ACP Hoarding Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Aluminium Composite Panel Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Galvanized Steel Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "GI Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Steel Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Printed PVC Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Printed ACP Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Custom Metal Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Heavy-Duty Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Modular Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Custom Hoarding Fabrication"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Panel Manufacturers"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Panel Suppliers"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Material Suppliers"
-      },
-      {
-        "type": "h3",
-        "text": "5. Printed Hoarding & Hoarding Printing Solutions"
-      },
-      {
-        "type": "p",
-        "text": "Make your construction site more attractive with professionally printed hoarding panels and customized graphic displays. Professional Neon provides hoarding printing, graphic design and customized printed hoarding solutions featuring high-quality graphics, brand messages, project information, promotional content and architectural visualizations."
-      },
-      {
-        "type": "p",
-        "text": "Our printed hoarding services are suitable for real estate developments, commercial projects, retail promotions, construction sites and outdoor advertising campaigns."
-      },
-      {
-        "type": "p",
-        "text": "We combine professional printing and customized fabrication to deliver attractive advertising and branding hoarding panels."
-      },
-      {
-        "type": "p",
-        "text": "**Our printed hoarding services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Printed Hoarding Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Printed Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Full-Colour Hoarding Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Graphic Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Large-Format Hoarding Printing"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Graphic Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Printed Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Branded Hoarding Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Real Estate Project Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Architectural Visualization Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Advertising Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed PVC Panels"
-      },
-      {
-        "type": "li",
-        "text": "Printed ACP Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Printed Metal Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Graphic Displays"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Design & Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Hoarding Printing Services"
-      },
-      {
-        "type": "h3",
-        "text": "6. Temporary Hoarding & Site Boundary Hoarding"
-      },
-      {
-        "type": "p",
-        "text": "Create organized and clearly defined construction site boundaries with customized temporary hoarding systems. Our temporary hoarding solutions are suitable for construction projects, renovation works, commercial developments, infrastructure projects and temporary site enclosures."
-      },
-      {
-        "type": "p",
-        "text": "We provide practical hoarding panels designed according to project dimensions, site layouts and installation requirements."
-      },
-      {
-        "type": "p",
-        "text": "Our temporary hoarding solutions help construction companies and contractors establish clear site boundaries and improve construction site presentation."
-      },
-      {
-        "type": "p",
-        "text": "**Our temporary hoarding services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Site Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Construction Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Portable Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Modular Temporary Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Removable Hoarding Systems"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Metal Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "PVC Temporary Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Construction Boundary Panels"
-      },
-      {
-        "type": "li",
-        "text": "Site Enclosure Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Renovation Site Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Site Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Perimeter Hoarding"
-      },
-      {
-        "type": "li",
-        "text": "Custom Site Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Panel Supply"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Hoarding Installation"
-      },
-      {
-        "type": "li",
-        "text": "Temporary Hoarding Contractors"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Boundary Hoarding"
-      },
-      {
-        "type": "h3",
-        "text": "7. Hoarding Design, Fabrication, Supply & Installation"
-      },
-      {
-        "type": "p",
-        "text": "Get complete hoarding solutions from one professional hoarding company in Dubai. Professional Neon Advertising provides customized hoarding design, manufacturing, fabrication, printing, supply and installation services to meet different commercial and construction project requirements."
-      },
-      {
-        "type": "p",
-        "text": "Our experienced team works with clients to develop suitable hoarding designs, select appropriate materials and deliver customized hoarding systems according to project specifications."
-      },
-      {
-        "type": "p",
-        "text": "**Our hoarding contracting services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Design Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Fabrication Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Manufacturing UAE"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Supply Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Installation Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Hoarding Contractors UAE"
-      },
-      {
-        "type": "li",
-        "text": "Custom Hoarding Manufacturer"
-      },
-      {
-        "type": "li",
-        "text": "Construction Hoarding Installation"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Hoarding Installation"
-      },
-      {
-        "type": "li",
-        "text": "Printed Hoarding Fabrication"
-      },
-      {
-        "type": "li",
-        "text": "Custom Hoarding Panels"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Hoarding Solutions"
-      },
-      {
-        "type": "li",
-        "text": "Professional Hoarding Installation Services"
+        "text": "As hoarding contractors in Dubai, we then handle hoarding supply and hoarding installation in Dubai to your project requirements, with one team to speak to from the first measurement onwards."
       },
       {
         "type": "h2",
-        "text": "Why Choose Professional Neon for Hoarding in Dubai?"
+        "text": "Find the Hoarding or Fencing Your Project Needs"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising combines industry experience, in-house fabrication capabilities and professional installation services to deliver customized hoarding solutions for different project requirements."
+        "text": "As a hoarding manufacturer, supplier and installer in Dubai, we cover temporary site boundaries, advertising displays and PVC fencing. Choose the service closest to what your project needs."
+      },
+      {
+        "type": "h3",
+        "text": "Construction Site Hoarding That Holds the Line"
+      },
+      {
+        "type": "p",
+        "text": "A clear boundary shows where the site begins and keeps construction work out of view. As construction hoarding suppliers, we provide construction hoarding in Dubai for building, infrastructure, commercial and residential projects, including temporary construction hoarding. Temporary systems are planned around your dimensions and site layout."
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2006, serving businesses, contractors and construction projects with professional advertising and hoarding solutions."
+        "text": "Construction site and building site hoarding"
       },
       {
         "type": "li",
-        "text": "**In-House Fabrication:** Custom hoarding design, fabrication and production for different project requirements."
+        "text": "Temporary site boundary and perimeter hoarding"
       },
       {
         "type": "li",
-        "text": "**Customized Hoarding Solutions:** Hoarding systems tailored to project dimensions, site conditions and branding requirements."
+        "text": "Modular, removable and portable hoarding panels"
       },
       {
         "type": "li",
-        "text": "**Quality Materials:** PVC, metal, steel, ACP and other suitable materials for different hoarding applications."
+        "text": "Heavy-duty construction hoarding"
       },
       {
         "type": "li",
-        "text": "**Complete Project Solutions:** From design and printing to fabrication, supply and professional installation."
+        "text": "Renovation and commercial site enclosures and barriers"
+      },
+      {
+        "type": "h3",
+        "text": "Printed Hoarding That Shows What’s Coming"
+      },
+      {
+        "type": "p",
+        "text": "Your site boundary is also space to say something. Advertising hoarding in Dubai can introduce a development or promote a business, while branded construction hoarding keeps your name on site. We handle hoarding graphics, large-format hoarding printing in Dubai, fabrication and installation."
       },
       {
         "type": "li",
-        "text": "**Branded Hoarding Solutions:** Customized printed panels and advertising hoarding to improve project visibility and brand awareness."
+        "text": "Outdoor advertising and promotional hoarding"
       },
       {
         "type": "li",
-        "text": "**Professional Installation:** Experienced installation support for construction, commercial and outdoor advertising projects."
+        "text": "Developer, contractor, corporate and logo branding"
       },
       {
         "type": "li",
-        "text": "**UAE-Wide Service:** Serving Dubai, Sharjah, Abu Dhabi and other Emirates."
+        "text": "Real estate project information panels"
+      },
+      {
+        "type": "li",
+        "text": "Architectural visualisation graphics"
+      },
+      {
+        "type": "li",
+        "text": "Full-colour, large-format hoarding printing"
+      },
+      {
+        "type": "h3",
+        "text": "PVC, Steel or ACP: Pick Your Hoarding Panels"
+      },
+      {
+        "type": "p",
+        "text": "The right material depends on how the panels will be used and how they should look. Choose from PVC hoarding, metal construction hoarding or ACP hoarding in Dubai, based on your site and branding. We fabricate and supply hoarding boards and panels to suit."
+      },
+      {
+        "type": "li",
+        "text": "PVC and printed PVC hoarding panels"
+      },
+      {
+        "type": "li",
+        "text": "Galvanised steel and GI sheet hoarding panels"
+      },
+      {
+        "type": "li",
+        "text": "Custom metal construction hoarding"
+      },
+      {
+        "type": "li",
+        "text": "ACP (aluminium composite panel) hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Custom panel fabrication and hoarding material supply"
+      },
+      {
+        "type": "h3",
+        "text": "PVC Fencing for Privacy and Tidy Boundaries"
+      },
+      {
+        "type": "p",
+        "text": "When you need privacy or a smart boundary for an outdoor area, PVC eco panel fencing is a practical option. As a PVC fence supplier in Dubai, we offer a durable, weather-resistant and low-maintenance system. It suits commercial and residential properties."
+      },
+      {
+        "type": "li",
+        "text": "PVC eco panel fence supply"
+      },
+      {
+        "type": "li",
+        "text": "Boundary and privacy fencing"
+      },
+      {
+        "type": "li",
+        "text": "Matching gates and accessories"
+      },
+      {
+        "type": "li",
+        "text": "Quick installation"
       },
       {
         "type": "h2",
-        "text": "Professional Hoarding Supplier & Hoarding Company Serving Dubai, Sharjah & UAE"
+        "text": "Reliable Hoarding Company Serving Dubai, Sharjah & Abu Dhabi"
+      },
+      {
+        "type": "h3",
+        "text": "Wherever Your Site Is, We Can Plan for It"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is committed to providing customized hoarding solutions that help businesses improve construction site presentation, establish project boundaries and increase brand visibility."
+        "text": "Start here to check we cover your location and see how a project begins."
       },
       {
         "type": "p",
-        "text": "Whether you require construction site hoarding, advertising hoarding, branded construction hoarding, printed hoarding panels, PVC hoarding, metal hoarding, ACP hoarding or complete hoarding installation services, our team can assist with your project requirements from concept to completion."
+        "text": "Professional Neon supplies and installs hoarding in Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, subject to project requirements."
       },
       {
         "type": "p",
-        "text": "We work with construction companies, property developers, real estate companies, contractors, advertising agencies and commercial establishments to deliver practical and visually appealing hoarding solutions."
+        "text": "You might be enclosing a tower site in Dubai, fencing a property in Abu Dhabi or branding a new development in Sharjah. We start with the location and site measurements, then plan the panels around them."
       },
       {
         "type": "p",
-        "text": "As a professional hoarding supplier in Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, we support construction and commercial projects throughout the UAE, subject to project requirements."
+        "text": "Looking for hoarding companies in the UAE or professional hoarding installation services? Tell us where your site is and when you need the boundary in place."
+      },
+      {
+        "type": "h3",
+        "text": "Why Hand Us Your Hoarding Responsiblity?"
       },
       {
         "type": "p",
-        "text": "If you are searching online for hoarding companies near you, hoarding suppliers in UAE or construction hoarding contractors in Dubai, Professional Neon Advertising is ready to assist with your project."
+        "text": "Here is what you get by trusting one team with the whole job."
+      },
+      {
+        "type": "p",
+        "text": "One company to call. We handle design, fabrication and installation, with in-house production at our Sharjah factory."
+      },
+      {
+        "type": "p",
+        "text": "Panels planned around your site. Gates, corners and uneven boundaries are considered alongside your dimensions and materials, including PVC, metal, steel and ACP."
+      },
+      {
+        "type": "p",
+        "text": "A boundary that works for your brand. Branded construction hoarding tells people what is coming and who is behind it."
+      },
+      {
+        "type": "p",
+        "text": "Experience since 2006. More than 20 years in the industry, serving contractors, developers, real estate companies and advertising agencies."
       },
       {
         "type": "h2",
-        "text": "Get a Free Quote for Hoarding in Dubai"
+        "text": "Why Trust Us with Your Hoarding in Dubai?"
+      },
+      {
+        "type": "li",
+        "text": "Custom hoarding planned around your site dimensions and layout"
+      },
+      {
+        "type": "li",
+        "text": "Design, fabrication and installation from one team"
+      },
+      {
+        "type": "li",
+        "text": "In-house hoarding fabrication for your project"
+      },
+      {
+        "type": "li",
+        "text": "PVC, metal, steel and ACP hoarding options"
+      },
+      {
+        "type": "li",
+        "text": "Branded construction hoarding with printed graphics"
+      },
+      {
+        "type": "li",
+        "text": "Experience in the industry since 2006"
+      },
+      {
+        "type": "li",
+        "text": "Project support across Dubai, Sharjah, Abu Dhabi and other Emirates"
+      },
+      {
+        "type": "h2",
+        "text": "Wherever Your Site Is: Hoarding Suppliers in the UAE"
       },
       {
         "type": "p",
-        "text": "Looking for professional hoarding suppliers, hoarding manufacturers or construction hoarding contractors in Dubai?"
+        "text": "Professional Neon supplies and installs hoarding in Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, subject to project requirements. Our factory is in Emirates Industrial City, Sharjah, with in-house fabrication for custom hoarding."
       },
       {
         "type": "p",
-        "text": "Contact Professional Neon Advertising today for customized construction hoarding, advertising hoarding, printed hoarding, branded site panels and complete hoarding installation solutions."
+        "text": "Looking for hoarding companies in the UAE or professional hoarding installation services? Contact us for a free consultation and quotation, and tell us where your site is and when you need the boundary in place."
       },
       {
-        "type": "p",
-        "text": "Share your project requirements, site dimensions, preferred materials and branding specifications with our team to receive professional assistance and a customized quotation."
+        "type": "h2",
+        "text": "Who We Build Hoarding For in Dubai"
       },
       {
-        "type": "p",
-        "text": "**Professional Neon Advertising – Your Trusted Hoarding Manufacturer, Supplier & Installation Partner in UAE.**"
+        "type": "li",
+        "text": "Construction companies and contractors: site enclosures and perimeter hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Property developers: project branding and architectural visuals"
+      },
+      {
+        "type": "li",
+        "text": "Real estate companies: advertising and project information panels"
+      },
+      {
+        "type": "li",
+        "text": "Advertising agencies: printed hoarding for outdoor campaigns"
+      },
+      {
+        "type": "li",
+        "text": "Retail and commercial businesses: promotional hoarding"
+      },
+      {
+        "type": "li",
+        "text": "Infrastructure projects: temporary site boundaries"
+      },
+      {
+        "type": "li",
+        "text": "Residential and commercial properties: PVC privacy and boundary fencing"
       }
     ],
     "specialize": "Hoarding Company in Dubai",
@@ -3457,1263 +2541,275 @@ export const landingPages: LandingPage[] = [
     "article": [
       {
         "type": "h2",
-        "text": "Printing Company in Dubai – Complete Printing Solutions in UAE"
-      },
-      {
-        "type": "h3",
-        "text": "Professional Printing Company, Supplier & Installer in Dubai"
+        "text": "Professional Neon: Printing for Things That Need to Be Seen"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is a trusted printing company in Dubai, UAE, specializing in professional printing, large-format printing, digital printing, UV printing, sticker printing, banner printing and customized advertising graphics. Established in 2006, we bring 20+ years of industry experience in delivering high-quality printing and branding solutions for businesses, construction companies, retail outlets, advertising agencies, exhibitions and commercial projects across the UAE."
+        "text": "The shop opens on Thursday and the window is still bare. The van is on the road with no name on it. The exhibition is next week and someone has just asked, “Who’s doing the backdrop?” As a printing company in Dubai, we are ready for exactly this kind of job."
       },
       {
         "type": "p",
-        "text": "We are one of the professional printing suppliers in Dubai, providing customized printing solutions for businesses, corporate organizations, event companies, retail brands, property developers and advertising agencies."
+        "text": "We’ve been in the industry since 2006. Our digital printing and large-format printing cover everything from a small product label to graphics for a building or a construction site."
       },
       {
         "type": "p",
-        "text": "We specialize in sticker printing, banner printing, vehicle graphics, flex printing, UV printing, window graphics, frosted glass stickers, acrylic printing, foam board printing, exhibition graphics, mesh banner printing, backlit printing, canvas printing, roll-up stand printing and pop-up stand printing."
-      },
-      {
-        "type": "p",
-        "text": "From small-format custom sticker printing and promotional materials to large-format outdoor advertising banners, vehicle branding and exhibition display graphics, we provide complete printing solutions tailored to your business requirements and branding needs."
-      },
-      {
-        "type": "p",
-        "text": "Whether you are searching for a printing company in Dubai, digital printing services in UAE, large-format printing suppliers, sticker printing near you or professional banner printing services, Professional Neon delivers customized printing solutions with quality materials and professional finishing."
-      },
-      {
-        "type": "p",
-        "text": "Looking for reliable printing services or a professional printing company in Dubai? Contact Professional Neon Advertising today for a free consultation and quotation."
+        "text": "You may want banner printing in Dubai for a promotion, or roll-up stand printing for an event. Tell us what it is, where it’s going and when you need it. We’ll help with the rest."
       },
       {
         "type": "h2",
-        "text": "Our Complete Printing Solutions in Dubai & UAE"
+        "text": "Printing Planned Around Where It Will Live"
       },
       {
         "type": "p",
-        "text": "We offer a comprehensive range of digital printing, large-format printing, promotional printing, advertising graphics and customized branding solutions for businesses, retail shops, commercial buildings, exhibitions, events and outdoor advertising campaigns."
+        "text": "A sticker on a juice bottle, a graphic on a delivery van and a banner on scaffolding face very different lives. Before suggesting a material, we ask where your print will go and how you’ll use it."
       },
       {
         "type": "p",
-        "text": "As a professional printing company, manufacturer and supplier in UAE, we provide customized printing services for different commercial, corporate, industrial, retail and advertising applications."
-      },
-      {
-        "type": "h3",
-        "text": "1. Sticker Printing & Custom Sticker Printing"
+        "text": "Size comes next. Artwork that looks sharp on a laptop can struggle when stretched across a wall, so send us the best file you have and the finished dimensions."
       },
       {
         "type": "p",
-        "text": "Promote your business, products and brand with high-quality custom sticker printing solutions. Professional Neon provides professional sticker printing services in Dubai for product packaging, promotional campaigns, retail branding, business advertising and customized applications."
+        "text": "For short runs and detailed artwork, digital printing may suit the job. For building graphics where air needs to pass through, mesh banner printing is worth considering."
       },
       {
         "type": "p",
-        "text": "We offer customized stickers in different sizes, shapes, materials and finishes to meet your branding and marketing requirements."
+        "text": "Then comes finishing: die-cut or kiss-cut stickers, frosted film, rigid panels or a portable display. Each changes how the final piece looks and works."
       },
       {
         "type": "p",
-        "text": "Our sticker printing solutions are suitable for product labels, packaging stickers, promotional stickers, shop branding, glass applications and commercial advertising."
-      },
-      {
-        "type": "p",
-        "text": "**Our sticker printing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Sticker Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Custom Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Digital Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Vinyl Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Self-Adhesive Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Waterproof Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Product Label Printing"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Logo Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Die-Cut Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Kiss-Cut Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Transparent Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Clear Vinyl Stickers"
-      },
-      {
-        "type": "li",
-        "text": "White Vinyl Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Car Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Window Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Floor Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Wall Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed Labels"
-      },
-      {
-        "type": "li",
-        "text": "Large-Format Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Business Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Sticker Printing"
-      },
-      {
-        "type": "h3",
-        "text": "2. Banner Printing & Large-Format Banner Printing"
-      },
-      {
-        "type": "p",
-        "text": "Make your business stand out with professional banner printing solutions. Professional Neon Advertising provides high-quality banner printing in Dubai for outdoor advertising, indoor promotions, exhibitions, events, retail promotions and commercial branding."
-      },
-      {
-        "type": "p",
-        "text": "We manufacture customized advertising banners in different sizes and materials with vibrant colours, sharp graphics and professional finishing."
-      },
-      {
-        "type": "p",
-        "text": "Our large-format banner printing services are ideal for shop promotions, construction projects, exhibitions, events, building advertisements and promotional campaigns."
-      },
-      {
-        "type": "p",
-        "text": "**Our banner printing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Banner Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Custom Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Large-Format Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Indoor Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "PVC Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Flex Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Event Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Retail Promotion Banners"
-      },
-      {
-        "type": "li",
-        "text": "Business Advertising Banners"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Banners"
-      },
-      {
-        "type": "li",
-        "text": "Real Estate Advertising Banners"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed Banners"
-      },
-      {
-        "type": "li",
-        "text": "Full-Colour Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "High-Resolution Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Banner Design & Printing"
-      },
-      {
-        "type": "li",
-        "text": "Banner Printing Suppliers UAE"
-      },
-      {
-        "type": "h3",
-        "text": "3. Vehicle Graphics & Vehicle Branding"
-      },
-      {
-        "type": "p",
-        "text": "Turn your vehicles into moving advertisements with professional vehicle graphics and vehicle branding solutions. Professional Neon provides customized vehicle sticker printing, commercial vehicle graphics and fleet branding for businesses looking to increase brand visibility across Dubai and the UAE."
-      },
-      {
-        "type": "p",
-        "text": "We design and print customized vehicle graphics featuring company logos, contact details, promotional messages and corporate branding elements."
-      },
-      {
-        "type": "p",
-        "text": "Our vehicle branding solutions are suitable for cars, vans, trucks, delivery vehicles, commercial fleets and company vehicles."
-      },
-      {
-        "type": "p",
-        "text": "**Our vehicle graphics services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Vehicle Graphics Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Vehicle Branding Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Car Branding Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Car Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Vehicle Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Vehicle Branding"
-      },
-      {
-        "type": "li",
-        "text": "Fleet Vehicle Branding"
-      },
-      {
-        "type": "li",
-        "text": "Van Branding"
-      },
-      {
-        "type": "li",
-        "text": "Truck Branding"
-      },
-      {
-        "type": "li",
-        "text": "Delivery Vehicle Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Full Vehicle Wrap Printing"
-      },
-      {
-        "type": "li",
-        "text": "Partial Vehicle Wrap"
-      },
-      {
-        "type": "li",
-        "text": "Vehicle Advertising Stickers"
-      },
-      {
-        "type": "li",
-        "text": "Custom Car Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Printed Vehicle Decals"
-      },
-      {
-        "type": "li",
-        "text": "Company Vehicle Branding"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Fleet Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Vehicle Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Vehicle Logo Stickers"
-      },
-      {
-        "type": "li",
-        "text": "Vehicle Advertising Printing"
-      },
-      {
-        "type": "li",
-        "text": "Car Wrap Design & Printing"
-      },
-      {
-        "type": "li",
-        "text": "Vehicle Graphics Installation"
-      },
-      {
-        "type": "h3",
-        "text": "4. Flex & UV Printing Services"
-      },
-      {
-        "type": "p",
-        "text": "Get high-quality advertising and branding prints with professional flex and UV printing solutions. Professional Neon provides customized flex printing and UV printing services in Dubai for indoor and outdoor advertising, promotional displays, signage and commercial applications."
-      },
-      {
-        "type": "p",
-        "text": "Our flex printing services are suitable for advertising boards, banners, shopfront displays, promotional graphics and large-format outdoor advertisements."
-      },
-      {
-        "type": "p",
-        "text": "UV printing offers high-quality printing with detailed graphics and professional finishes on suitable rigid and flat materials."
-      },
-      {
-        "type": "p",
-        "text": "**Our flex and UV printing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Flex Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "UV Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Large-Format Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "Digital Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "Indoor Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "Frontlit Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "Backlit Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "UV Flatbed Printing"
-      },
-      {
-        "type": "li",
-        "text": "UV Direct Printing"
-      },
-      {
-        "type": "li",
-        "text": "UV Printing on Acrylic"
-      },
-      {
-        "type": "li",
-        "text": "UV Printing on PVC Sheets"
-      },
-      {
-        "type": "li",
-        "text": "UV Printing on Foam Board"
-      },
-      {
-        "type": "li",
-        "text": "UV Printing on ACP Sheets"
-      },
-      {
-        "type": "li",
-        "text": "UV Printing on Wood"
-      },
-      {
-        "type": "li",
-        "text": "UV Printing on Glass"
-      },
-      {
-        "type": "li",
-        "text": "Custom UV Printing"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "High-Resolution UV Printing"
-      },
-      {
-        "type": "li",
-        "text": "Commercial UV Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Material Printing"
-      },
-      {
-        "type": "h3",
-        "text": "5. Window Graphics & Frosted Glass Printing"
-      },
-      {
-        "type": "p",
-        "text": "Enhance your business interiors and storefront appearance with customized window graphics and frosted glass printing. Professional Neon provides professional window sticker printing, glass graphics and frosted film solutions for offices, retail shops, commercial buildings, restaurants and corporate spaces."
-      },
-      {
-        "type": "p",
-        "text": "Our window graphics are designed to improve branding, create attractive glass displays and provide decorative privacy solutions."
-      },
-      {
-        "type": "p",
-        "text": "We offer customized window graphics with company logos, promotional messages, decorative designs and branded glass applications."
-      },
-      {
-        "type": "p",
-        "text": "**Our window graphics and frosted services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Window Graphics Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Window Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Glass Sticker Printing"
-      },
-      {
-        "type": "li",
-        "text": "Frosted Glass Stickers"
-      },
-      {
-        "type": "li",
-        "text": "Frosted Glass Film Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Frosted Window Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Office Glass Frosting"
-      },
-      {
-        "type": "li",
-        "text": "Decorative Glass Stickers"
-      },
-      {
-        "type": "li",
-        "text": "Privacy Window Film"
-      },
-      {
-        "type": "li",
-        "text": "Printed Window Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Storefront Window Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Shop Window Stickers"
-      },
-      {
-        "type": "li",
-        "text": "Retail Window Advertising"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Glass Branding"
-      },
-      {
-        "type": "li",
-        "text": "Office Partition Frosting"
-      },
-      {
-        "type": "li",
-        "text": "Glass Door Stickers"
-      },
-      {
-        "type": "li",
-        "text": "Custom Window Decals"
-      },
-      {
-        "type": "li",
-        "text": "One-Way Vision Window Film"
-      },
-      {
-        "type": "li",
-        "text": "Perforated Window Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Window Stickers"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Window Branding"
-      },
-      {
-        "type": "li",
-        "text": "Window Graphics Design & Installation"
-      },
-      {
-        "type": "h3",
-        "text": "6. Acrylic & Foam Board Printing"
-      },
-      {
-        "type": "p",
-        "text": "Create professional advertising displays and promotional graphics with customized acrylic and foam board printing. Professional Neon offers high-quality printing on acrylic sheets and foam boards for exhibitions, retail displays, corporate branding, interior decoration and promotional applications."
-      },
-      {
-        "type": "p",
-        "text": "Our acrylic and foam board printing solutions provide attractive presentation options for businesses, offices, showrooms, exhibitions and events."
-      },
-      {
-        "type": "p",
-        "text": "We provide customized printing in different sizes, thicknesses, designs and finishes according to project requirements."
-      },
-      {
-        "type": "p",
-        "text": "**Our acrylic and foam board printing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Acrylic Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Foam Board Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Direct Acrylic Printing"
-      },
-      {
-        "type": "li",
-        "text": "UV Printing on Acrylic"
-      },
-      {
-        "type": "li",
-        "text": "Custom Acrylic Prints"
-      },
-      {
-        "type": "li",
-        "text": "Clear Acrylic Printing"
-      },
-      {
-        "type": "li",
-        "text": "Transparent Acrylic Printing"
-      },
-      {
-        "type": "li",
-        "text": "White Acrylic Printing"
-      },
-      {
-        "type": "li",
-        "text": "Printed Acrylic Panels"
-      },
-      {
-        "type": "li",
-        "text": "Acrylic Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Acrylic Sign Printing"
-      },
-      {
-        "type": "li",
-        "text": "Foam Board Digital Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Foam Board Prints"
-      },
-      {
-        "type": "li",
-        "text": "Printed Foam Board Panels"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Foam Board Printing"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Foam Board Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Photo Printing on Acrylic"
-      },
-      {
-        "type": "li",
-        "text": "Photo Printing on Foam Board"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Retail Display Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed Display Boards"
-      },
-      {
-        "type": "li",
-        "text": "Large-Format Acrylic Printing"
-      },
-      {
-        "type": "h3",
-        "text": "7. Exhibition Graphics & Display Printing"
-      },
-      {
-        "type": "p",
-        "text": "Make your exhibition stand and event space more attractive with professional exhibition graphics and customized display printing. Professional Neon provides complete exhibition printing solutions for trade shows, exhibitions, conferences, corporate events, product launches and promotional activities."
-      },
-      {
-        "type": "p",
-        "text": "We produce customized exhibition graphics featuring company logos, product information, promotional messages, brand colours and high-quality visual displays."
-      },
-      {
-        "type": "p",
-        "text": "Our exhibition printing solutions help businesses create professional brand presentations and improve visibility at events."
-      },
-      {
-        "type": "p",
-        "text": "**Our exhibition graphics services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Graphics Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Stand Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Exhibition Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Trade Show Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Booth Printing"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Backdrop Printing"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Display Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Wall Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Panel Printing"
-      },
-      {
-        "type": "li",
-        "text": "Fabric Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Branding"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Event Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Conference Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Product Launch Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Event Backdrop Printing"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Signage Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Display Panels"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Advertising Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Graphics Design & Installation"
-      },
-      {
-        "type": "h3",
-        "text": "8. Mesh Banner Printing"
-      },
-      {
-        "type": "p",
-        "text": "Promote your business with durable and professionally printed mesh banners. Professional Neon provides mesh banner printing in Dubai for outdoor advertising, building facades, construction sites, scaffolding covers, commercial projects and large-scale promotional campaigns."
-      },
-      {
-        "type": "p",
-        "text": "Mesh banners are suitable for outdoor applications where airflow through the printed material is beneficial."
-      },
-      {
-        "type": "p",
-        "text": "We provide customized mesh banner printing in different sizes with high-quality graphics, company branding and promotional designs."
-      },
-      {
-        "type": "p",
-        "text": "**Our mesh banner printing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Mesh Banner Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Custom Mesh Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Mesh Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Building Mesh Banners"
-      },
-      {
-        "type": "li",
-        "text": "Construction Mesh Banners"
-      },
-      {
-        "type": "li",
-        "text": "Scaffolding Mesh Banners"
-      },
-      {
-        "type": "li",
-        "text": "Building Facade Mesh Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Large-Format Mesh Printing"
-      },
-      {
-        "type": "li",
-        "text": "Perforated Mesh Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Advertising Mesh Banners"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Mesh Banners"
-      },
-      {
-        "type": "li",
-        "text": "Construction Site Mesh Printing"
-      },
-      {
-        "type": "li",
-        "text": "Real Estate Mesh Advertising"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Mesh Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed Mesh Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Full-Colour Mesh Printing"
-      },
-      {
-        "type": "li",
-        "text": "Building Wrap Mesh Printing"
-      },
-      {
-        "type": "li",
-        "text": "Outdoor Promotional Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Mesh Banner Design & Printing"
-      },
-      {
-        "type": "h3",
-        "text": "9. Backlit & Canvas Printing"
-      },
-      {
-        "type": "p",
-        "text": "Create attractive illuminated advertising displays and premium visual presentations with professional backlit and canvas printing solutions."
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon provides customized backlit printing for illuminated signboards, lightboxes, retail displays, exhibition stands and indoor advertising applications."
-      },
-      {
-        "type": "p",
-        "text": "We also offer canvas printing for decorative displays, corporate interiors, offices, showrooms, hotels, restaurants and commercial spaces."
-      },
-      {
-        "type": "p",
-        "text": "**Our backlit and canvas printing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Backlit Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Backlit Film Printing"
-      },
-      {
-        "type": "li",
-        "text": "Backlit Flex Printing"
-      },
-      {
-        "type": "li",
-        "text": "Backlit Lightbox Printing"
-      },
-      {
-        "type": "li",
-        "text": "Lightbox Graphics Printing"
-      },
-      {
-        "type": "li",
-        "text": "Backlit Signage Printing"
-      },
-      {
-        "type": "li",
-        "text": "Illuminated Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "LED Lightbox Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Fabric Backlit Printing"
-      },
-      {
-        "type": "li",
-        "text": "Translucent Backlit Graphics"
-      },
-      {
-        "type": "li",
-        "text": "High-Resolution Backlit Printing"
-      },
-      {
-        "type": "li",
-        "text": "Canvas Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Custom Canvas Printing"
-      },
-      {
-        "type": "li",
-        "text": "Photo Canvas Printing"
-      },
-      {
-        "type": "li",
-        "text": "Printed Canvas Artwork"
-      },
-      {
-        "type": "li",
-        "text": "Large-Format Canvas Printing"
-      },
-      {
-        "type": "li",
-        "text": "Wall Canvas Printing"
-      },
-      {
-        "type": "li",
-        "text": "Decorative Canvas Prints"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Canvas Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Canvas Wall Displays"
-      },
-      {
-        "type": "li",
-        "text": "Canvas Printing for Offices"
-      },
-      {
-        "type": "li",
-        "text": "Commercial Canvas Printing"
-      },
-      {
-        "type": "h3",
-        "text": "10. Roll-Up Stand Printing"
-      },
-      {
-        "type": "p",
-        "text": "Promote your business, products and services with professional roll-up stand printing. Professional Neon provides customized roll-up banner printing and portable display graphics for exhibitions, trade shows, conferences, retail promotions, corporate events and marketing campaigns."
-      },
-      {
-        "type": "p",
-        "text": "Our roll-up stands are designed for convenient transportation, quick setup and professional business presentations."
-      },
-      {
-        "type": "p",
-        "text": "We offer customized roll-up display printing with high-quality graphics, company branding and promotional messages."
-      },
-      {
-        "type": "p",
-        "text": "**Our roll-up stand printing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Roll-Up Stand Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Roll-Up Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Roll-Up Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Roll-Up Stands"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Roll-Up Banners"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Roll-Up Printing"
-      },
-      {
-        "type": "li",
-        "text": "Business Roll-Up Displays"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Roll-Up Banners"
-      },
-      {
-        "type": "li",
-        "text": "Portable Advertising Stands"
-      },
-      {
-        "type": "li",
-        "text": "Retractable Banner Printing"
-      },
-      {
-        "type": "li",
-        "text": "Indoor Promotional Displays"
-      },
-      {
-        "type": "li",
-        "text": "Trade Show Roll-Up Banners"
-      },
-      {
-        "type": "li",
-        "text": "Event Roll-Up Displays"
-      },
-      {
-        "type": "li",
-        "text": "Marketing Display Stands"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed Roll-Up Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Roll-Up Stand Design & Printing"
-      },
-      {
-        "type": "li",
-        "text": "Roll-Up Banner Suppliers UAE"
-      },
-      {
-        "type": "h3",
-        "text": "11. Pop-Up Stand Printing"
-      },
-      {
-        "type": "p",
-        "text": "Create impressive promotional displays with customized pop-up stand printing solutions. Professional Neon provides professional pop-up display graphics for exhibitions, trade shows, corporate events, conferences, product launches and promotional campaigns."
-      },
-      {
-        "type": "p",
-        "text": "Our pop-up display printing services help businesses create attractive presentation backgrounds and branded event spaces."
-      },
-      {
-        "type": "p",
-        "text": "We provide customized pop-up graphics featuring high-resolution images, company branding, promotional messages and professional visual designs."
-      },
-      {
-        "type": "p",
-        "text": "**Our pop-up stand printing services include:**"
-      },
-      {
-        "type": "li",
-        "text": "Pop-Up Stand Printing Dubai"
-      },
-      {
-        "type": "li",
-        "text": "Pop-Up Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Pop-Up Stand Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Pop-Up Displays"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Pop-Up Stands"
-      },
-      {
-        "type": "li",
-        "text": "Trade Show Pop-Up Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Backdrop Printing"
-      },
-      {
-        "type": "li",
-        "text": "Fabric Pop-Up Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Curved Pop-Up Displays"
-      },
-      {
-        "type": "li",
-        "text": "Straight Pop-Up Displays"
-      },
-      {
-        "type": "li",
-        "text": "Corporate Event Pop-Up Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Conference Display Printing"
-      },
-      {
-        "type": "li",
-        "text": "Portable Pop-Up Advertising Stands"
-      },
-      {
-        "type": "li",
-        "text": "Promotional Backdrop Printing"
-      },
-      {
-        "type": "li",
-        "text": "Custom Printed Display Graphics"
-      },
-      {
-        "type": "li",
-        "text": "Exhibition Branding Displays"
-      },
-      {
-        "type": "li",
-        "text": "Pop-Up Stand Design & Printing"
-      },
-      {
-        "type": "li",
-        "text": "Pop-Up Display Suppliers UAE"
+        "text": "We can help with artwork preparation, printing, finishing and installation where your project requires it."
       },
       {
         "type": "h2",
-        "text": "Why Choose Professional Neon for Printing Services in Dubai?"
+        "text": "What Do You Need Printed?"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising combines industry experience, professional printing capabilities and customized production solutions to deliver high-quality printing services for different business and advertising requirements."
+        "text": "Pick the job closest to yours. If it touches more than one, bring them together and keep your colours and branding consistent."
+      },
+      {
+        "type": "h3",
+        "text": "Stickers, Windows & Vehicle Graphics"
+      },
+      {
+        "type": "p",
+        "text": "Some of the most useful advertising sits on things you already own. Our sticker printing in Dubai covers labels, packaging, promotions, walls and floors, with different shapes, materials and finishes."
+      },
+      {
+        "type": "p",
+        "text": "For shops and offices, window graphics can carry your brand, while frosted glass stickers add privacy without building a wall. On the road, our vehicle graphics in Dubai put your name and contact details on cars, vans, trucks and company fleets."
       },
       {
         "type": "li",
-        "text": "**20+ Years of Experience:** Established in 2006, serving businesses and commercial projects with professional printing, advertising and branding solutions."
+        "text": "Die-cut, kiss-cut, clear and vinyl stickers"
       },
       {
         "type": "li",
-        "text": "**Complete Printing Solutions:** Sticker printing, banner printing, UV printing, flex printing, vehicle graphics, exhibition printing and more."
+        "text": "Product labels and packaging stickers"
       },
       {
         "type": "li",
-        "text": "**Customized Printing:** Printing solutions tailored to your brand identity, design, dimensions and project requirements."
+        "text": "Frosted film and one-way vision graphics"
       },
       {
         "type": "li",
-        "text": "**Quality Materials:** Suitable printing materials for indoor, outdoor, promotional and commercial applications."
+        "text": "Full and partial vehicle wraps"
       },
       {
         "type": "li",
-        "text": "**Large-Format Printing:** Professional large-format printing for advertising banners, building graphics and promotional displays."
+        "text": "Fleet branding and graphics installation"
+      },
+      {
+        "type": "h3",
+        "text": "Banner, Flex & Mesh Printing"
+      },
+      {
+        "type": "p",
+        "text": "When the message has to carry across a street or a busy shop floor, size and layout matter. We provide banner printing in Dubai for retail offers, events, property projects and outdoor campaigns."
+      },
+      {
+        "type": "p",
+        "text": "Flex printing suits advertising boards, shopfront displays and large promotions. For facades and scaffolding, mesh banner printing lets air pass through the material while carrying your graphics. Tell us the viewing distance so the important words get enough room."
       },
       {
         "type": "li",
-        "text": "**Professional Finishing:** Quality finishing options for customized advertising and branding materials."
+        "text": "Indoor and outdoor PVC banners"
       },
       {
         "type": "li",
-        "text": "**Design & Printing:** Complete support from artwork preparation and printing to finishing and installation where required."
+        "text": "Frontlit and backlit flex"
       },
       {
         "type": "li",
-        "text": "**UAE-Wide Service:** Serving Dubai, Sharjah, Abu Dhabi and other Emirates."
+        "text": "Construction and real estate banners"
+      },
+      {
+        "type": "li",
+        "text": "Scaffolding and building mesh"
+      },
+      {
+        "type": "li",
+        "text": "Large-format printing in full colour"
+      },
+      {
+        "type": "h3",
+        "text": "UV, Acrylic, Backlit & Canvas Printing"
+      },
+      {
+        "type": "p",
+        "text": "Not every message belongs on a banner. UV printing in Dubai can put detailed graphics directly onto suitable rigid and flat materials, including acrylic, foam board, wood and glass."
+      },
+      {
+        "type": "p",
+        "text": "Backlit prints bring lightboxes and retail displays to life. For offices, hotels and restaurants, canvas offers a softer way to show artwork, photography or brand stories. Sizes, thicknesses and finishes depend on the project."
+      },
+      {
+        "type": "li",
+        "text": "Printed acrylic panels and signs"
+      },
+      {
+        "type": "li",
+        "text": "Foam board display graphics"
+      },
+      {
+        "type": "li",
+        "text": "UV printing on PVC and ACP sheets"
+      },
+      {
+        "type": "li",
+        "text": "Backlit film and lightbox graphics"
+      },
+      {
+        "type": "li",
+        "text": "Photo and artwork canvas printing"
+      },
+      {
+        "type": "h3",
+        "text": "Exhibition, Roll-Up & Pop-Up Printing"
+      },
+      {
+        "type": "p",
+        "text": "At an event, visitors should know who you are before someone hands them a brochure. Our exhibition graphics include booth panels, backdrops and product information designed around your brand."
+      },
+      {
+        "type": "p",
+        "text": "Need something you can carry between events? Roll-up stand printing gives you a compact display with quick setup. Pop-up stands provide a wider branded background for conferences, launches and trade shows, in curved or straight styles."
+      },
+      {
+        "type": "li",
+        "text": "Exhibition wall and booth graphics"
+      },
+      {
+        "type": "li",
+        "text": "Event and conference backdrops"
+      },
+      {
+        "type": "li",
+        "text": "Retractable roll-up banners"
+      },
+      {
+        "type": "li",
+        "text": "Curved and straight pop-up displays"
+      },
+      {
+        "type": "li",
+        "text": "Fabric display printing"
       },
       {
         "type": "h2",
-        "text": "Professional Printing Company Serving Dubai, Sharjah & UAE"
+        "text": "Printing Company in Dubai, Sharjah & Across the UAE"
+      },
+      {
+        "type": "h3",
+        "text": "Wherever the Print Needs to Go, We Can Help"
       },
       {
         "type": "p",
-        "text": "Professional Neon Advertising is committed to providing customized printing solutions that help businesses improve brand visibility, promote products and services and create professional advertising displays."
+        "text": "We support projects in Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, subject to project requirements."
       },
       {
         "type": "p",
-        "text": "Whether you require sticker printing, banner printing, vehicle graphics, flex printing, UV printing, window graphics, frosted glass stickers, acrylic printing, foam board printing, exhibition graphics, mesh banners, backlit printing, canvas printing, roll-up stands or pop-up stand printing, our team can assist with your project requirements from concept to completion."
+        "text": "Share the location early, especially if the graphics need installation."
+      },
+      {
+        "type": "h3",
+        "text": "From One Sticker Job to a Whole Campaign"
       },
       {
         "type": "p",
-        "text": "We work with corporate companies, retail businesses, construction companies, property developers, advertising agencies, event organizers, exhibition companies, restaurants and commercial establishments to deliver attractive and effective printing solutions."
+        "text": "Start with sticker printing in Dubai for your packaging, then add banners, window graphics or event displays as your plans grow."
       },
       {
         "type": "p",
-        "text": "As a professional printing company in Dubai, Sharjah, Abu Dhabi, Ajman, Ras Al Khaimah, Fujairah and Umm Al Quwain, we support commercial, corporate and advertising projects throughout the UAE, subject to project requirements."
-      },
-      {
-        "type": "p",
-        "text": "If you are searching online for printing companies near you, digital printing services in UAE, large-format printing suppliers, sticker printing companies or banner printing companies in Dubai, Professional Neon Advertising is ready to assist with your project."
+        "text": "Keeping them with one team makes it easier to check that your logo and colours stay consistent."
       },
       {
         "type": "h2",
-        "text": "Get a Free Quote for Printing Services in Dubai"
+        "text": "Why Choose Professional Neon for Printing?"
+      },
+      {
+        "type": "li",
+        "text": "Industry experience since 2006"
+      },
+      {
+        "type": "li",
+        "text": "Sticker, banner, flex printing and exhibition services"
+      },
+      {
+        "type": "li",
+        "text": "UV printing in Dubai on suitable rigid materials"
+      },
+      {
+        "type": "li",
+        "text": "Vehicle graphics in Dubai for single vehicles and fleets"
+      },
+      {
+        "type": "li",
+        "text": "Materials for indoor and outdoor applications"
+      },
+      {
+        "type": "li",
+        "text": "Artwork preparation, finishing and installation where required"
+      },
+      {
+        "type": "li",
+        "text": "Service across Dubai, Sharjah, Abu Dhabi and the UAE"
+      },
+      {
+        "type": "h3",
+        "text": "Looking for a Best Printing Company in Dubai?"
       },
       {
         "type": "p",
-        "text": "Looking for professional printing companies, sticker printing suppliers, banner printing services or large-format printing companies in Dubai?"
+        "text": "Send Professional Neon your artwork, dimensions, quantity, preferred material and deadline. If you aren’t sure about some of them, tell us what you’re trying to do and we’ll help you work it out."
       },
       {
-        "type": "p",
-        "text": "Contact Professional Neon Advertising today for customized sticker printing, banner printing, vehicle graphics, flex printing, UV printing, window graphics, exhibition printing, acrylic printing, backlit printing and complete advertising printing solutions."
+        "type": "h2",
+        "text": "Whose Print Jobs Land With Us"
       },
       {
-        "type": "p",
-        "text": "Share your printing requirements, artwork, preferred materials, dimensions and quantity with our team to receive professional assistance and a customized quotation."
+        "type": "li",
+        "text": "The shop owner with an opening date and an empty front, ready for window graphics."
       },
       {
-        "type": "p",
-        "text": "**Professional Neon Advertising – Your Trusted Printing Company, Supplier & Advertising Printing Partner in UAE.**"
+        "type": "li",
+        "text": "The office manager whose meeting room needs privacy from frosted glass stickers."
+      },
+      {
+        "type": "li",
+        "text": "The exhibitor who needs exhibition graphics that say more than a logo."
+      },
+      {
+        "type": "li",
+        "text": "The business with plain vans and plenty of kilometres ahead of them."
+      },
+      {
+        "type": "li",
+        "text": "The developer with a long site boundary and a project worth announcing."
+      },
+      {
+        "type": "li",
+        "text": "The brand owner whose product is ready, except for the label."
       }
     ],
     "specialize": "",
