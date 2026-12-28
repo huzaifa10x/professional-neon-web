@@ -53,10 +53,11 @@ const TONES = {
 } as const;
 type Tone = Record<keyof (typeof TONES)["light"], string>;
 
-/** "fill" slides show the whole photo with nothing over it. Their white copy carries its own outline:
- *  a hard 1px dark edge all round (eight offsets), then two soft dark glows, so it reads on light and dark areas alike. */
-const FILL_TEXT =
-  "[text-shadow:1px_0_0_#0b1116,-1px_0_0_#0b1116,0_1px_0_#0b1116,0_-1px_0_#0b1116,1px_1px_0_#0b1116,-1px_-1px_0_#0b1116,1px_-1px_0_#0b1116,-1px_1px_0_#0b1116,0_2px_5px_rgba(0,0,0,0.9),0_0_14px_rgba(0,0,0,0.75)]";
+/** "fill" slides (client banner design): the photo spans the banner under a dark shade from the left,
+ *  strongest behind the copy and gone before the right half. */
+const FILL_SHADE =
+  "linear-gradient(90deg, rgba(10,16,20,0.9) 0%, rgba(10,16,20,0.84) 28%, rgba(10,16,20,0.62) 42%, rgba(10,16,20,0.3) 53%, rgba(10,16,20,0) 64%)";
+const FILL_TEXT = "[text-shadow:0_1px_3px_rgba(0,0,0,0.55)]";
 
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
@@ -153,14 +154,15 @@ export function HeroSlider() {
       }
     : heroSlides[textIndex].fill
       ? {
-          // White copy straight on the full photo: full-strength white, and a dark backing for the two
-          // outlined pieces (badge, second button) whose borders would vanish against the photo.
+          // Client banner design: white copy on the shaded photo, with dark pills for the badge,
+          // the second button and the service chips.
           ...baseTone,
-          badge: "border-brand bg-ink/85 text-brand [text-shadow:none]",
-          secondary: "border-white/80 bg-ink/80 text-white hover:bg-ink",
-          tagline: "text-white",
-          label: "text-white",
-          inline: "text-white",
+          badge: "border-brand/70 bg-ink/70 text-brand [text-shadow:none]",
+          secondary: "border-white/25 bg-ink/75 text-white hover:bg-ink",
+          tagline: "text-white/90",
+          dot: "text-white/70",
+          label: "text-white/75",
+          card: "border-white/20 bg-ink/70 text-white [text-shadow:none]",
         }
       : baseTone;
   let i = 0; // stagger index for .reveal items
@@ -248,16 +250,14 @@ export function HeroSlider() {
                 </div>
                 {/* Full-bleed photos carry no fade on desktop; phones and tablets keep one, as the
                     copy there sits straight on the photo. */}
-                {/* Full-bleed photos carry no fade on desktop; a "fill" photo never has anything over it. */}
-                {!s.fill && (
-                  <div
-                    aria-hidden="true"
-                    className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
-                    style={{
-                      background: overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
-                    }}
-                  />
-                )}
+                {/* Full-bleed photos carry no fade on desktop; a "fill" photo gets a dark shade from the left. */}
+                <div
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
+                  style={{
+                    background: s.fill ? FILL_SHADE : overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
+                  }}
+                />
               </div>
             ) : null,
           )}
@@ -280,19 +280,38 @@ export function HeroSlider() {
             <p
               className={`mt-[1.2vw] font-heading text-[min(3.5vw,30px)] font-bold leading-[1.15] tracking-[-0.01em] ${tone.title} lg:mt-2.5 lg:text-[clamp(26px,2.3vw,40px)]`}
             >
-              <span
-                className="reveal block"
-                style={{ "--i": i++ } as React.CSSProperties}
-              >
-                {slide.title[0]}
-              </span>
-              <span
-                className={`reveal block ${slide.accent ? tone.accent : ""} ${slide.smallAccent ? "mt-[0.15em] text-[0.62em] leading-[1.25] tracking-normal" : ""}`}
-                style={{ "--i": i++ } as React.CSSProperties}
-              >
-                {slide.title[1]}
-              </span>
+              {slide.titleRich ? (
+                slide.titleRich.map((line, n) => (
+                  <span key={n} className="reveal block" style={{ "--i": i++ } as React.CSSProperties}>
+                    {line.map((part) => (
+                      <span key={part.text} className={part.gold ? tone.accent : undefined}>
+                        {part.text}
+                      </span>
+                    ))}
+                  </span>
+                ))
+              ) : (
+                <>
+                  <span className="reveal block" style={{ "--i": i++ } as React.CSSProperties}>
+                    {slide.title[0]}
+                  </span>
+                  <span
+                    className={`reveal block ${slide.accent ? tone.accent : ""} ${slide.smallAccent ? "mt-[0.15em] text-[0.62em] leading-[1.25] tracking-normal" : ""}`}
+                    style={{ "--i": i++ } as React.CSSProperties}
+                  >
+                    {slide.title[1]}
+                  </span>
+                </>
+              )}
             </p>
+            {slide.subtitle && (
+              <p
+                className={`reveal mt-[0.6vw] font-heading text-[min(2.3vw,16px)] font-medium leading-snug ${tone.title} lg:mt-1.5 lg:text-[clamp(16px,1.35vw,22px)]`}
+                style={{ "--i": i++ } as React.CSSProperties}
+              >
+                {slide.subtitle}
+              </p>
+            )}
             <p
               className={`reveal mt-[1vw] flex flex-wrap items-center gap-x-[1vw] text-[min(1.9vw,14px)] font-medium leading-snug ${tone.tagline} lg:mt-2 lg:gap-x-2 lg:text-[clamp(13px,1vw,16px)]`}
               style={{ "--i": i++ } as React.CSSProperties}
@@ -309,12 +328,14 @@ export function HeroSlider() {
               ))}
             </p>
 
-            <Stats
-              theme={slide}
-              tone={tone}
-              boxed={heroSlides[textIndex].bleed}
-              style={{ "--i": i++ } as React.CSSProperties}
-            />
+            {!slide.statsLast && (
+              <Stats
+                theme={slide}
+                tone={tone}
+                boxed={heroSlides[textIndex].bleed}
+                style={{ "--i": i++ } as React.CSSProperties}
+              />
+            )}
 
             <div
               className="reveal mt-[1.8vw] flex items-center gap-3 [text-shadow:none] lg:mt-4"
@@ -361,6 +382,11 @@ export function HeroSlider() {
               tone={tone}
               style={{ "--i": i++ } as React.CSSProperties}
             />
+            {slide.statsLast && (
+              <div className="mt-3.5 hidden border-t border-white/20 lg:block [&>*]:mt-3">
+                <Stats theme={slide} tone={tone} style={{ "--i": i++ } as React.CSSProperties} />
+              </div>
+            )}
           </div>
         </div>
 

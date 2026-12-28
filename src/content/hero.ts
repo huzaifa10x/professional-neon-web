@@ -57,6 +57,12 @@ export const clientLogos: Record<ClientLogo, { name: string; width: number }> = 
 export type HeroTheme = {
   badge: { text: string; icon: "star" | "trophy" | "shield" };
   title: [string, string];
+  /** Title lines made of plain and gold pieces; when set it is shown instead of `title`. */
+  titleRich?: { text: string; gold?: boolean }[][];
+  /** A larger line directly under the title. */
+  subtitle?: string;
+  /** Stats go at the bottom, under a thin rule, instead of above the buttons. */
+  statsLast?: boolean;
   /** Second title line in gold. */
   accent: boolean;
   /** Second title line set smaller, for a long line that would otherwise wrap and overflow the banner. */
@@ -237,29 +243,33 @@ const events: HeroTheme = {
 
 const printing: HeroTheme = {
   badge: { text: "Premium large format & sticker printing in the UAE", icon: "star" },
-  title: ["High-Impact Branding", "Large Format Banner & Sticker Printing in UAE"],
-  accent: true,
-  smallAccent: true,
-  tagline: ["In-House Printing", "Outdoor Stickers & Banners", "Vehicle Graphics", "Flex Printing", "Sticker Cutting"],
+  // Layout and wording follow the client's banner design.
+  title: ["High-Impact Branding & Large-Format Printing", ""],
+  titleRich: [
+    [{ text: "High-Impact Branding " }, { text: "&", gold: true }],
+    [{ text: "Large-Format", gold: true }, { text: " Printing" }],
+  ],
+  subtitle: "Sticker, Banner & Vehicle Graphics in the UAE",
+  accent: false,
+  tagline: ["In-House Sharjah Facility", "20+ Years Experience", "10,000+ Completed Projects"],
   statsStyle: "figures",
+  statsLast: true,
   stats: [
     { value: "20+", label: "Years Experience", icon: "pr-award" },
     { value: "10,000+", label: "Completed Projects", icon: "pr-box" },
     { value: "100%", label: "In-House Sharjah Facility", icon: "pr-facility" },
   ],
-  cta: { label: "Request for Quote Now", href: "/contact-us/" },
-  secondaryCta: { label: "View Branding Projects", href: "/printing-dubai/" },
-  featuresStyle: "buttons",
+  cta: { label: "Request a Quote Now", href: "/contact-us/" },
+  secondaryCta: { label: "View Projects", href: "/printing-dubai/" },
+  featuresStyle: "chips",
   features: [
-    { label: "Sticker Printing", icon: "pb-sticker" },
-    { label: "Banner Printing", icon: "pb-banner" },
-    { label: "Flex Printing", icon: "pb-flex" },
-    { label: "Vehicle Branding", icon: "pb-vehicle" },
-    { label: "Sticker Cutting", icon: "pb-cutting" },
-    { label: "Window Graphics", icon: "pb-window" },
-    { label: "Flag Printing", icon: "pb-flag" },
-    { label: "Canvas Printing", icon: "pb-canvas" },
-    { label: "UV Printing", icon: "pb-uv" },
+    { label: "Sticker Printing", icon: "pr-sticker" },
+    { label: "Banner Printing", icon: "pr-banner" },
+    { label: "Flex Printing", icon: "fh-printer" },
+    { label: "Window Graphics", icon: "pr-window" },
+    { label: "Flag Printing", icon: "ev-flags" },
+    { label: "Canvas Printing", icon: "pr-canvas" },
+    { label: "UV Printing", icon: "pr-uv" },
   ],
   clients: { caption: "Approved & trusted by leading UAE brands", style: "logos", logos: BRAND_CLIENTS },
 };
@@ -272,7 +282,7 @@ const printing: HeroTheme = {
  * so its centre clears the fade behind the copy. focus: CSS object-position for the photo
  * (which part stays in view when the screen is narrower than the photo).
  * bleed: the photo fills the whole banner, behind the copy too, with no fade over it.
- * fill: the photo fills the whole banner too, with nothing over it; its white copy carries a dark outline and shadow.
+ * fill: the photo fills the whole banner too, under a dark shade from the left that fades out before the middle (client design).
  */
 export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string; shift?: number; bleed?: boolean; fill?: boolean }[] = [
   { image: "/images/hero/banner-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "70% 50%" },
