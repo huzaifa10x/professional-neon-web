@@ -53,10 +53,10 @@ const TONES = {
 } as const;
 type Tone = Record<keyof (typeof TONES)["light"], string>;
 
-/** "fill" slides: the photo spans the whole banner and a soft white fade comes in from the left, behind
- *  the copy. It ends before the middle of the photo, so the right two-thirds show at full brightness. */
-const FILL_FADE =
-  "linear-gradient(90deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.94) 30%, rgba(255,255,255,0.86) 40%, rgba(255,255,255,0.6) 49%, rgba(255,255,255,0.25) 57%, rgba(255,255,255,0) 66%)";
+/** "fill" slides show the whole photo with nothing over it. Their white copy carries its own outline:
+ *  a hard 1px dark edge all round (eight offsets), then two soft dark glows, so it reads on light and dark areas alike. */
+const FILL_TEXT =
+  "[text-shadow:1px_0_0_#0b1116,-1px_0_0_#0b1116,0_1px_0_#0b1116,0_-1px_0_#0b1116,1px_1px_0_#0b1116,-1px_-1px_0_#0b1116,1px_-1px_0_#0b1116,-1px_1px_0_#0b1116,0_2px_5px_rgba(0,0,0,0.9),0_0_14px_rgba(0,0,0,0.75)]";
 
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
@@ -151,7 +151,18 @@ export function HeroSlider() {
         tagline: "text-ink",
         dot: "text-ink",
       }
-    : baseTone;
+    : heroSlides[textIndex].fill
+      ? {
+          // White copy straight on the full photo: full-strength white, and a dark backing for the two
+          // outlined pieces (badge, second button) whose borders would vanish against the photo.
+          ...baseTone,
+          badge: "border-brand bg-ink/85 text-brand [text-shadow:none]",
+          secondary: "border-white/80 bg-ink/80 text-white hover:bg-ink",
+          tagline: "text-white",
+          label: "text-white",
+          inline: "text-white",
+        }
+      : baseTone;
   let i = 0; // stagger index for .reveal items
 
   const strip = slide.clients;
@@ -237,14 +248,16 @@ export function HeroSlider() {
                 </div>
                 {/* Full-bleed photos carry no fade on desktop; phones and tablets keep one, as the
                     copy there sits straight on the photo. */}
-                {/* Full-bleed photos carry no fade on desktop; a "fill" photo gets a soft white fade from the left. */}
-                <div
-                  aria-hidden="true"
-                  className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
-                  style={{
-                    background: s.fill ? FILL_FADE : overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
-                  }}
-                />
+                {/* Full-bleed photos carry no fade on desktop; a "fill" photo never has anything over it. */}
+                {!s.fill && (
+                  <div
+                    aria-hidden="true"
+                    className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
+                    style={{
+                      background: overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
+                    }}
+                  />
+                )}
               </div>
             ) : null,
           )}
@@ -254,7 +267,7 @@ export function HeroSlider() {
         <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-6">
           <div
             key={textIndex}
-            className={`hero-copy relative max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : ""}`}
+            className={`hero-copy relative max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : heroSlides[textIndex].fill ? FILL_TEXT : ""}`}
             data-state={copyState}
           >
             <p
