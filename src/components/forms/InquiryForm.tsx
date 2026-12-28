@@ -312,7 +312,7 @@ export function InquiryForm({ variant = "default", title, submitLabel = "Send Me
         <div className={variant === "default" ? undefined : "sm:col-span-2"}>
           {withIcons ? (
             <div className={s.textareaWrap}>
-              <span className="grid w-[52px] shrink-0 place-items-center" aria-hidden="true">
+              <span className="flex w-[52px] shrink-0 justify-center pt-[14px]" aria-hidden="true">
                 <Image src="/images/icons/pages/chat.webp" alt="" width={26} height={26} className="size-[26px] object-contain" />
               </span>
               <MessageBox fid={fid} value={values.message} onChange={(v) => update("message", v)} invalid={!!visibleErrors.message} describedBy={describe("message")} className={s.textarea} />
