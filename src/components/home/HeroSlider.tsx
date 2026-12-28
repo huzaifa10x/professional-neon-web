@@ -148,7 +148,7 @@ export function HeroSlider() {
       }
     : heroSlides[textIndex].fill
       ? {
-          // Copy straight on a bright photo with no tint or shadow: plain black text (client request);
+          // Plain black copy with no shadow, on a soft white panel over the bright photo (client request);
           // the gold line, gold icons and the badge keep their colours.
           ...baseTone,
           badge: "border-brand/80 bg-ink/75 text-brand",
@@ -264,9 +264,19 @@ export function HeroSlider() {
         <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-6">
           <div
             key={textIndex}
-            className={`hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : ""}`}
+            className={`hero-copy relative max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : ""}`}
             data-state={copyState}
           >
+            {/* "fill" slides: a soft white panel behind the black copy, a little larger than the text block.
+                It fades with the copy, so it never sits empty over the next slide's photo. */}
+            {heroSlides[textIndex].fill && (
+              <span
+                aria-hidden="true"
+                className={`pointer-events-none absolute -inset-x-[2.2vw] -inset-y-[1.6vw] -z-10 rounded-[2vw] bg-white/85 shadow-[0_10px_30px_-12px_rgba(13,23,29,0.35)] backdrop-blur-[2px] transition-opacity duration-300 lg:-inset-x-6 lg:-inset-y-4 lg:rounded-2xl ${
+                  copyState === "leaving" || copyState === "hidden" ? "opacity-0" : "opacity-100"
+                }`}
+              />
+            )}
             <p
               className={`reveal inline-flex items-center gap-[1vw] rounded-full border px-[1.5vw] py-[0.5vw] text-[min(1.4vw,11px)] font-semibold uppercase leading-none tracking-[0.05em] ${tone.badge} lg:gap-1.5 lg:px-2.5 lg:py-1 lg:text-[10px] lg:tracking-[0.06em] 2xl:text-[11px]`}
               style={{ "--i": i++ } as React.CSSProperties}
