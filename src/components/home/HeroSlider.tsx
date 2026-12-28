@@ -148,12 +148,16 @@ export function HeroSlider() {
       }
     : heroSlides[textIndex].fill
       ? {
-          // Copy straight on a bright photo with no tint: the badge and the outline button get a dark backing.
+          // Copy straight on a bright photo with no tint or shadow: plain black text (client request);
+          // the gold line, gold icons and the badge keep their colours.
           ...baseTone,
-          badge: "border-brand/80 bg-ink/75 text-brand [text-shadow:none]",
-          secondary: "border-white/70 bg-ink/65 text-white hover:bg-ink/80",
-          tagline: "text-white",
-          label: "text-white",
+          badge: "border-brand/80 bg-ink/75 text-brand",
+          title: "text-ink",
+          tagline: "text-ink",
+          value: "text-ink",
+          label: "text-ink",
+          secondary: TONES.light.secondary,
+          inline: "text-ink",
         }
       : baseTone;
   let i = 0; // stagger index for .reveal items
@@ -260,7 +264,7 @@ export function HeroSlider() {
         <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-6">
           <div
             key={textIndex}
-            className={`hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : heroSlides[textIndex].fill ? "[text-shadow:0_0_2px_#000,0_0_4px_#000,0_1px_6px_rgba(0,0,0,0.95),0_0_14px_rgba(0,0,0,0.9),0_0_28px_rgba(0,0,0,0.7)]" : ""}`}
+            className={`hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : ""}`}
             data-state={copyState}
           >
             <p
