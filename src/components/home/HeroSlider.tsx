@@ -53,10 +53,6 @@ const TONES = {
 } as const;
 type Tone = Record<keyof (typeof TONES)["light"], string>;
 
-/** Dark tint for a photo that fills the whole banner: strong behind the copy, clear by the right half. */
-const FILL_TINT =
-  "linear-gradient(90deg, rgba(13,20,24,0.9) 0%, rgba(13,20,24,0.82) 30%, rgba(13,20,24,0.55) 48%, rgba(13,20,24,0.18) 64%, rgba(13,20,24,0) 78%)";
-
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
 const overlay = (rgb: string) =>
@@ -150,7 +146,16 @@ export function HeroSlider() {
         tagline: "text-ink",
         dot: "text-ink",
       }
-    : baseTone;
+    : heroSlides[textIndex].fill
+      ? {
+          // Copy straight on a bright photo with no tint: the badge and the outline button get a dark backing.
+          ...baseTone,
+          badge: "border-brand/80 bg-ink/75 text-brand [text-shadow:none]",
+          secondary: "border-white/70 bg-ink/65 text-white hover:bg-ink/80",
+          tagline: "text-white",
+          label: "text-white",
+        }
+      : baseTone;
   let i = 0; // stagger index for .reveal items
 
   const strip = slide.clients;
@@ -236,13 +241,16 @@ export function HeroSlider() {
                 </div>
                 {/* Full-bleed photos carry no fade on desktop; phones and tablets keep one, as the
                     copy there sits straight on the photo. */}
-                <div
-                  aria-hidden="true"
-                  className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
-                  style={{
-                    background: s.fill ? FILL_TINT : overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
-                  }}
-                />
+                {/* A "fill" photo carries no tint at all: its copy is kept readable by a text shadow. */}
+                {!s.fill && (
+                  <div
+                    aria-hidden="true"
+                    className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
+                    style={{
+                      background: overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
+                    }}
+                  />
+                )}
               </div>
             ) : null,
           )}
@@ -252,7 +260,7 @@ export function HeroSlider() {
         <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-6">
           <div
             key={textIndex}
-            className={`hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : ""}`}
+            className={`hero-copy max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : heroSlides[textIndex].fill ? "[text-shadow:0_0_2px_#000,0_0_4px_#000,0_1px_6px_rgba(0,0,0,0.95),0_0_14px_rgba(0,0,0,0.9),0_0_28px_rgba(0,0,0,0.7)]" : ""}`}
             data-state={copyState}
           >
             <p
@@ -623,7 +631,7 @@ function Features({
           <li key={f.label}>
             <Link
               href={f.href ?? theme.cta.href}
-              className="group flex h-8 items-center gap-1.5 rounded-lg border border-[#e0a100]/70 bg-gradient-to-br from-[#ffcf2e] via-[#ffc41a] to-[#f5a800] px-2 font-heading text-[11px] font-bold text-ink shadow-[0_2px_5px_rgba(13,23,29,0.18),inset_0_1px_0_rgba(255,255,255,0.35)] transition hover:from-[#ffc61a] hover:via-[#f9b90a] hover:to-[#eaa000] xl:h-9 xl:gap-2 xl:rounded-[10px] xl:px-3 xl:text-[13px]"
+              className="group flex h-8 items-center gap-1.5 rounded-lg border border-[#e0a100]/70 [text-shadow:none] bg-gradient-to-br from-[#ffcf2e] via-[#ffc41a] to-[#f5a800] px-2 font-heading text-[11px] font-bold text-ink shadow-[0_2px_5px_rgba(13,23,29,0.18),inset_0_1px_0_rgba(255,255,255,0.35)] transition hover:from-[#ffc61a] hover:via-[#f9b90a] hover:to-[#eaa000] xl:h-9 xl:gap-2 xl:rounded-[10px] xl:px-3 xl:text-[13px]"
             >
               <HeroIcon name={f.icon} className="size-[18px] xl:size-[22px]" />
               <span className="whitespace-nowrap">{f.label}</span>

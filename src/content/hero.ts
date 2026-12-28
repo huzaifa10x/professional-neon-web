@@ -272,7 +272,7 @@ const printing: HeroTheme = {
  * so its centre clears the fade behind the copy. focus: CSS object-position for the photo
  * (which part stays in view when the screen is narrower than the photo).
  * bleed: the photo fills the whole banner, behind the copy too, with no fade over it.
- * fill: the photo fills the whole banner too, under a dark tint on the copy side that keeps white text readable.
+ * fill: the photo fills the whole banner too, with no tint; white copy is kept readable by a dark text shadow.
  */
 export const heroSlides: { image: string; alt: string; theme: HeroTheme; dark?: boolean; focus?: string; shift?: number; bleed?: boolean; fill?: boolean }[] = [
   { image: "/images/hero/banner-exhibition.webp", alt: "Hikma exhibition stand built by Professional Neon", theme: exhibition, dark: true, focus: "70% 50%" },
