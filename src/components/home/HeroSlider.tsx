@@ -53,6 +53,11 @@ const TONES = {
 } as const;
 type Tone = Record<keyof (typeof TONES)["light"], string>;
 
+/** "fill" slides: the photo spans the whole banner and a soft white fade comes in from the left, behind
+ *  the copy. It ends before the middle of the photo, so the right two-thirds show at full brightness. */
+const FILL_FADE =
+  "linear-gradient(90deg, rgba(255,255,255,0.96) 0%, rgba(255,255,255,0.94) 30%, rgba(255,255,255,0.86) 40%, rgba(255,255,255,0.6) 49%, rgba(255,255,255,0.25) 57%, rgba(255,255,255,0) 66%)";
+
 /** Photo sits right of --il (the copy column ends around --pl). Only the photo's first --fw is
  *  faded into the banner colour; the rest of it shows at full strength under a ~2% tint. */
 const overlay = (rgb: string) =>
@@ -146,20 +151,7 @@ export function HeroSlider() {
         tagline: "text-ink",
         dot: "text-ink",
       }
-    : heroSlides[textIndex].fill
-      ? {
-          // Plain black copy with no shadow, on a soft white panel over the bright photo (client request);
-          // the gold line, gold icons and the badge keep their colours.
-          ...baseTone,
-          badge: "border-brand/80 bg-ink/75 text-brand",
-          title: "text-ink",
-          tagline: "text-ink",
-          value: "text-ink",
-          label: "text-ink",
-          secondary: TONES.light.secondary,
-          inline: "text-ink",
-        }
-      : baseTone;
+    : baseTone;
   let i = 0; // stagger index for .reveal items
 
   const strip = slide.clients;
@@ -245,16 +237,14 @@ export function HeroSlider() {
                 </div>
                 {/* Full-bleed photos carry no fade on desktop; phones and tablets keep one, as the
                     copy there sits straight on the photo. */}
-                {/* A "fill" photo carries no tint at all: its copy is kept readable by a text shadow. */}
-                {!s.fill && (
-                  <div
-                    aria-hidden="true"
-                    className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
-                    style={{
-                      background: overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
-                    }}
-                  />
-                )}
+                {/* Full-bleed photos carry no fade on desktop; a "fill" photo gets a soft white fade from the left. */}
+                <div
+                  aria-hidden="true"
+                  className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
+                  style={{
+                    background: s.fill ? FILL_FADE : overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
+                  }}
+                />
               </div>
             ) : null,
           )}
@@ -267,16 +257,6 @@ export function HeroSlider() {
             className={`hero-copy relative max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : ""}`}
             data-state={copyState}
           >
-            {/* "fill" slides: a soft white panel behind the black copy, a little larger than the text block.
-                It fades with the copy, so it never sits empty over the next slide's photo. */}
-            {heroSlides[textIndex].fill && (
-              <span
-                aria-hidden="true"
-                className={`pointer-events-none absolute -inset-x-[2.2vw] -inset-y-[1.6vw] -z-10 rounded-[2vw] bg-white/85 shadow-[0_10px_30px_-12px_rgba(13,23,29,0.35)] backdrop-blur-[2px] transition-opacity duration-300 lg:-inset-x-6 lg:-inset-y-4 lg:rounded-2xl ${
-                  copyState === "leaving" || copyState === "hidden" ? "opacity-0" : "opacity-100"
-                }`}
-              />
-            )}
             <p
               className={`reveal inline-flex items-center gap-[1vw] rounded-full border px-[1.5vw] py-[0.5vw] text-[min(1.4vw,11px)] font-semibold uppercase leading-none tracking-[0.05em] ${tone.badge} lg:gap-1.5 lg:px-2.5 lg:py-1 lg:text-[10px] lg:tracking-[0.06em] 2xl:text-[11px]`}
               style={{ "--i": i++ } as React.CSSProperties}
