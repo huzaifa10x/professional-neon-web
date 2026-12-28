@@ -78,6 +78,8 @@ export function HeroSlider() {
   const timers = useRef<number[]>([]);
   const bgRef = useRef(0);
   const touchX = useRef(0);
+  const mouseX = useRef<number | null>(null);
+  const dragged = useRef(false);
 
   const mount = useCallback((...indexes: number[]) => {
     setMounted((prev) => {
@@ -129,10 +131,8 @@ export function HeroSlider() {
 
   useEffect(() => {
     if (paused) return;
-    const reduce = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    ).matches;
-    if (reduce) return;
+    // Runs for everyone, including visitors whose system asks for reduced motion (common on Windows,
+    // where "Animation effects" is often off): for them the slides change with a plain fade (see globals.css).
     const id = window.setInterval(() => {
       if (document.visibilityState === "visible") goTo(bgRef.current + 1);
     }, AUTOPLAY_MS);
@@ -162,13 +162,35 @@ export function HeroSlider() {
         aria-roledescription="carousel"
         aria-label="Featured work"
         className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] [--il:calc(var(--pl)-20vw)] [--fw:26vw] lg:[--il:calc(var(--pl)-12vw)] lg:[--fw:18vw] lg:aspect-auto lg:h-[max(456px,calc(100vw*544/1865))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
-        onMouseEnter={() => setPaused(true)}
-        onMouseLeave={() => setPaused(false)}
+        // Not paused on hover: on a desktop the mouse usually rests over this large banner, which
+        // stopped the slides for good. Keyboard focus inside still holds them.
         onFocus={() => setPaused(true)}
         onBlur={() => setPaused(false)}
         onTouchStart={(e) => {
           touchX.current = e.touches[0].clientX;
         }}
+        // Mouse drag left or right changes the slide too (a mouse has no swipe).
+        onPointerDown={(e) => {
+          if (e.pointerType === "mouse" && e.button === 0) mouseX.current = e.clientX;
+        }}
+        onPointerUp={(e) => {
+          if (e.pointerType !== "mouse" || mouseX.current === null) return;
+          const dx = e.clientX - mouseX.current;
+          mouseX.current = null;
+          if (Math.abs(dx) > 60) {
+            dragged.current = true;
+            goTo(bgRef.current + (dx < 0 ? 1 : -1));
+          }
+        }}
+        onClickCapture={(e) => {
+          // A drag must not also follow the link or button it ended on.
+          if (dragged.current) {
+            dragged.current = false;
+            e.preventDefault();
+            e.stopPropagation();
+          }
+        }}
+        onDragStart={(e) => e.preventDefault()}
         onTouchEnd={(e) => {
           const dx = e.changedTouches[0].clientX - touchX.current;
           if (Math.abs(dx) > 40) goTo(bgRef.current + (dx < 0 ? 1 : -1));

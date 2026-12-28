@@ -3,7 +3,14 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
-/** Scroll-snap image carousel: two images per view on larger screens, arrows and page dots. */
+/** Slides advance on their own this often; hovering, focusing or dragging the carousel holds them. */
+const AUTOPLAY_MS = 5000;
+
+/**
+ * Scroll-snap image carousel: two images per view on larger screens, arrows and page dots.
+ * A trackpad or a finger scrolls it sideways natively; a mouse (the usual Windows setup) cannot,
+ * so it also slides by click-and-drag and advances on its own.
+ */
 export function PortfolioGallery({ images }: { images: { src: string; alt: string }[] }) {
   const track = useRef<HTMLUListElement>(null);
   const [page, setPage] = useState(0);
@@ -33,11 +40,84 @@ export function PortfolioGallery({ images }: { images: { src: string; alt: strin
     el.scrollTo({ left: next * el.clientWidth, behavior: "smooth" });
   };
 
+  // Autoplay, held while the pointer or keyboard focus is on the carousel or the tab is hidden.
+  const [held, setHeld] = useState(false);
+  const pagesRef = useRef(pages);
+  useEffect(() => {
+    pagesRef.current = pages;
+  }, [pages]);
+  useEffect(() => {
+    if (held) return;
+    const id = window.setInterval(() => {
+      const el = track.current;
+      if (!el || pagesRef.current < 2 || document.visibilityState !== "visible") return;
+      const now = Math.round(el.scrollLeft / el.clientWidth);
+      el.scrollTo({ left: ((now + 1) % pagesRef.current) * el.clientWidth, behavior: "smooth" });
+    }, AUTOPLAY_MS);
+    return () => window.clearInterval(id);
+  }, [held]);
+
+  // Click-and-drag with a mouse. Snapping is switched off while dragging and the nearest page is
+  // settled on release; a drag also swallows the click that would follow it.
+  const drag = useRef<{ x: number; left: number; moved: boolean } | null>(null);
+  const [dragging, setDragging] = useState(false);
+  const onPointerDown = (e: React.PointerEvent<HTMLUListElement>) => {
+    if (e.pointerType !== "mouse" || e.button !== 0) return;
+    drag.current = { x: e.clientX, left: e.currentTarget.scrollLeft, moved: false };
+  };
+  const onPointerMove = (e: React.PointerEvent<HTMLUListElement>) => {
+    const d = drag.current;
+    if (!d) return;
+    const dx = e.clientX - d.x;
+    if (!d.moved && Math.abs(dx) < 6) return;
+    if (!d.moved) {
+      d.moved = true;
+      setDragging(true);
+      e.currentTarget.setPointerCapture(e.pointerId);
+    }
+    e.currentTarget.scrollLeft = d.left - dx;
+  };
+  const endDrag = (e: React.PointerEvent<HTMLUListElement>) => {
+    const d = drag.current;
+    drag.current = null;
+    if (!d?.moved) return;
+    const el = e.currentTarget;
+    const dx = e.clientX - d.x;
+    const from = Math.round(d.left / el.clientWidth);
+    // A short flick is enough to move one page; otherwise settle on the nearest.
+    const target = Math.abs(dx) > 50 ? from + (dx < 0 ? 1 : -1) : Math.round(el.scrollLeft / el.clientWidth);
+    const max = Math.max(0, pagesRef.current - 1);
+    el.scrollTo({ left: Math.min(max, Math.max(0, target)) * el.clientWidth, behavior: "smooth" });
+    // Snapping comes back once the glide has had time to finish.
+    window.setTimeout(() => setDragging(false), 450);
+  };
+
   return (
-    <div className="relative" aria-roledescription="carousel" aria-label="Project gallery">
+    <div
+      className="relative"
+      aria-roledescription="carousel"
+      aria-label="Project gallery"
+      onPointerEnter={(e) => e.pointerType === "mouse" && setHeld(true)}
+      onPointerLeave={() => setHeld(false)}
+      onFocus={() => setHeld(true)}
+      onBlur={() => setHeld(false)}
+      onTouchStart={() => setHeld(true)}
+      onTouchEnd={() => setHeld(false)}
+    >
       <ul
         ref={track}
-        className="flex snap-x snap-mandatory overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+        onPointerDown={onPointerDown}
+        onPointerMove={onPointerMove}
+        onPointerUp={endDrag}
+        onPointerCancel={endDrag}
+        onClickCapture={(e) => {
+          if (dragging) {
+            e.preventDefault();
+            e.stopPropagation();
+          }
+        }}
+        onDragStart={(e) => e.preventDefault()}
+        className={`flex cursor-grab overflow-x-auto select-none [scrollbar-width:none] active:cursor-grabbing [&::-webkit-scrollbar]:hidden ${dragging ? "" : "snap-x snap-mandatory"}`}
       >
         {images.map((img, i) => (
           <li key={img.src} className="w-full shrink-0 snap-start px-2 md:w-1/2 md:px-3" aria-label={`${i + 1} of ${images.length}`}>
@@ -48,6 +128,7 @@ export function PortfolioGallery({ images }: { images: { src: string; alt: strin
                 fill
                 sizes="(min-width: 1200px) 560px, (min-width: 768px) 46vw, 92vw"
                 loading={i < 2 ? "eager" : "lazy"}
+                draggable={false}
                 className="object-cover"
               />
             </div>
