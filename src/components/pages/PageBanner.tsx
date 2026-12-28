@@ -10,6 +10,7 @@ export function PageBanner({
   eyebrow,
   crumbs,
   titleAs: Title = "h2",
+  focusClass = "object-[75%_center]",
   photo = false,
 }: {
   image: string;
@@ -18,6 +19,8 @@ export function PageBanner({
   crumbs: Crumb[];
   /** Heading level of the title. Matches the live page, where the banner title is not always the h1. */
   titleAs?: "h1" | "h2" | "p";
+  /** Which part of a wide image shows on phones, where the banner is much narrower than the image. */
+  focusClass?: string;
   /** Kept for callers; no longer draws anything. */
   overlay?: boolean;
   /** A plain photo (not a designed banner): placed on the right, with a solid dark area for the
@@ -72,7 +75,7 @@ export function PageBanner({
           fetchPriority="high"
           sizes="100vw"
           quality={75}
-          className="-z-10 object-cover object-[75%_center] md:object-right"
+          className={`-z-10 object-cover ${focusClass} md:object-right`}
         />
         <div className="container-site flex min-h-[230px] flex-col justify-center py-12 md:min-h-[clamp(280px,19.8vw,380px)]">
           {eyebrow ? (

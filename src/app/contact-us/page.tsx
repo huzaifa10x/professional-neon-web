@@ -43,7 +43,7 @@ export default function ContactPage() {
       <section className="relative isolate">
         <div className="relative isolate overflow-hidden bg-ink text-white [border-bottom-left-radius:50%_70px] [border-bottom-right-radius:50%_70px] md:[border-bottom-left-radius:50%_120px] md:[border-bottom-right-radius:50%_120px]">
           <Image
-            src="/images/pages/contact-banner.webp"
+            src="/images/pages/contact-banner-phone.webp"
             alt=""
             fill
             preload
