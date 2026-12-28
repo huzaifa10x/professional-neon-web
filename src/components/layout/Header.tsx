@@ -95,70 +95,11 @@ function useDropdown() {
   return { closed, close, open: () => setClosed(false), itemProps, panelCls, chevronCls };
 }
 
-function MenuThumb({ src, show, className }: { src: string; show: boolean; className: string }) {
-  return (
-    <span className={`relative block shrink-0 overflow-hidden rounded-md bg-surface ${className}`}>
-      {show && <Image src={src} alt="" fill sizes="96px" quality={60} className="object-cover" />}
-    </span>
-  );
-}
-
-/** A Portfolios column: the group title and its services, each with a picture. Not headings: the menu is on every page, before its h1. */
-function MegaGroup({
-  group,
-  show,
-  twoCols = false,
-  onNavigate,
-}: {
-  group: NavGroup;
-  show: boolean;
-  twoCols?: boolean;
-  onNavigate: () => void;
-}) {
-  const title = (
-    <>
-      <MenuThumb src={group.image} show={show} className="h-11 w-14" />
-      <span>{group.label}</span>
-    </>
-  );
-  const titleCls = "flex items-center gap-3 font-heading text-[15px] font-bold text-ink";
-  return (
-    <div>
-      <p>
-        {group.href ? (
-          <Link href={group.href} prefetch={false} onClick={onNavigate} className={`${titleCls} rounded-lg transition-colors hover:text-brand-dark`}>
-            {title}
-          </Link>
-        ) : (
-          <span className={titleCls}>{title}</span>
-        )}
-      </p>
-      {group.links.length > 0 && (
-        <ul className={`mt-3 grid gap-x-5 gap-y-1 border-t border-line pt-3 ${twoCols ? "grid-cols-2" : ""}`}>
-          {group.links.map((link) => (
-            <li key={link.href}>
-              <Link
-                href={link.href}
-                prefetch={false}
-                onClick={onNavigate}
-                className="flex items-center gap-3 rounded-lg p-1.5 text-[13.5px] font-medium leading-tight text-ink-2 transition-colors hover:bg-surface hover:text-brand-dark"
-              >
-                <MenuThumb src={link.image} show={show} className="h-9 w-12" />
-                {link.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-      )}
-    </div>
-  );
-}
-
+/** The Portfolios mega menu: the six services as picture cards, each opening its service page. */
 function MegaMenu({ item, active }: { item: Extract<NavItem, { groups: NavGroup[] }>; active: boolean }) {
-  // Thumbnails load the first time the menu opens, not with every page.
+  // Pictures load the first time the menu opens, not with every page.
   const [show, setShow] = useState(false);
   const dd = useDropdown();
-  const [signage, events, ...rest] = item.groups;
   return (
     <li
       className="group"
@@ -177,24 +118,50 @@ function MegaMenu({ item, active }: { item: Extract<NavItem, { groups: NavGroup[
         onClick={dd.open}
       >
         {item.label}
-        <ChevronDown className={`size-4 transition-transform group-hover:rotate-180 group-focus-within:rotate-180 ${dd.chevronCls}`} />
+        <ChevronDown className={`size-4 transition-transform duration-300 group-hover:rotate-180 group-focus-within:rotate-180 ${dd.chevronCls}`} />
       </button>
-      {/* Spans the header; the top padding bridges the gap between the button and the panel. */}
-      <div data-dropdown-panel className={`invisible absolute inset-x-0 top-[calc(100%-16px)] z-50 pt-[18px] opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100 ${dd.panelCls}`}>
+      {/* Spans the header; the top padding bridges the gap between the button and the panel.
+          Opening: the panel fades and slides down, then the cards rise in one after another. */}
+      <div
+        data-dropdown-panel
+        className={`invisible absolute inset-x-0 top-[calc(100%-16px)] z-50 -translate-y-2 pt-[18px] opacity-0 transition-[opacity,transform,visibility] duration-300 ease-out group-hover:visible group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:visible group-focus-within:translate-y-0 group-focus-within:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none ${dd.panelCls}`}
+      >
         <div className="border-y border-line bg-white shadow-[0_24px_48px_-24px_rgba(13,23,29,0.35)]">
-          <div className="container-site grid grid-cols-12 gap-8 py-7">
-            <div className="col-span-6">
-              <MegaGroup group={signage} show={show} twoCols onNavigate={dd.close} />
-            </div>
-            <div className="col-span-3 border-l border-line pl-8">
-              <MegaGroup group={events} show={show} onNavigate={dd.close} />
-            </div>
-            <div className="col-span-3 space-y-5 border-l border-line pl-8">
-              {rest.map((group) => (
-                <MegaGroup key={group.label} group={group} show={show} onNavigate={dd.close} />
-              ))}
-            </div>
-          </div>
+          <ul className="container-site grid grid-cols-6 gap-4 py-7 xl:gap-5">
+            {item.groups.map((g, i) => (
+              <li
+                key={g.label}
+                style={{ transitionDelay: `${60 + i * 45}ms` }}
+                className="translate-y-3 opacity-0 transition-[opacity,transform] duration-300 ease-out group-hover:translate-y-0 group-hover:opacity-100 group-focus-within:translate-y-0 group-focus-within:opacity-100 motion-reduce:translate-y-0 motion-reduce:transition-none"
+              >
+                <Link
+                  href={g.href ?? "/"}
+                  prefetch={false}
+                  onClick={dd.close}
+                  className="group/card flex h-full flex-col overflow-hidden rounded-xl border border-line bg-white outline-none transition-[box-shadow,border-color,transform] duration-300 hover:-translate-y-1 hover:border-brand hover:shadow-[0_16px_30px_-16px_rgba(13,23,29,0.45)] focus-visible:border-brand focus-visible:ring-2 focus-visible:ring-brand/60"
+                >
+                  <span className="relative block aspect-[16/10] shrink-0 overflow-hidden bg-surface">
+                    {show && (
+                      <Image
+                        src={g.image}
+                        alt=""
+                        fill
+                        sizes="(min-width: 1280px) 190px, 16vw"
+                        quality={70}
+                        className="object-cover transition-transform duration-500 group-hover/card:scale-105"
+                      />
+                    )}
+                  </span>
+                  <span className="flex min-h-[58px] flex-1 items-center justify-between gap-2 border-t-2 border-brand px-3 py-2.5 font-heading text-[13px] font-bold leading-snug text-ink xl:text-[14px]">
+                    {g.label}
+                    <svg viewBox="0 0 16 16" className="size-3.5 shrink-0 text-brand-dark transition-transform duration-300 group-hover/card:translate-x-1" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                      <path d="M3.3 8h9.4M8.7 4l4 4-4 4" />
+                    </svg>
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </div>
       </div>
     </li>
@@ -267,7 +234,35 @@ function MobileItem({ item, onNavigate }: { item: NavItem; onNavigate: () => voi
       </li>
     );
   }
-  const links = "groups" in item ? item.groups.flatMap((g) => (g.href ? [{ label: g.label, href: g.href }, ...g.links] : g.links)) : item.links;
+  if ("groups" in item) {
+    return (
+      <li className="border-b border-white/10">
+        <details className="group">
+          <summary className="flex cursor-pointer list-none items-center justify-between py-3.5 font-semibold text-white/90 group-open:text-brand">
+            {item.label}
+            <ChevronDown className="size-4 transition-transform group-open:rotate-180" />
+          </summary>
+          <ul className="grid grid-cols-2 gap-2.5 pb-4">
+            {item.groups.map((g) => (
+              <li key={g.label}>
+                <a
+                  href={g.href}
+                  onClick={onNavigate}
+                  className="flex h-full flex-col overflow-hidden rounded-lg border border-white/10 bg-white/[0.04] active:border-brand"
+                >
+                  <span className="relative block aspect-[16/10] overflow-hidden">
+                    <Image src={g.image} alt="" fill sizes="45vw" quality={60} loading="lazy" className="object-cover" />
+                  </span>
+                  <span className="flex min-h-[46px] items-center px-2.5 py-2 text-[13px] font-semibold leading-snug text-white/90">{g.label}</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </li>
+    );
+  }
+  const links = item.links;
   return (
     <li className="border-b border-white/10">
       <details className="group">
