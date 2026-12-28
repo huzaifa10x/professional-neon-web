@@ -3414,44 +3414,44 @@ export const landingPages: LandingPage[] = [
     },
     "gallery": [
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding11-rusi8wf16cimvdfijigpx8cgnnaoll8b4qzmqedv34.jpg",
-        "alt": "Printing and branding project by Professional Neon, photo 1"
+        "src": "/images/projects/printing-work/slide-01.webp",
+        "alt": "Perfume delivery truck with full printed vehicle wrap, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding1-rusi8z8jqumhu7bf31olmpmufsws8oji54y3689okg.jpg",
-        "alt": "Printing and branding project by Professional Neon, photo 2"
+        "src": "/images/projects/printing-work/slide-02.webp",
+        "alt": "Staff bus with printed side graphics, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding2-rusi8z8jqumhu7bf31olmpmufsws8oji54y3689okg.jpg",
-        "alt": "Printing and branding project by Professional Neon, photo 3"
+        "src": "/images/projects/printing-work/slide-03.webp",
+        "alt": "Large printed exhibition backwall at an event venue, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding5-rusi8yapk0l7ilcs8j9z27vduf1f0zfrt0aloyb2qo.jpg",
-        "alt": "Printing and branding project by Professional Neon, photo 4"
+        "src": "/images/projects/printing-work/slide-04.webp",
+        "alt": "Printed feather flags at an event, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding6-rusi8xcvd6jx6ze5e0vchq3x9161tac1gvn47ocgww.jpg",
-        "alt": "Printing and branding project by Professional Neon, photo 5"
+        "src": "/images/projects/printing-work/slide-05.webp",
+        "alt": "Car with printed branding and roof sign, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding14-rusi8ujcsog285i8uhngs8tjgvjy670ughonrugnfk.jpg",
-        "alt": "Printing and branding project by Professional Neon, photo 6"
+        "src": "/images/projects/printing-work/slide-06.webp",
+        "alt": "Company bus with printed fleet graphics, by Professional Neon"
       },
       {
-        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding3-rusi8yapk0l7ilcs8j9z27vduf1f0zfrt0aloyb2qo.jpg",
-        "alt": "Printing and branding project by Professional Neon, photo 7"
+        "src": "/images/projects/printing-work/slide-07.webp",
+        "alt": "Large printed wall banner being installed, by Professional Neon"
       },
       {
-        "src": "/images/projects/printing-work/08.webp",
-        "alt": "Printing and branding project by Professional Neon, photo 8"
+        "src": "/images/projects/printing-work/slide-08.webp",
+        "alt": "Refrigerated truck with printed box graphics, by Professional Neon"
       },
       {
-        "src": "/images/projects/printing-work/09.webp",
-        "alt": "Printing and branding project by Professional Neon, photo 9"
+        "src": "/images/projects/printing-work/slide-09.webp",
+        "alt": "Printed truck graphics being applied by installers, by Professional Neon"
       },
       {
-        "src": "/images/projects/printing-work/10.webp",
-        "alt": "Printing and branding project by Professional Neon, photo 10"
+        "src": "/images/projects/printing-work/slide-10.webp",
+        "alt": "Van with printed logo graphics, by Professional Neon"
       }
     ],
     "article": [
