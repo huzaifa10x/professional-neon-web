@@ -93,7 +93,7 @@ export function DocLanding({
       {/* About block */}
       <section className="relative isolate overflow-hidden">
         <span aria-hidden="true" className="absolute left-[-180px] top-10 -z-10 hidden size-[360px] rounded-full bg-[#fef6da] lg:block" />
-        <div className="container-site grid items-center gap-12 pb-8 pt-16 md:pb-10 md:pt-24 lg:grid-cols-[1fr_572px] lg:gap-16">
+        <div className="container-site grid items-start gap-12 pb-6 pt-16 md:pb-8 md:pt-24 lg:grid-cols-[1fr_572px] lg:gap-16">
           <div>
             <p className="eyebrow text-ink-2">
               About <span className="text-gold-ink">PROFESSIONAL NEON</span>
@@ -132,8 +132,8 @@ export function DocLanding({
             {intro.image.caption && <figcaption className="mt-3 text-[14px] text-muted">{intro.image.caption}</figcaption>}
           </figure>
         </div>
-        <div className="container-site pb-10 md:pb-14">
-          <ul className="grid gap-5 border-t border-line pt-6 text-center sm:grid-cols-3 md:pt-8">
+        <div className="container-site pb-5 md:pb-6">
+          <ul className="grid gap-4 border-t border-line pt-4 text-center sm:grid-cols-3 md:pt-5">
             {intro.facts.map((f) => (
               <li key={f.title}>
                 <svg viewBox="0 0 24 24" className="mx-auto size-8 text-brand-dark" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">

@@ -21,7 +21,15 @@ export function StatsBand({
           >
             <Image src={icons[idx]} alt="" width={64} height={64} className="size-12 object-contain md:size-16" />
             <p className="mt-4 font-heading text-[34px] font-bold leading-none md:text-[46px]">
-              {values ? values[idx] : <CountUp value={stat.value} />}
+              {values ? (
+                // "10k" counts 0 → 10 with the "k" kept; plain figures count without a thousands separator.
+                <>
+                  <CountUp value={parseInt(values[idx], 10)} always plain />
+                  {values[idx].replace(/^\d+/, "")}
+                </>
+              ) : (
+                <CountUp value={stat.value} />
+              )}
               <span className="text-brand">+</span>
             </p>
             <p className="mt-3 font-heading text-[11px] font-bold uppercase tracking-[0.16em] text-white/60">{stat.label}</p>

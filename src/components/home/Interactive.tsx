@@ -58,15 +58,28 @@ export function VideoFacade({ youtubeId, label, title, poster }: { youtubeId: st
 }
 
 /* ---------- Count-up number that starts when scrolled into view ---------- */
-export function CountUp({ value }: { value: number }) {
+export function CountUp({
+  value,
+  always = false,
+  plain = false,
+}: {
+  value: number;
+  /** Always count from 0 when scrolled into view, also when already on screen at load or when the
+   *  system asks for reduced motion (only the digits change; nothing moves). */
+  always?: boolean;
+  /** No thousands separator (1000, not 1,000). */
+  plain?: boolean;
+}) {
   const ref = useRef<HTMLSpanElement>(null);
   const [display, setDisplay] = useState(value);
 
   useEffect(() => {
     const el = ref.current;
-    if (!el || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
-    const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight) return; // already on screen: keep the final value
+    if (!el) return;
+    if (!always) {
+      if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      if (el.getBoundingClientRect().top < window.innerHeight) return; // already on screen: keep the final value
+    }
     setDisplay(0);
     let raf = 0;
     const observer = new IntersectionObserver(
@@ -89,9 +102,14 @@ export function CountUp({ value }: { value: number }) {
       observer.disconnect();
       cancelAnimationFrame(raf);
     };
-  }, [value]);
+  }, [value, always]);
 
-  return <span ref={ref}>{display.toLocaleString("en-US")}</span>;
+  // Fixed width in digits, so the row does not shift while counting.
+  return (
+    <span ref={ref} className="tabular-nums">
+      {plain ? String(display) : display.toLocaleString("en-US")}
+    </span>
+  );
 }
 
 /* ---------- Text that is clamped until "Read More" is pressed. Full text stays in the HTML. ---------- */
