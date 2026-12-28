@@ -62,6 +62,12 @@ export function Footer() {
               </a>
             </li>
             <li>
+              <a href={contact.phones.mobile2.href} className="flex items-start gap-3 hover:text-brand">
+                <Image src="/images/icons/ft-phone.svg" alt="" width={16} height={16} className="mt-0.5 shrink-0" />
+                {contact.phones.mobile2.spaced}
+              </a>
+            </li>
+            <li>
               <a href={`mailto:${contact.email}`} className="flex items-start gap-3 hover:text-brand">
                 <Image src="/images/icons/ft-mail.svg" alt="" width={16} height={16} className="mt-0.5 shrink-0" />
                 {contact.email}
