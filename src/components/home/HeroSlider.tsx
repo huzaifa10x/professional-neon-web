@@ -175,7 +175,7 @@ export function HeroSlider() {
       <section
         aria-roledescription="carousel"
         aria-label="Featured work"
-        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--pl:calc(4.5vw+52%)] [--il:calc(var(--pl)-20vw)] [--fw:26vw] lg:[--il:calc(var(--pl)-12vw)] lg:[--fw:18vw] lg:aspect-auto lg:h-[max(456px,calc(100vw*544/1865))] lg:[--pl:calc(6.5vw+min(42vw,620px))]"
+        className="relative isolate aspect-[11/5] overflow-hidden border-b-4 border-brand bg-white text-ink [--cl:4.5vw] lg:[--cl:6.5vw] min-[100rem]:[--cl:calc(50%-600px)] [--pl:calc(4.5vw+52%)] [--il:calc(var(--pl)-20vw)] [--fw:26vw] lg:[--il:calc(var(--pl)-12vw)] lg:[--fw:18vw] lg:aspect-auto lg:h-[max(456px,calc(100vw*544/1865))] lg:[--pl:calc(var(--cl)+min(42vw,620px))]"
         // Not paused on hover: on a desktop the mouse usually rests over this large banner, which
         // stopped the slides for good. Keyboard focus inside still holds them.
         onFocus={() => setPaused(true)}
@@ -264,7 +264,10 @@ export function HeroSlider() {
         </div>
 
         {/* Copy: on the solid white or dark area, left of the photo. */}
-        <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-6">
+        {/* --cl is the content's left edge: a share of the width on phones and laptops, and from 1600px up
+            the edge of the site's 1200px container, so the copy and arrows stay centred on large screens
+            while the photo and its fade still span the full width. */}
+        <div className="flex h-full items-center px-[4.5vw] pb-[3vw] lg:px-[6.5vw] lg:pb-6 min-[100rem]:px-[var(--cl)]">
           <div
             key={textIndex}
             className={`hero-copy relative max-w-[52%] lg:max-w-[min(42vw,620px)] ${heroSlides[textIndex].bleed ? "[text-shadow:0_0_2px_rgba(255,255,255,0.95),0_0_10px_rgba(255,255,255,0.9)]" : heroSlides[textIndex].fill ? FILL_TEXT : ""}`}
@@ -391,7 +394,7 @@ export function HeroSlider() {
         </div>
 
         {/* Controls: bottom-right, over the photo. */}
-        <div className="absolute bottom-[1.2vw] right-[3vw] flex items-center gap-3 lg:bottom-5 lg:right-[3vw]">
+        <div className="absolute bottom-[1.2vw] right-[3vw] flex items-center gap-3 lg:bottom-5 lg:right-[3vw] min-[100rem]:right-[var(--cl)]">
           <div
             className="flex items-center"
             role="tablist"
