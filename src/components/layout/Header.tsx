@@ -314,7 +314,10 @@ export function Header() {
         scrolled ? "shadow-[0_12px_30px_-18px_rgba(0,0,0,0.6)]" : ""
       }`}
     >
-      <div className="container-site flex h-[64px] items-center justify-between gap-4 lg:h-[73px]">
+      {/* Desktop edges match the service cards section below (its 1440px container
+          with 40px padding): logo on the first card's left edge, call/WhatsApp
+          buttons on the last card's right edge. Banner is untouched. */}
+      <div className="mx-auto flex h-[64px] w-full max-w-[1200px] items-center justify-between gap-4 px-5 md:px-6 lg:h-[73px] lg:max-w-none lg:px-6 xl:px-[max(2.5rem,calc(50%-680px))]">
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           {/* New 3D mark; a soft light glow keeps its black half visible on the dark header. */}
           <Image
