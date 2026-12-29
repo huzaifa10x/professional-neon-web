@@ -173,7 +173,9 @@ export function HeroSlider() {
   const mobileCaption = heroSlides[textIndex].image.includes("banner-hoarding")
     ? strip.caption.replace(/\s*&\s*contractors?\b/i, "")
     : heroSlides[textIndex].image.includes("banner-fence")
-      ? strip.caption.replace(/\s+infrastructure\b/i, "")
+      ? strip.caption
+          .replace(/\s*&\s*trusted\b/i, "")
+          .replace(/\s+infrastructure\s*&\s*/i, " ")
       : strip.caption;
 
   return (
