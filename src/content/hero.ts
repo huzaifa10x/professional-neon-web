@@ -146,7 +146,7 @@ const signage: HeroTheme = {
     { label: "Internal & External", icon: "sg-inout" },
   ],
   clients: {
-    caption: "Trusted by leading brands & developers across the UAE",
+    caption: "Trusted by leading brands & developers across UAE",
     style: "logos",
     logos: ["damac", "emaar-mark", "nakheel", "majid-al-futtaim", "sobha"],
   },
