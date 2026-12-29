@@ -370,7 +370,7 @@ export function HeroSlider() {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label="Chat with us on WhatsApp"
-                className="inline-flex h-[min(6vw,44px)] shrink-0 items-center gap-2 whitespace-nowrap rounded-[min(0.8vw,6px)] bg-[#25D366] px-[min(1.6vw,12px)] font-heading text-[13px] font-semibold text-white shadow-sm transition duration-300 hover:brightness-105 lg:h-11 lg:rounded-md lg:px-3 xl:px-5 xl:text-[15px]"
+                className="inline-flex h-[min(6vw,44px)] shrink-0 items-center gap-2 whitespace-nowrap rounded-[min(0.8vw,6px)] bg-[#15803d] px-[min(1.6vw,12px)] font-heading text-[13px] font-semibold text-white shadow-sm transition duration-300 hover:brightness-105 lg:h-11 lg:rounded-md lg:px-3 xl:px-5 xl:text-[15px]"
               >
                 <SocialIcon name="whatsapp" className="size-[min(3.2vw,20px)] lg:size-5" />
                 <span className="hidden xl:inline">WhatsApp</span>
@@ -405,7 +405,7 @@ export function HeroSlider() {
                 aria-selected={idx === bgIndex}
                 aria-label={`Slide ${idx + 1} of ${total}`}
                 onClick={() => goTo(idx)}
-                className="group grid h-[max(4.5vw,18px)] min-w-[max(4vw,16px)] place-items-center lg:h-6 lg:min-w-5"
+                className="group grid h-6 min-w-6 place-items-center"
               >
                 <span
                   className={`block h-1 rounded-full shadow-[0_0_0_1px_rgba(255,255,255,0.6)] transition-all duration-500 ${idx === bgIndex ? "w-[max(5vw,20px)] bg-brand lg:w-7" : "w-[max(2vw,8px)] bg-ink/30 group-hover:bg-ink/55 lg:w-2.5"}`}

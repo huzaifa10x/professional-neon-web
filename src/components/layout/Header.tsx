@@ -332,6 +332,7 @@ export function Header() {
             width={608}
             height={103}
             sizes="(min-width: 1280px) 200px, 170px"
+            quality={60}
             loading="eager"
             className="h-[28px] w-auto xl:h-[34px]"
           />
@@ -348,7 +349,7 @@ export function Header() {
         <div className="flex items-center gap-2">
           <a
             href={contact.phones.landline.href}
-            aria-label={`Get consultation: call ${contact.phones.landline.display}`}
+            aria-label={`Get Consultation ${contact.phones.landline.display}`}
             className="hidden items-center gap-2.5 rounded-lg bg-brand px-3 py-1.5 text-ink transition hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand sm:flex"
           >
             <PhoneIcon className="size-4" />
@@ -362,11 +363,11 @@ export function Header() {
             target="_blank"
             rel="noopener noreferrer"
             aria-label={`Chat with us on WhatsApp: ${contact.phones.mobile.display}`}
-            className="hidden items-center gap-2.5 rounded-lg bg-[#25D366] px-3 py-1.5 text-white transition hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366] sm:flex"
+            className="hidden items-center gap-2.5 rounded-lg bg-[#15803d] px-3 py-1.5 text-white transition hover:brightness-105 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#25D366] sm:flex"
           >
             <SocialIcon name="whatsapp" className="size-5" />
             <div className="whitespace-nowrap leading-tight lg:max-xl:hidden">
-              <span className="block text-[11px] font-semibold opacity-90">WhatsApp</span>
+              <span className="block text-[11px] font-semibold">WhatsApp</span>
               <span className="block text-[13px] font-bold">{contact.phones.mobile.display}</span>
             </div>
           </a>
@@ -406,7 +407,7 @@ export function Header() {
           href={contact.whatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          className="mt-3 flex items-center justify-center gap-2 rounded-lg bg-[#25D366] py-3 font-bold text-white"
+          className="mt-3 flex items-center justify-center gap-2 rounded-lg bg-[#15803d] py-3 font-bold text-white"
         >
           <SocialIcon name="whatsapp" className="size-5" /> WhatsApp {contact.phones.mobile.display}
         </a>

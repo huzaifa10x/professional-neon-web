@@ -27,10 +27,10 @@ export default function ServicesSection() {
             <div className="mx-auto max-w-6xl">
                 {/* Main Title */}
                 <p
-                    id="our-services"
+                    id="our-capabilities"
                     className="mt-2 text-center font-heading text-[24px] font-bold leading-[1.15] tracking-[-0.015em] text-ink md:mt-3 md:text-[50px]"
                 >
-                    Our <span className="text-brand">Production & Execution</span> Capabilities
+                    Our <span className="text-[#b08400]">Production & Execution</span> Capabilities
                 </p>
 
                 {/* Subtitle */}
@@ -38,7 +38,7 @@ export default function ServicesSection() {
                     From state-of-art manufacturing to breathtaking on-site installation across the UAE
                 </p>
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 mt-6">
-                    {capabilities.map((item) => (
+                    {capabilities.map((item, n) => (
                         <div key={item.title} className="group flex flex-col drop-shadow-xl rounded-2xl bg-white pb-5 p-2 transition-shadow duration-300 hover:shadow-xl">
                             {/* Image Container */}
                             <div className="relative aspect-[1.08/1] w-full overflow-hidden rounded-2xl bg-neutral-100">
@@ -46,7 +46,11 @@ export default function ServicesSection() {
                                     src={item.image}
                                     alt={item.alt}
                                     fill
-                                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
+                                    // The first photo is the largest thing on a phone's first screen: load it at once.
+                                    loading={n === 0 ? "eager" : "lazy"}
+                                    fetchPriority={n === 0 ? "high" : "auto"}
+                                    quality={70}
+                                    sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 370px"
                                     className="object-cover transition-transform duration-300 ease-out group-hover:scale-105"
                                 />
                             </div>

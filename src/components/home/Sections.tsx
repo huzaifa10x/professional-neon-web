@@ -50,7 +50,7 @@ export function OurServices() {
           id="our-services"
           className="mt-2 text-center font-heading text-[24px] font-bold leading-[1.15] tracking-[-0.015em] text-ink md:mt-3 md:text-[50px]"
         >
-          Complete Solutions <span className="text-brand">for your Brand</span>
+          Complete Solutions <span className="text-[#b08400]">for your Brand</span>
         </p>
 
         {/* Subtitle */}

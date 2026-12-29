@@ -83,12 +83,12 @@ export default function ContactPage() {
                 <a
                   href={c.href}
                   {...(c.external ? { target: "_blank", rel: "noopener" } : {})}
-                  className="mt-1 block break-words text-[14.5px] leading-snug text-white/85 underline underline-offset-2 hover:text-brand"
+                  className="mt-1 block break-words py-[3px] text-[14.5px] leading-snug text-white/85 underline underline-offset-2 hover:text-brand"
                 >
                   {c.text}
                 </a>
                 {"more" in c && c.more && (
-                  <a href={c.more.href} className="mt-1 block text-[14.5px] leading-snug text-white/85 underline underline-offset-2 hover:text-brand">
+                  <a href={c.more.href} className="mt-1 block py-[3px] text-[14.5px] leading-snug text-white/85 underline underline-offset-2 hover:text-brand">
                     {c.more.text}
                   </a>
                 )}
