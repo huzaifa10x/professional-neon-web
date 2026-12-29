@@ -341,7 +341,9 @@ export function Header() {
           />
         </Link>
 
-        <nav aria-label="Main" className="hidden lg:block">
+        {/* Nav centred in the space between the logo and the call buttons,
+            so the gap is equal on both sides. */}
+        <nav aria-label="Main" className="hidden lg:flex lg:flex-1 lg:justify-center">
           <ul className="flex items-center">
             {mainNav.map((item) => (
               <DesktopItem key={item.label} item={item} pathname={pathname} />
