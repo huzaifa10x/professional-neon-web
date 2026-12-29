@@ -57,10 +57,10 @@ export default function ServicesSection() {
 
                             {/* Text Content */}
                             <div className="mt-2.5 text-center sm:mt-3.5">
-                                <h3 className="text-lg font-extrabold tracking-tight sm:text-2xl">
+                                <h3 className="text-base font-extrabold tracking-tight sm:text-2xl">
                                     {item.title}
                                 </h3>
-                                <p className="mt-0.5 text-sm font-semibold sm:mt-1 sm:text-base">
+                                <p className="mt-0.5 text-[13px] font-semibold sm:mt-1 sm:text-base">
                                     {item.description}
                                 </p>
                             </div>
