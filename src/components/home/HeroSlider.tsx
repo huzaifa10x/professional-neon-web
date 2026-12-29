@@ -248,12 +248,11 @@ export function HeroSlider() {
                     style={{ objectPosition: s.focus ?? "50% 50%" }}
                   />
                 </div>
-                {/* Mobile: fence banner carries no white mask and the event banner no
-                    black shade. Desktop unchanged (fence already had no fade there);
-                    a "fill" photo gets a dark shade from the left. */}
+                {/* Mobile: no mask/shade on any banner, black or white. Desktop
+                    unchanged: fence has no fade, a "fill" photo gets a dark shade. */}
                 <div
                   aria-hidden="true"
-                  className={`pointer-events-none absolute inset-0 ${s.bleed ? "max-lg:hidden lg:hidden" : s.image.includes("banner-events") ? "max-lg:hidden" : ""}`}
+                  className={`pointer-events-none absolute inset-0 max-lg:hidden ${s.bleed ? "lg:hidden" : ""}`}
                   style={{
                     background: s.fill ? FILL_SHADE : overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
                   }}
