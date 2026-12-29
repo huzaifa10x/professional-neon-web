@@ -80,7 +80,7 @@ export default function OurClientsPage() {
       <JsonLd data={pageGraph({ path, title, description })} />
       <BreadcrumbSchema path={path} />
       {/* The live page has no h1, so the banner title is the h1 here. */}
-      <PageBanner image="/images/pages/clients-banner-v2.webp" focusClass="object-[36%_center]" title="Our Clients" titleAs="h1" crumbs={crumbs} />
+      <PageBanner image="/images/pages/clients-banner-v2.webp" mobileContain title="Our Clients" titleAs="h1" crumbs={crumbs} />
 
       <section className="bg-surface py-16 md:py-24" aria-label="Client logos">
         <ul className="container-site grid grid-cols-2 gap-4 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 lg:gap-6">

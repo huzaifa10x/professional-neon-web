@@ -11,6 +11,7 @@ export function PageBanner({
   crumbs,
   titleAs: Title = "h2",
   focusClass = "object-[75%_center]",
+  mobileContain = false,
   photo = false,
 }: {
   image: string;
@@ -21,6 +22,8 @@ export function PageBanner({
   titleAs?: "h1" | "h2" | "p";
   /** Which part of a wide image shows on phones, where the banner is much narrower than the image. */
   focusClass?: string;
+  /** Show the whole wide banner image on phones instead of cropping it. */
+  mobileContain?: boolean;
   /** Kept for callers; no longer draws anything. */
   overlay?: boolean;
   /** A plain photo (not a designed banner): placed on the right, with a solid dark area for the
@@ -75,7 +78,7 @@ export function PageBanner({
           fetchPriority="high"
           sizes="100vw"
           quality={75}
-          className={`-z-10 object-cover ${focusClass} md:object-right`}
+          className={mobileContain ? "-z-10 object-contain object-bottom md:object-cover md:object-right" : `-z-10 object-cover ${focusClass} md:object-right`}
         />
         <div className="container-site flex min-h-[230px] flex-col justify-center py-12 md:min-h-[clamp(280px,19.8vw,380px)]">
           {eyebrow ? (

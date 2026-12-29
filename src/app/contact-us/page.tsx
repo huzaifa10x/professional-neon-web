@@ -50,7 +50,7 @@ export default function ContactPage() {
             loading="eager"
             fetchPriority="high"
             sizes="100vw"
-            className="-z-10 object-cover object-[70%_top]"
+            className="-z-10 object-contain object-[center_55%] md:object-cover md:object-[70%_top]"
           />
           <div className="container-site flex min-h-[300px] flex-col justify-center pb-28 pt-12 md:min-h-[clamp(380px,28vw,540px)] md:pb-36">
             <span className="block h-[3px] w-10 bg-brand md:w-[56px]" aria-hidden="true" />
