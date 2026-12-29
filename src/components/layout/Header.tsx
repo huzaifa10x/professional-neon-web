@@ -314,10 +314,10 @@ export function Header() {
         scrolled ? "shadow-[0_12px_30px_-18px_rgba(0,0,0,0.6)]" : ""
       }`}
     >
-      {/* Desktop edges: logo on the home banner copy's left edge (6.5vw, then the
-          1200px container edge from 1600px); call/WhatsApp buttons on the service
-          cards section's right edge (its 1440px container with 40px padding). */}
-      <div className="mx-auto flex h-[64px] w-full max-w-[1200px] items-center gap-4 px-5 md:px-6 lg:h-[73px] lg:max-w-none lg:gap-8 lg:pl-[6.5vw] lg:pr-6 xl:pr-[max(2.5rem,calc(50%-680px))] min-[100rem]:pl-[calc(50%-600px)]">
+      {/* Desktop edges match the service cards section below (its 1440px container
+          with 40px padding): logo on the first card's left edge and the
+          call/WhatsApp buttons on the last card's right edge, at every width. */}
+      <div className="mx-auto flex h-[64px] w-full max-w-[1200px] items-center gap-4 px-5 md:px-6 lg:h-[73px] lg:max-w-none lg:gap-8 lg:px-6 xl:px-[max(2.5rem,calc(50%-680px))]">
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           {/* New 3D mark; a soft light glow keeps its black half visible on the dark header. */}
           <Image
