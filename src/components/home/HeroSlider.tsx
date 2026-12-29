@@ -169,6 +169,12 @@ export function HeroSlider() {
 
   const strip = slide.clients;
   const stripHidden = copyState === "leaving" || copyState === "hidden";
+  // Mobile only: shorter client line on the hoarding and fencing banners.
+  const mobileCaption = heroSlides[textIndex].image.includes("banner-hoarding")
+    ? strip.caption.replace(/\s*&\s*contractors?\b/i, "")
+    : heroSlides[textIndex].image.includes("banner-fence")
+      ? strip.caption.replace(/\s+infrastructure\b/i, "")
+      : strip.caption;
 
   return (
     <>
@@ -435,7 +441,8 @@ export function HeroSlider() {
           className={`mx-auto flex min-h-8 w-fit max-w-full flex-wrap items-center justify-center gap-x-6 gap-y-1 rounded-md border border-brand/50 bg-[#fdf7e1] px-4 py-1.5 lg:px-6 shadow-[0_2px_8px_rgba(13,20,24,0.1)] transition-opacity duration-300 lg:gap-x-8 xl:h-9 xl:flex-nowrap xl:py-0 ${stripHidden ? "opacity-0" : "opacity-100"}`}
         >
           <p className="w-full shrink-0 text-center font-heading text-[10px] font-bold uppercase tracking-[0.04em] text-ink sm:text-[11px] lg:w-auto lg:text-[11px] xl:text-xs 2xl:text-[13px]">
-            {strip.caption}
+            <span className="lg:hidden">{mobileCaption}</span>
+            <span className="hidden lg:inline">{strip.caption}</span>
           </p>
           <ul className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 lg:flex-nowrap lg:gap-x-5 2xl:gap-x-7">
             {strip.style === "venues"
