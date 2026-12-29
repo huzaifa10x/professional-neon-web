@@ -43,13 +43,14 @@ export default function ContactPage() {
       <section className="relative isolate">
         <div className="relative isolate overflow-hidden bg-ink text-white [border-bottom-left-radius:50%_70px] [border-bottom-right-radius:50%_70px] md:[border-bottom-left-radius:50%_120px] md:[border-bottom-right-radius:50%_120px]">
           <Image
-            src="/images/pages/contact-banner-v3.webp"
+            src="/images/pages/contact-banner-v4.webp"
             alt=""
             fill
             preload
             loading="eager"
             fetchPriority="high"
             sizes="100vw"
+            quality={90}
             className="-z-10 object-contain object-[center_55%] md:object-cover md:object-[70%_top]"
           />
           <div className="container-site flex min-h-[300px] flex-col justify-center pb-28 pt-12 md:min-h-[clamp(380px,28vw,540px)] md:pb-36">

@@ -77,8 +77,8 @@ export const serviceLinks = [
 ] as const;
 
 export const footerLinks: NavLink[] = [
+  { label: "Home", href: "/" },
   { label: "About Us", href: "/about-us/" },
-  { label: "Portfolios", href: "/portfolios/" },
   { label: "Our Clients", href: "/our-clients/" },
   { label: "Contact Us", href: "/contact-us/" },
 ];
