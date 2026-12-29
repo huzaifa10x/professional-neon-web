@@ -248,12 +248,12 @@ export function HeroSlider() {
                     style={{ objectPosition: s.focus ?? "50% 50%" }}
                   />
                 </div>
-                {/* Full-bleed photos carry no fade on desktop; phones and tablets keep one, as the
-                    copy there sits straight on the photo. */}
-                {/* Full-bleed photos carry no fade on desktop; a "fill" photo gets a dark shade from the left. */}
+                {/* Mobile: fence banner carries no white mask and the event banner no
+                    black shade. Desktop unchanged (fence already had no fade there);
+                    a "fill" photo gets a dark shade from the left. */}
                 <div
                   aria-hidden="true"
-                  className={`pointer-events-none absolute inset-0 ${s.bleed ? "lg:hidden" : ""}`}
+                  className={`pointer-events-none absolute inset-0 ${s.bleed ? "max-lg:hidden lg:hidden" : s.image.includes("banner-events") ? "max-lg:hidden" : ""}`}
                   style={{
                     background: s.fill ? FILL_SHADE : overlay(s.dark ? TONES.dark.fade : TONES.light.fade),
                   }}
