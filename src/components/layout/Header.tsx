@@ -338,7 +338,8 @@ export function Header() {
           />
         </Link>
 
-        <nav aria-label="Main" className="hidden lg:block">
+        {/* Nav sits with the call buttons on the right, away from the logo. */}
+        <nav aria-label="Main" className="hidden lg:ml-auto lg:block">
           <ul className="flex items-center">
             {mainNav.map((item) => (
               <DesktopItem key={item.label} item={item} pathname={pathname} />
