@@ -9,7 +9,7 @@ import { ChevronDown, MenuIcon, PhoneIcon, SocialIcon } from "@/components/icons
 
 /** Nav links on the dark header: white, yellow on hover/focus, yellow with an underline when current. */
 const linkCls =
-  "relative whitespace-nowrap rounded-md px-2.5 py-2 text-[13px] font-semibold leading-[21px] text-white/85 xl:text-[14px] 2xl:px-3.5 outline-none transition-colors hover:text-brand focus-visible:text-brand focus-visible:ring-2 focus-visible:ring-brand/60 after:pointer-events-none after:absolute after:inset-x-2.5 after:bottom-0 2xl:after:inset-x-3.5 after:h-0.5 after:rounded-full after:bg-brand after:opacity-0 after:transition-opacity";
+  "relative whitespace-nowrap rounded-md px-2.5 py-2 text-[13px] font-semibold leading-[21px] text-white/85 xl:px-3.5 xl:text-[14px] outline-none transition-colors hover:text-brand focus-visible:text-brand focus-visible:ring-2 focus-visible:ring-brand/60 after:pointer-events-none after:absolute after:inset-x-2.5 after:bottom-0 xl:after:inset-x-3.5 after:h-0.5 after:rounded-full after:bg-brand after:opacity-0 after:transition-opacity";
 const activeCls = "text-brand! after:opacity-100";
 
 /** Whether a nav item points at the current page (or, for a dropdown, one of its pages). */
@@ -314,10 +314,7 @@ export function Header() {
         scrolled ? "shadow-[0_12px_30px_-18px_rgba(0,0,0,0.6)]" : ""
       }`}
     >
-      {/* Desktop edges match the service cards section below (its 1440px container
-          with 40px padding): logo on the first card's left edge and the
-          call/WhatsApp buttons on the last card's right edge, at every width. */}
-      <div className="mx-auto flex h-[64px] w-full max-w-[1200px] items-center gap-4 px-5 md:px-6 lg:h-[73px] lg:max-w-none lg:gap-8 lg:px-6 xl:px-[max(2.5rem,calc(50%-680px))]">
+      <div className="container-site flex h-[64px] items-center justify-between gap-4 lg:h-[73px]">
         <Link href="/" className="flex shrink-0 items-center gap-2.5">
           {/* New 3D mark; a soft light glow keeps its black half visible on the dark header. */}
           <Image
@@ -341,9 +338,7 @@ export function Header() {
           />
         </Link>
 
-        {/* Nav centred in the space between the logo and the call buttons,
-            so the gap is equal on both sides. */}
-        <nav aria-label="Main" className="hidden lg:flex lg:flex-1 lg:justify-center">
+        <nav aria-label="Main" className="hidden lg:block">
           <ul className="flex items-center">
             {mainNav.map((item) => (
               <DesktopItem key={item.label} item={item} pathname={pathname} />
@@ -351,7 +346,7 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="ml-auto flex items-center gap-2">
+        <div className="flex items-center gap-2">
           <a
             href={contact.phones.landline.href}
             aria-label={`Get Consultation ${contact.phones.landline.display}`}
