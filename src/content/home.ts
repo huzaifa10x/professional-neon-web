@@ -245,9 +245,9 @@ export const faqs = [
 ];
 
 export const projects = [
-  { title: "Events & Exhibition", href: "/exhibition-stands-dubai/", image: "/images/projects/events-exhibition.webp", alt: "Events and exhibition stands by Professional Neon" },
-  { title: "Outdoor & Indoor Signage", href: "/portfolio/external-signage/", image: "/images/projects/outdoor-indoor-signage.webp", alt: "Outdoor building signage installed by Professional Neon" },
-  { title: "Hoarding & Fencing", href: "/portfolio/fencing-hoardings/", image: "/images/projects/hoarding-fencing.webp", alt: "Printed hoarding and fencing project in the UAE" },
+  { title: "Events & Exhibition", href: "/exhibition-stands-dubai/", image: "/images/projects/events-exhibition-v2.webp", alt: "Events and exhibition stands by Professional Neon" },
+  { title: "Outdoor & Indoor Signage", href: "/portfolio/external-signage/", image: "/images/projects/outdoor-indoor-signage-v2.webp", alt: "Outdoor building signage installed by Professional Neon" },
+  { title: "Hoarding & Fencing", href: "/portfolio/fencing-hoardings/", image: "/images/projects/hoarding-fencing-v2.webp", alt: "Printed hoarding and fencing project in the UAE" },
 ];
 
 /** Google reviews as shown on the live homepage. */
