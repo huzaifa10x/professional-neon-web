@@ -161,7 +161,7 @@ export function DocLanding({
             {services.map((s) => (
               <li key={s.title} className="overflow-hidden rounded-2xl bg-white shadow-[0_6px_22px_-10px_rgba(13,23,29,0.25)] max-lg:last:odd:col-span-2">
                 <span className="relative block aspect-[16/10] overflow-hidden max-lg:[li:last-child:nth-child(odd)_&]:aspect-[16/6]">
-                  <Image src={s.image} alt="" fill sizes="(min-width: 1024px) 285px, 46vw" quality={75} className="object-cover" />
+                  <Image src={s.image} alt="" fill sizes="(min-width: 1024px) 285px, 46vw" quality={85} className="object-cover" />
                 </span>
                 {s.note ? (
                   <div className="px-3.5 py-3.5 md:px-4 md:py-4">

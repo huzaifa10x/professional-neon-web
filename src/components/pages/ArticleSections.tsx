@@ -248,7 +248,7 @@ export function ArticleSections({
                       width={listImage.width}
                       height={listImage.height}
                       sizes="(min-width: 1024px) 480px, 92vw"
-                      quality={65}
+                      quality={85}
                       className="mt-8 h-auto w-full rounded-2xl"
                     />
                   )}

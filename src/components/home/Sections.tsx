@@ -85,7 +85,7 @@ export function OurServices() {
                     alt=""
                     fill
                     sizes="(min-width: 1024px) 220px, (min-width: 768px) 31vw, 50vw"
-                    quality={75}
+                    quality={85}
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                 </span>
@@ -182,7 +182,7 @@ export function SignageSolutions() {
           width={1200}
           height={602}
           sizes="(min-width: 1024px) 584px, 92vw"
-          quality={70}
+          quality={85}
           className="h-auto w-full"
         />
         <ConsultationCard className="absolute bottom-0 left-2" />
@@ -210,7 +210,7 @@ export function SignageSolutions() {
 export function WhyChoose() {
   return (
     <section className="relative isolate overflow-hidden bg-ink pb-4 pt-16 text-white md:pt-[72px]">
-      <Image src="/images/bg/why-choose.webp" alt="" fill sizes="100vw" quality={70} className="-z-10 object-cover" />
+      <Image src="/images/bg/why-choose.webp" alt="" fill sizes="100vw" quality={85} className="-z-10 object-cover" />
       <div className="container-site">
         <h2 className="max-w-[620px] font-heading text-[28px] font-bold leading-[1.25] tracking-[-0.01em] md:text-[38px]">
           {whyChoose.heading[0]} <br className="hidden md:block" />
@@ -343,7 +343,7 @@ export function ProjectsSection() {
                     alt={project.alt}
                     fill
                     sizes="(min-width: 1200px) 387px, (min-width: 768px) 32vw, 92vw"
-                    quality={70}
+                    quality={85}
                     className="object-cover transition-transform duration-700 group-hover:scale-105"
                   />
                 </div>

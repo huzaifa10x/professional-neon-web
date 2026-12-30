@@ -49,7 +49,7 @@ export default function ServicesSection() {
                                     // The first photo is the largest thing on a phone's first screen: load it at once.
                                     loading={n === 0 ? "eager" : "lazy"}
                                     fetchPriority={n === 0 ? "high" : "auto"}
-                                    quality={70}
+                                    quality={85}
                                     sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 370px"
                                     className="object-cover transition-transform duration-300 ease-out group-hover:scale-105"
                                 />

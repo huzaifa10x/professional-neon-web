@@ -127,6 +127,7 @@ export function PortfolioGallery({ images }: { images: { src: string; alt: strin
                 alt={img.alt}
                 fill
                 sizes="(min-width: 1200px) 560px, (min-width: 768px) 46vw, 92vw"
+                quality={85}
                 loading={i < 2 ? "eager" : "lazy"}
                 draggable={false}
                 className="object-cover"

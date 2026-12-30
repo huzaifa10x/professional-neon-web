@@ -350,7 +350,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
                       alt={`${c.title} by Professional Neon`}
                       fill
                       sizes="(min-width: 1024px) 285px, (min-width: 768px) 31vw, 46vw"
-                      quality={65}
+                      quality={85}
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                     <span aria-hidden="true" className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,8,11,0)_35%,rgba(5,8,11,0.88)_100%)]" />
@@ -399,7 +399,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
                       alt=""
                       fill
                       sizes="(min-width: 1024px) 230px, 46vw"
-                      quality={60}
+                      quality={85}
                       className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   </span>
@@ -472,7 +472,7 @@ export function ServiceLanding({ page }: { page: LandingPage }) {
             width={1024}
             height={501}
             sizes="(min-width: 1024px) 560px, 92vw"
-            quality={65}
+            quality={85}
             className="h-auto w-full rounded-2xl"
           />
           <div>
@@ -505,7 +505,7 @@ export function CtaBand({ headingAs = "h2" }: { headingAs?: HeadingTag }) {
   return (
     <>
       <section className="relative isolate overflow-hidden bg-navy py-16 text-center text-white md:py-20">
-        <Image src="/images/bg/pattern-dark.jpg" alt="" fill sizes="100vw" quality={50} className="-z-10 object-cover opacity-70" />
+        <Image src="/images/bg/pattern-dark.jpg" alt="" fill sizes="100vw" quality={60} className="-z-10 object-cover opacity-70" />
         <div className="container-site">
           <H as={headingAs} className="font-heading text-[26px] font-bold leading-[1.25] text-brand md:text-[38px]">
             🚀 Ready to Make Your Brand Stand Out?

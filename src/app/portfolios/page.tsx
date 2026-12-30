@@ -90,7 +90,7 @@ export default function PortfoliosPage() {
                     alt={it.alt}
                     fill
                     sizes="(min-width: 1024px) 380px, (min-width: 640px) 46vw, 92vw"
-                    quality={65}
+                    quality={85}
                     loading={i < 3 ? "eager" : "lazy"}
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />

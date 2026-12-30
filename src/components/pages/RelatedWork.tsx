@@ -21,6 +21,7 @@ export function RelatedWork() {
                   alt=""
                   fill
                   sizes="(min-width: 640px) 320px, 92vw"
+                  quality={85}
                   className="object-cover transition-transform duration-500 group-hover:scale-105"
                 />
               </div>

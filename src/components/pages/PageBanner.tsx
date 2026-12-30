@@ -44,7 +44,7 @@ export function PageBanner({
             loading="eager"
             fetchPriority="high"
             sizes="100vw"
-            quality={80}
+            quality={85}
             className="object-cover object-[60%_center]"
           />
         </div>
@@ -77,7 +77,7 @@ export function PageBanner({
           loading="eager"
           fetchPriority="high"
           sizes="100vw"
-          quality={75}
+          quality={85}
           className={mobileContain ? "-z-10 object-contain object-bottom md:object-cover md:object-right" : `-z-10 object-cover ${focusClass} md:object-right`}
         />
         <div className="container-site flex min-h-[230px] flex-col justify-center py-12 md:min-h-[clamp(280px,19.8vw,380px)]">

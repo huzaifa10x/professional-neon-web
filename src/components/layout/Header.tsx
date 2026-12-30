@@ -147,7 +147,7 @@ function MegaMenu({ item, active }: { item: Extract<NavItem, { groups: NavGroup[
                         alt=""
                         fill
                         sizes="(min-width: 1280px) 190px, 16vw"
-                        quality={70}
+                        quality={85}
                         className="object-cover transition-transform duration-500 group-hover/card:scale-105"
                       />
                     )}
@@ -251,7 +251,7 @@ function MobileItem({ item, onNavigate }: { item: NavItem; onNavigate: () => voi
                   className="flex h-full flex-col overflow-hidden rounded-lg border border-white/10 bg-white/[0.04] active:border-brand"
                 >
                   <span className="relative block aspect-[16/10] overflow-hidden">
-                    <Image src={g.image} alt="" fill sizes="45vw" quality={60} loading="lazy" className="object-cover" />
+                    <Image src={g.image} alt="" fill sizes="45vw" quality={85} loading="lazy" className="object-cover" />
                   </span>
                   <span className="flex min-h-[46px] items-center px-2.5 py-2 text-[13px] font-semibold leading-snug text-white/90">{g.label}</span>
                 </a>
@@ -335,7 +335,7 @@ export function Header() {
             width={608}
             height={103}
             sizes="(min-width: 1280px) 200px, 170px"
-            quality={60}
+            quality={85}
             loading="eager"
             className="h-[28px] w-auto xl:h-[34px]"
           />
