@@ -129,3 +129,36 @@
     animation: none;
   }
 }
+
+/* Print: render at desktop layout width so the PDF looks like the desktop site,
+   not the tablet/mobile layout that the narrow print width would trigger. */
+@page {
+  size: A4 landscape;
+  margin: 8mm;
+}
+
+@media print {
+  html {
+    zoom: 0.55;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  @media (orientation: landscape) {
+    html {
+      zoom: 0.7;
+    }
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .hero-copy .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
