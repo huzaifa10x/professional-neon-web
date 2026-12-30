@@ -156,4 +156,48 @@
     opacity: 1 !important;
     transform: none !important;
   }
+
+  /* Force the desktop (lg/xl) layout in print: Chrome evaluates responsive
+     breakpoints against the paper width, which is narrower than desktop. */
+  .lg\:hidden,
+  .xl\:hidden {
+    display: none !important;
+  }
+
+  .lg\:block {
+    display: block !important;
+  }
+
+  .lg\:flex,
+  .xl\:flex {
+    display: flex !important;
+  }
+
+  .lg\:grid {
+    display: grid !important;
+  }
+
+  .lg\:grid-cols-3 {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  .lg\:grid-cols-4 {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+
+  .lg\:grid-cols-5 {
+    grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  }
+
+  .lg\:grid-cols-6 {
+    grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+  }
+
+  .lg\:ml-auto {
+    margin-left: auto !important;
+  }
+
+  .lg\:max-w-none {
+    max-width: none !important;
+  }
 }
