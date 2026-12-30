@@ -130,24 +130,19 @@
   }
 }
 
-/* Print: render at desktop layout width so the PDF looks like the desktop site,
-   not the tablet/mobile layout that the narrow print width would trigger. */
+/* Print: use a wide A3 landscape page so the layout renders at desktop width
+   (full nav, multi-column sections) instead of the tablet layout that a
+   narrow A4 print width triggers. Saving as PDF keeps the desktop look;
+   printing on A4 scales to fit. */
 @page {
-  size: A4 landscape;
+  size: A3 landscape;
   margin: 8mm;
 }
 
 @media print {
   html {
-    zoom: 0.55;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
-  }
-
-  @media (orientation: landscape) {
-    html {
-      zoom: 0.7;
-    }
   }
 
   *,
