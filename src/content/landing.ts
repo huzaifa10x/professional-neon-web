@@ -156,783 +156,156 @@ export const landingPages: LandingPage[] = [
     },
     "gallery": [
       {
-        "src": "/images/projects/booths/gilead-2026.webp",
-        "alt": "Gilead exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/101.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 1"
       },
       {
-        "src": "/images/projects/booths/royal-booth.webp",
-        "alt": "Royal Booth exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/102.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 2"
       },
       {
-        "src": "/images/projects/booths/astrazeneca-2026.webp",
-        "alt": "Astrazeneca exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/103.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 3"
       },
       {
-        "src": "/images/projects/booths/hta-2026.webp",
-        "alt": "HTA exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/104.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 4"
       },
       {
-        "src": "/images/projects/booths/bookfair-2025.webp",
-        "alt": "Bookfair exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/105.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 5"
       },
       {
-        "src": "/images/projects/booths/bookfair-gate-2026.webp",
-        "alt": "Bookfair Gate exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/106.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 6"
       },
       {
-        "src": "/images/projects/booths/golfood-expo-2026.webp",
-        "alt": "Golfood Expo exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/107.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 7"
       },
       {
-        "src": "/images/projects/booths/sma-2026.webp",
-        "alt": "SMA exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/108.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 8"
       },
       {
-        "src": "/images/projects/booths/sma-2-2026.webp",
-        "alt": "SMA exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/109.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 9"
       },
       {
-        "src": "/images/projects/booths/sesco-2026.webp",
-        "alt": "SESCO exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/110.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 10"
       },
       {
-        "src": "/images/projects/booths/whx-2025.webp",
-        "alt": "WHX exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/111.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 11"
       },
       {
-        "src": "/images/projects/booths/msd-festival-2026.webp",
-        "alt": "MSD Festival exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/112.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 12"
       },
       {
-        "src": "/images/projects/booths/nokia-2025.webp",
-        "alt": "Nokia exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/113.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 13"
       },
       {
-        "src": "/images/projects/booths/biovico.webp",
-        "alt": "BIOVICO exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/114.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 14"
       },
       {
-        "src": "/images/projects/booths/ehs-2026.webp",
-        "alt": "EHS exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/115.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 15"
       },
       {
-        "src": "/images/projects/booths/golfood-manoufatory.webp",
-        "alt": "GOLFOOD MANOUFATORY exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/116.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 16"
       },
       {
-        "src": "/images/projects/booths/hive-furniture-2026.webp",
-        "alt": "Hive Furniture exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/117.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 17"
       },
       {
-        "src": "/images/projects/booths/golfood-2026.webp",
-        "alt": "Golfood exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/118.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 18"
       },
       {
-        "src": "/images/projects/booths/25-kiosk.webp",
-        "alt": "25 Kiosk exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/119.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 19"
       },
       {
-        "src": "/images/projects/booths/kabi-2025.webp",
-        "alt": "Kabi exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/120.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 20"
       },
       {
-        "src": "/images/projects/booths/msd-2-2026.webp",
-        "alt": "MSD exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/121.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 21"
       },
       {
-        "src": "/images/projects/booths/new-bridge-2026.webp",
-        "alt": "New Bridge exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/122.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 22"
       },
       {
-        "src": "/images/projects/booths/new-bridge-festival-2026.webp",
-        "alt": "New Bridge Festival exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/123.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 23"
       },
       {
-        "src": "/images/projects/booths/global-scoor-2026.webp",
-        "alt": "Global Scoor exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/124.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 24"
       },
       {
-        "src": "/images/projects/booths/red-2026.webp",
-        "alt": "RED exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/125.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 25"
       },
       {
-        "src": "/images/projects/booths/sha-2026.webp",
-        "alt": "SHA exhibition stand by Professional Neon"
+        "src": "/images/projects/fence-work-hd/126.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 26"
       },
       {
-        "src": "/images/projects/booths/astrazeneca-2.webp",
-        "alt": "Astrazeneca exhibition stand by Professional Neon"
-      }
-    ],
-    "article": [
-      {
-        "type": "h2",
-        "text": "An Exhibition Stand Contractor That Helps You Get Noticed"
-      },
-      {
-        "type": "p",
-        "text": "You paid for the space. Don't let people walk straight past it. Your stand has that moment to say who you are and why it’s worth coming closer. As an exhibition stand contractor in UAE, Professional Neon designs it with that moment in mind."
-      },
-      {
-        "type": "p",
-        "text": "We are an exhibition stand design company in Dubai that takes your brand from first concept to 3D design, fabrication and installation. We’ve been in the signage and advertising industry since 2006, so graphics, lettering and lighting are familiar ground for us as an exhibition stand design and build company."
-      },
-      {
-        "type": "p",
-        "text": "Tell us what you’re launching, who you want to meet and how much space you’ve booked. A good exhibition stand builder in Dubai should ask those questions before drawing anything, whether you need a compact custom exhibition booth or a larger structure."
-      },
-      {
-        "type": "h2",
-        "text": "Custom Exhibition Stand Design in Dubai, Built Around Your Goals"
-      },
-      {
-        "type": "p",
-        "text": "A stand for collecting leads works differently from one for showing machinery or hosting meetings. We start with your objectives, audience, floor space, design preferences and budget."
-      },
-      {
-        "type": "p",
-        "text": "Our custom exhibition stand design in Dubai turns that brief into a 3D concept. Your exhibition booth design shows the layout, counters, lighting and visitor areas before manufacturing begins."
-      },
-      {
-        "type": "p",
-        "text": "Think about how a visitor moves. What do they see from the aisle, where do they stop, and where can a longer conversation happen? Those answers shape our trade show booth design in Dubai."
-      },
-      {
-        "type": "p",
-        "text": "Materials come next. Lightweight aluminium frames, customised panels, premium finishes and branded displays can be combined to suit the stand and how you plan to use it."
-      },
-      {
-        "type": "p",
-        "text": "Printing, illuminated signage, LED lighting and audiovisual technology can be built into the exhibition stand fabrication from the start, so screens and graphics don’t feel like afterthoughts."
-      },
-      {
-        "type": "h2",
-        "text": "From First Sketch to Show Floor"
-      },
-      {
-        "type": "p",
-        "text": "As a full-service exhibition stand contractor in Dubai, we handle design, fabrication, branding, transport, installation and project management. Choose the part of the job you want to know more about."
-      },
-      {
-        "type": "h3",
-        "text": "Trade Show Booth Design That Gives People a Reason to Stop"
-      },
-      {
-        "type": "p",
-        "text": "A trade show puts you close to potential customers, with competitors just along the aisle. Our trade show booth design in Dubai plans layout, graphics and product displays to help your brand stand out. The aim is a booth that looks good and is easy to step into."
-      },
-      {
-        "type": "p",
-        "text": "Good exhibition stand manufacturers in Dubai also think about the people working inside it. Your team needs room to greet visitors, demonstrate a product and talk without blocking the entrance. We plan lighting, materials and display arrangements around how you expect to use the space, whether it’s a simple promotional display or a fully branded booth."
-      },
-      {
-        "type": "li",
-        "text": "Branded exhibition booths"
-      },
-      {
-        "type": "li",
-        "text": "Promotional backdrops"
-      },
-      {
-        "type": "li",
-        "text": "Customised display counters"
-      },
-      {
-        "type": "li",
-        "text": "Product presentation areas"
-      },
-      {
-        "type": "li",
-        "text": "Visual branding and graphics"
-      },
-      {
-        "type": "h3",
-        "text": "Exhibition Stand Manufacturing With Care in the Detail"
-      },
-      {
-        "type": "p",
-        "text": "Visitors see your stand up close, so joints, finishes and graphics matter. As an exhibition stand manufacturers in dubai, we build to your approved design. Quotations reflect booth size, complexity, materials, lighting and installation needs."
-      },
-      {
-        "type": "p",
-        "text": "Our exhibition stand fabrication covers everything from single display components to complete custom booths. Production follows the design you’ve approved, with attention to material selection, accurate fabrication and clean presentation. If your budget is fixed, tell us at the start so materials and complexity can be weighed before anything is built."
-      },
-      {
-        "type": "li",
-        "text": "CNC routing and laser cutting"
-      },
-      {
-        "type": "li",
-        "text": "Large-format printing"
-      },
-      {
-        "type": "li",
-        "text": "Booth structures and display panels"
-      },
-      {
-        "type": "li",
-        "text": "Custom branded components"
-      },
-      {
-        "type": "li",
-        "text": "Finishing to the approved design"
-      },
-      {
-        "type": "h3",
-        "text": "Modular & Double Decker Exhibition Stands"
-      },
-      {
-        "type": "p",
-        "text": "Exhibiting more than once? Modular exhibition stands can be reconfigured and reused for different spaces. For a larger floor area, double decker exhibition stands can add room for meetings and hospitality."
-      },
-      {
-        "type": "p",
-        "text": "The choice depends on your calendar as much as your floor plan. A modular custom exhibition booth suits a company that appears at several shows with different stand sizes. A double decker concept suits a larger space where product displays downstairs and quieter conversations need to happen side by side. We develop concepts according to your project specifications."
-      },
-      {
-        "type": "li",
-        "text": "Modular display structures"
-      },
-      {
-        "type": "li",
-        "text": "Adaptable layouts for repeat events"
-      },
-      {
-        "type": "li",
-        "text": "Private meeting areas"
-      },
-      {
-        "type": "li",
-        "text": "Hospitality and presentation spaces"
-      },
-      {
-        "type": "li",
-        "text": "Concepts to suit your space and budget"
-      },
-      {
-        "type": "h3",
-        "text": "Installation & Project Management Without the Loose Ends"
-      },
-      {
-        "type": "p",
-        "text": "A good design still has to arrive, fit together and be ready for visitors. Our exhibition stand installation in Dubai covers on-site coordination to the agreed scope. We can also plan for dismantling after the event."
-      },
-      {
-        "type": "p",
-        "text": "As an exhibition stand design and build company, we can stay with the project from production planning to on-site setup. Structure, graphics, finishing and lighting are checked against the approved design, so your team can turn its attention to visitors. The exact services depend on the scope agreed for your event."
-      },
-      {
-        "type": "li",
-        "text": "Transportation"
-      },
-      {
-        "type": "li",
-        "text": "Booth assembly and installation"
-      },
-      {
-        "type": "li",
-        "text": "Branding placement and lighting coordination"
-      },
-      {
-        "type": "li",
-        "text": "Final presentation checks"
-      },
-      {
-        "type": "li",
-        "text": "Dismantling"
-      },
-      {
-        "type": "h2",
-        "text": "Exhibition Stands in Dubai, Sharjah & Abu Dhabi"
-      },
-      {
-        "type": "h3",
-        "text": "Wherever You Exhibit, Professional Neon Shows Up Ready"
-      },
-      {
-        "type": "p",
-        "text": "As an exhibition stand contractor in Dubai, we work across the UAE. You might be preparing for an international trade fair in Dubai, a corporate exhibition in Abu Dhabi or a promotional event in Sharjah."
-      },
-      {
-        "type": "p",
-        "text": "We serve these cities and other UAE locations. Share the venue and dates early, and we can plan exhibition stand installation in Dubai or elsewhere around your event."
-      },
-      {
-        "type": "h3",
-        "text": "One Team for the Whole Look"
-      },
-      {
-        "type": "p",
-        "text": "Our background in signage, branding, fabrication and event production supports our work as an exhibition stand manufacturer in Dubai, so the parts of your stand fit together."
-      },
-      {
-        "type": "p",
-        "text": "If you want an exhibition stand design company in Dubai that can also make your lettering, backdrops and displays, start with a conversation about your space."
-      },
-      {
-        "type": "h2",
-        "text": "Why Choose a Professional Neon for Your Exhibition Stand?"
-      },
-      {
-        "type": "li",
-        "text": "A UAE exhibition stand contractor with industry experience since 2006"
-      },
-      {
-        "type": "li",
-        "text": "Custom designs based on your brand identity"
-      },
-      {
-        "type": "li",
-        "text": "3D concepts you can see before manufacturing"
-      },
-      {
-        "type": "li",
-        "text": "Fabrication with CNC routing, laser cutting and printing"
-      },
-      {
-        "type": "li",
-        "text": "Branding, graphics and illuminated displays"
-      },
-      {
-        "type": "li",
-        "text": "Transport, installation and project coordination"
-      },
-      {
-        "type": "li",
-        "text": "Support in Dubai, Sharjah, Abu Dhabi and across the UAE"
-      },
-      {
-        "type": "h2",
-        "text": "Looking for an Exhibition Stand Builder in Dubai?"
-      },
-      {
-        "type": "p",
-        "text": "Contact Professional Neon, your exhibition stand contractor in UAE, with your event date, stand size and ideas. We’ll discuss your requirements and prepare a customised quotation."
-      },
-      {
-        "type": "h2",
-        "text": "Who We Build Stands For"
-      },
-      {
-        "type": "li",
-        "text": "Exhibitors at trade shows: product displays and branded booths"
-      },
-      {
-        "type": "li",
-        "text": "Corporate teams: exhibition and event presentation"
-      },
-      {
-        "type": "li",
-        "text": "Brands launching products: focused display areas"
-      },
-      {
-        "type": "li",
-        "text": "Repeat exhibitors: modular, reusable layouts"
-      },
-      {
-        "type": "li",
-        "text": "Companies with large floor space: double decker concepts"
-      },
-      {
-        "type": "li",
-        "text": "Businesses meeting clients on site: hospitality and meeting areas"
-      },
-      {
-        "type": "li",
-        "text": "Event marketers: promotional backdrops and branding"
-      }
-    ],
-    "specialize": "Exhibition Stand Design Company in Dubai",
-    "why": "💪 Why Choose Professional Neon Advertising for Your Exhibition Stand?"
-  },
-  {
-    "slug": "construction-fencing-dubai",
-    "path": "/construction-fencing-dubai/",
-    "title": "Construction Fencing in Dubai | Professional Neon",
-    "description": "Professional construction fencing in Dubai. Secure temporary fencing for construction sites across UAE. Fast installation & competitive rates.",
-    "banner": "Construction Fencing in Dubai",
-    "bannerAs": "h1",
-    "bannerImage": "/images/hero/slide-12.webp",
-    "crumb": "Construction Fencing",
-    "tags": {
-      "aboutEyebrow": "p",
-      "introHeading": "h2",
-      "consult": "p",
-      "eyebrow": "p",
-      "why": "p",
-      "cta": "h2"
-    },
-    "introHeading": "Dubai's trusted Construction Fencing Experts Since 2006",
-    "solutions": {
-      "eyebrow": "Construction Fencing",
-      "heading": "💡 Our Professional Construction Fencing in Dubai"
-    },
-    "gallery": [
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Emg-Caution5-600x380-1-3-rusi9bgg7p3814to3oyr14ju5t8k0qw0itfeetrkbk.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 1"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Restuarant-Sign13-600x380-3-1-rusi7vrbrt4gakwrhkm9pzlhhmbd9e6rzpjp0lw7ts.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 2"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Building-Dirctory14-600x380-4-rusi9om6vdl8joajyunj018ah7fp0ic98mk74p81wg.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 3"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Traffic-Parking2-1-rusi906dxons5ta1xk3877eb16s5gdn8h9lkni8ae8.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 4"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Vehicle-Branding10-600x380-1-3-rusi9aim0v1xpiv196k4gmsdkfd6t1sa6orwxjsyhs.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 5"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Acrylic-Sign13-600x380-1-2-rusi83a1aheqvglu9nva9xp68paayz0moqrkutl2g0.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 6"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Building-Dirctory6-1-rusi9yyeyjze3dvjah4f9gmd0g0qd6hay1qjeqsq00.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 7"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 8"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign2-600x380-1-2-rusi9nocojjy82bx4c8wfjgtvtkbst8iwhwpnf9g2o.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 9"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign3-1-rusia8csuwc9bhhvrl6oye8yyaqei5imbc9e7ies9s.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 10"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign5-600x380-1-rusia2prpw4jdtq2oiqxjfo7dzi77yw8akchbun5b4.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 11"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign7-rusia7eyo2ayzvj8x2s2dwhicwv1agevz7lwq8g6g0.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 12"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Construction-Sign8-rusia6h4h89oo9km2kdfteq1rizo2rb5n2yf8yhkm8.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 13"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/Directional-Sign18-1-2-pxel8aqkjg1nt16ebim6nrg9u1wmi88oag6zj099k0.jpg",
-        "alt": "Construction site fencing and hoarding installed by Professional Neon, photo 14"
-      }
-    ],
-    "article": [
-      {
-        "type": "h2",
-        "text": "Professional Construction Fencing in Dubai"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon offers reliable solutions for construction fencing in Dubai. We have experience working with [contractors](/exhibition-stands-dubai/), developers, and construction companies all over the UAE. With 20+ years of experience in construction and industrial products, we are experts at providing fencing. We offer an efficient and compliant solution all while making sure the site is safe for trailers, scopes of work, and the public."
-      },
-      {
-        "type": "p",
-        "text": "Our fencing systems are designed to meet industry standards. It is engineered to provide a secure barrier against unauthorized entry, site-access, or injury to construction workers, equipment, or the public. Professional Neon offers short term rentals and long-term solutions throughout all of Dubai, Abu Dhabi, and Sharjah anywhere you need Fencing."
-      },
-      {
-        "type": "p",
-        "text": "For clients looking for an alternative or a durable option, we also supply PVC fencing with weather resistance and durability for rough climate. Connect with us today to get PVC or construction fencing in Dubai."
-      },
-      {
-        "type": "h2",
-        "text": "Temporary Construction Fence Solutions"
-      },
-      {
-        "type": "p",
-        "text": "Construction sites require fencing that protects against unauthorized access and potential hazards. Professional Neon delivers temporary construction fencing that has strength with flexibility. Our fences allow contractors to manage projects efficiently without permanent infrastructure."
-      },
-      {
-        "type": "p",
-        "text": "Each temporary construction fence is fabricated using high-quality materials. Our fences are suitable for safety as well as promotional purposes."
-      },
-      {
-        "type": "p",
-        "text": "Want to learn more about our safety solutions? Check out our temporary construction fencing portfolio to see examples of how we have helped ensure secure and compliant operations across the UAE."
-      },
-      {
-        "type": "h2",
-        "text": "Construction Site Safety & Security"
-      },
-      {
-        "type": "p",
-        "text": "At any job site, safety and compliance are necessary concerns. Professional Neon supplies temporary construction fencing that is compliant with UAE regulations for construction sites. Our fences also help contractors comply with safety requirements. They provide perimeter protection to establish protection for workers, pedestrians, and surrounding equipment, lessening risks while construction is in progress."
-      },
-      {
-        "type": "p",
-        "text": "A temporary fencing construction site offers intervention for safety reasons. It’s also a fundamental aspect of site security. Delayed work and theft of materials and machines will be costly for the contractor due to unauthorized access. When contractors partner with Professional Neon for construction fencing, they can focus on work while knowing their site is completely secure."
-      },
-      {
-        "type": "p",
-        "text": "To facilitate efficiency in set up, our team will use the most efficient equipment, along with qualified labor. For businesses in Dubai, Abu Dhabi and Sharjah, this will allow less time that the site is wasted, therefore more time delivering on projects. Reach out to us and set up a temporary fencing construction site without any hassle."
-      },
-      {
-        "type": "h3",
-        "text": "Temporary Fencing Installation"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon focuses on quick, temporary fencing construction site setup at commercial projects by having an efficient process. Every phase of the project, from the initial consultation to on-site setup, is designed to promote safety. We have a trusted team who works with compliance and efficiency. They have years of experience and work closely with contractors and developers. They are well-equipped to provide fencing solutions that enhance security and meet the needs of the project requirements."
-      },
-      {
-        "type": "p",
-        "text": "What sets apart our service is our extremely fast delivery without compromising on durability. There are many deadlines on construction projects and temporary construction sites may need fencing at short notice. Professional Neon is ready to serve. Every fence is designed to withstand the heat, dust and heavy use, with the fluctuations of conditions in Dubai during the project lifecycle."
-      },
-      {
-        "type": "p",
-        "text": "The flexibility of our fencing products is another major benefit of our systems. Being modular and adjustable, these systems can be modified, moved, or expanded at the direction of the construction site. All large-scale developments will be aided by this flexibility, as layouts may vary from phase-to-phase during construction. Instead of facing delays or costly replacements, contractors can easily modify the fencing to reflect their new needs and conditions."
-      },
-      {
-        "type": "p",
-        "text": "With 20+ years of experience and advanced machinery at our disposal, clients can have confidence that Professional Neon will be on-site delivering reliable fencing the moment it is needed. No matter if it is a small-scale task or a complicated development, we ensure every installation will assist in the safety and security of a site. We are your reliable choice for temporary fencing in Dubai and the UAE."
-      },
-      {
-        "type": "h3",
-        "text": "Construction Fence Rental Options"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon understands that not all projects will require permanent fencing. That is why we offer construction fence rental options. Renting is a great option for contractors looking for enhanced flexibility and cost savings. No need for sacrificing the safety and compliance they are required to provide on site due to budget constraints."
-      },
-      {
-        "type": "p",
-        "text": "Rental fences are a great option that provide all the benefits of secure, high-quality construction fencing which contractors need. Upon the project completion, you can get them removed which eliminates storage costs in the long term and additional investment."
-      },
-      {
-        "type": "p",
-        "text": "For clients managing multiple projects across the UAE, rental options will ensure consistency of quality and availability whenever you need them. You can trust that Professional Neon can support your project schedule and budget with each rental fence application."
-      },
-      {
-        "type": "p",
-        "text": "Connect if you are a contractor who would like to discuss rental vs. purchase for your next project. Reach out directly through our contact page for a temporary construction fence and we will customize any advisory for your project requirements."
-      }
-    ],
-    "specialize": "Comprehensive Signage Advertising Solutions",
-    "why": "💪 Why Professional Neon Advertising Is the Right Choice for Construction Fencing"
-  },
-  {
-    "slug": "outdoor-signage-dubai",
-    "path": "/outdoor-signage-dubai/",
-    "title": "Outdoor Signage Company in Dubai | Professional Neon",
-    "description": "Top outdoor signage company in Dubai specializing in external signs, LED displays & building signage. Premium quality & professional installation.",
-    "banner": "Outdoor Signage Companies in Dubai",
-    "bannerAs": "h1",
-    "bannerImage": "/images/hero/slide-10.webp",
-    "crumb": "Outdoor Signage",
-    "tags": {
-      "aboutEyebrow": "p",
-      "introHeading": "h2",
-      "consult": "p",
-      "eyebrow": "p",
-      "why": "p",
-      "cta": "h2"
-    },
-    "introHeading": "Dubai's trusted Outdoor Signage Experts Since 2006",
-    "solutions": {
-      "eyebrow": "Outdoor Signage",
-      "heading": "💡 Our Outdoor Signage Solutions"
-    },
-    "gallery": [
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-1-q1yi10olucy7jilwsi0gdm4t71s3xmjc6zw6pw2q3k.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 1"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/About-Us-banner-1-scaled-rc6no57cdb67x52pdt73nhn77bpwte4j25d8bbm3z4.jpg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 2"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-2-q1yi12ka810s6qj6hitpilnqdtiud0qsv975ofzxr4.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 3"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-8-q1yi1cwib7exqg45t5als11sx23vpovukodhyhkluo.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 4"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-q1yi1wn4aq5yi9bhlvtrqe2he5el7c27ne2p1arc80.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 5"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-18-q1yi1ttlq823jffl2clw0ws3lzshk8r0n048lgviqo.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 6"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-11-q1yi1jhdn1nxzpulqq4zrhe12r7g7klyxkxwbfaun4.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 7"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-3-q1yi14fylp3ctygg6jmynl6nkl9ksey9jii4mzx5eo.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 8"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-5-rushw7lgwv5a4vv2n1019fmfyduaoourdxxnhx7734.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 9"
-      },
-      {
-        "src": "/wp-content/uploads/elementor/thumbs/banner-4-rushw8jb3p6kghtphjentxdwjrpnwdyhq2l4z75sww.jpeg",
-        "alt": "Outdoor sign made and installed by Professional Neon, photo 10"
-      }
-    ],
-    "article": [
-      {
-        "type": "h2",
-        "text": "Leading Outdoor Signage Company in Dubai"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon is a prominent outdoor signage companies in Dubai. We are well-versed in creating tough, high-visibility durable signs that are effective in building brand recognition throughout the UAE. With 20+ years in business, Professional Neon has completed numerous external signage programs for companies in retail, hospitality, real estate and events."
-      },
-      {
-        "type": "p",
-        "text": "The complete service provided at Professional Neon is by hand at our in-house sign manufacturing center. This boasts a full range of CNC routers, laser cutters, and large format printers ensuring precision and finish."
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon is regarded as one of the leading outdoor signage companies in Dubai. We are proud to deliver design creativity and engineering accuracy. Our signage solutions are designed and engineered to meet and withstand Dubai’s climate. We also focus on aesthetic considerations as a long-term branding and advertising solution."
-      },
-      {
-        "type": "h2",
-        "text": "External Signage Solutions"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon provides complete external signage services. We offer everything from design and fabrication to installation and maintenance. The team’s skilled professionals work alongside clients to gain an understanding of their business objectives. That is how we create visual identity prior to developing signage that conveys their message to the public."
-      },
-      {
-        "type": "p",
-        "text": "Outdoor signage is significant in creating a positive first impression. Each sign is manufactured using quality materials and finishes that are weather resistant. They are built to withstand all of the elements (heat, dust, humidity) while still looking fresh and newer, not faded or corroded."
-      },
-      {
-        "type": "p",
-        "text": "Be an illuminated sign for a retail space, signage for commercial buildings, or a universal advertisement display, we are ready to serve. Professional Neon makes sure that every design is functional and attractive while being constructed with quality materials."
-      },
-      {
-        "type": "h2",
-        "text": "Types of Outdoor Signage We Offer"
-      },
-      {
-        "type": "p",
-        "text": "As a full-service sign manufacturer in Dubai, Professional Neon has all your outdoor signage needs covered for a variety of branding and visibility needs."
-      },
-      {
-        "type": "h3",
-        "text": "LED Outdoor Displays"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon’s LED outdoor displays integrate bright images with energy-efficient lighting technology. They are the ideal sign option for any business that wants to attract attention day or night, all while delivering high brightness and customizable formats. Weatherproof materials ensure performance in extreme Dubai conditions, even making it one of the most prescribed signage options for clients."
-      },
-      {
-        "type": "h3",
-        "text": "Building Signage"
-      },
-      {
-        "type": "p",
-        "text": "For corporate offices, retail centers and hospitality functions, Professional Neon can design and install high-quality building signage that accents any architectural detail. Building signage systems are produced in a variety of materials, including acrylic, stainless steel and aluminum, that can provide a premium appearance and visibility from afar. A building sign is designed and engineered for extended durability, allowing a business to maintain visual identity all year long."
-      },
-      {
-        "type": "h3",
-        "text": "Roadside Advertising Signs"
-      },
-      {
-        "type": "p",
-        "text": "Professional Neon handles roadside advertising signs. We assist businesses in attracting driver and pedestrian attention. Our team designed them as large format displays. These roadside advertisements are made with heightened brand exposure in mind and placed in high traffic locations. All advertisements are thoroughly designed to ensure compliance with safety standards and local code, allowing for outdoor exposure without compromising structural integrity. We are one of the most trusted outdoor signage companies in Dubai that you can connect anytime for the best services."
-      }
-    ],
-    "specialize": "Comprehensive Signage Advertising Solutions",
-    "why": "💪 Why Choose Professional Neon Advertising for Outdoor Signage"
-  },
-  {
-    "slug": "pvc-fencing-dubai",
-    "path": "/pvc-fencing-dubai/",
-    "title": "PVC Fence Supplier in Dubai & UAE | Professional Neon",
-    "description": "Leading PVC fence supplier in Dubai & UAE. Quality fencing solutions for residential & commercial properties. Free installation quotes available.",
-    "banner": "Fence Supplier in UAE",
-    "bannerAs": "h1",
-    "bannerImage": "/images/hero/banner-fence.webp",
-    "crumb": "PVC Fence",
-    "tags": {
-      "aboutEyebrow": "p",
-      "introHeading": "p",
-      "consult": "p",
-      "eyebrow": "p",
-      "why": "p",
-      "cta": "p"
-    },
-    "introHeading": "Your Trusted Fence Supplier In UAE",
-    "intro": {
-      "text": "Custom PVC site fencing, construction fence, chain link fence, branding for fence, hoarding and complete solutions across the UAE.",
-      "image": { "src": "/images/pages/fence/about.webp", "alt": "Branded Professional Neon site fencing being installed along a road" },
-      "second": { "label": "View Portfolio", "href": "/portfolio/pvc-fence/" },
-      "facts": [
-        { "icon": "award", "title": "Since 2006", "note": "Company experience" },
-        { "icon": "fence", "title": "In-House Fabrication", "note": "Custom design & production" },
-        { "icon": "pin", "title": "Across UAE", "note": "Delivery & installation" }
-      ]
-    },
-    "solutions": {
-      "eyebrow": "Professional Neon • Fencing & Hoarding Solutions",
-      "heading": "Comprehensive Fencing & Hoarding Solutions across UAE",
-      "text": "State-of-the-art in-house design, fabrication, and installation for construction, events, and perimeter security"
-    },
-    "solutionTiles": [{ "title": "PVC Echo Panel Fencing", "note": "Reusable noise-dampening PVC modular panels" }, { "title": "Temporary Site Fencing", "note": "Fast-deployment perimeter security mesh" }, { "title": "Construction Fence", "note": "Heavy-duty boundary security & framing" }, { "title": "Corrugated GI Fence", "note": "Weather-resistant galvanized sheet fencing" }, { "title": "Chain Link Fence", "note": "High-security galvanized & PVC-coated wire" }, { "title": "Fence Contractor", "note": "Certified installation & turnkey management" }, { "title": "Construction Hoarding", "note": "Branded hoarding walls & site enclosures" }, { "title": "PVC Fencing Installation", "note": "Expert assembly & site preparation" }, { "title": "Temporary Site Fencing Supply UAE", "note": "Rapid delivery & rental supply across UAE" }, { "title": "Fence Branding & Banner Printing", "note": "Large-format banner & fence wraps" }],
-    "gallery": [
-      {
-        "src": "/images/projects/fence-work/01.webp",
-        "alt": "Fencing project by Professional Neon, photo 1"
+        "src": "/images/projects/fence-work-hd/127.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 27"
       },
       {
-        "src": "/images/projects/fence-work/02.webp",
-        "alt": "Fencing project by Professional Neon, photo 2"
+        "src": "/images/projects/fence-work-hd/128.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 28"
       },
       {
-        "src": "/images/projects/fence-work/03.webp",
-        "alt": "Fencing project by Professional Neon, photo 3"
+        "src": "/images/projects/fence-work-hd/129.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 29"
       },
       {
-        "src": "/images/projects/fence-work/04.webp",
-        "alt": "Fencing project by Professional Neon, photo 4"
+        "src": "/images/projects/fence-work-hd/130.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 30"
       },
       {
-        "src": "/images/projects/fence-work/05.webp",
-        "alt": "Fencing project by Professional Neon, photo 5"
+        "src": "/images/projects/fence-work-hd/131.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 31"
       },
       {
-        "src": "/images/projects/fence-work/06.webp",
-        "alt": "Fencing project by Professional Neon, photo 6"
+        "src": "/images/projects/fence-work-hd/132.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 32"
       },
       {
-        "src": "/images/projects/fence-work/07.webp",
-        "alt": "Fencing project by Professional Neon, photo 7"
+        "src": "/images/projects/fence-work-hd/133.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 33"
       },
       {
-        "src": "/images/projects/fence-work/08.webp",
-        "alt": "Fencing project by Professional Neon, photo 8"
+        "src": "/images/projects/fence-work-hd/134.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 34"
       },
       {
-        "src": "/images/projects/fence-work/09.webp",
-        "alt": "Fencing project by Professional Neon, photo 9"
+        "src": "/images/projects/fence-work-hd/135.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 35"
       },
       {
-        "src": "/images/projects/fence-work/10.webp",
-        "alt": "Fencing project by Professional Neon, photo 10"
+        "src": "/images/projects/fence-work-hd/136.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 36"
       },
       {
-        "src": "/images/projects/fence-work/11.webp",
-        "alt": "Fencing project by Professional Neon, photo 11"
+        "src": "/images/projects/fence-work-hd/137.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 37"
       },
       {
-        "src": "/images/projects/fence-work/12.webp",
-        "alt": "Fencing project by Professional Neon, photo 12"
+        "src": "/images/projects/fence-work-hd/138.webp",
+        "alt": "Site hoarding and fencing project by Professional Neon, photo 38"
       }
     ],
     "article": [
